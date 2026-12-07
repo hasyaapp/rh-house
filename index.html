@@ -8,8 +8,8 @@
     <meta name="description" content="Model 3D dan gambar kerja DED H-House Lampung (Rumah Bapak Hasya), terhubung satu sama lain dan bisa diukur." />
     <title>H-House Lampung · Model 3D &amp; Gambar Kerja</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23fff' stroke='%231e1e1c' stroke-width='2.5'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='15' text-anchor='middle' fill='%231e1e1c'%3EH%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-CNIiMVnl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BJ4n9avu.css">
+    <script type="module" crossorigin src="./assets/index-CSV41bHk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DetgN99c.css">
   </head>
   <body>
     <div id="app" class="mode-split">
@@ -35,7 +35,7 @@
       <aside class="sidebar" id="sidebar" aria-label="Daftar lembar dan kamera">
         <div class="side-tabs" role="tablist">
           <button role="tab" id="tab-sheets" aria-selected="true" aria-controls="pane-sheets">Lembar DED</button>
-          <button role="tab" id="tab-cams" aria-selected="false" aria-controls="pane-cams">Kamera arsitek</button>
+          <button role="tab" id="tab-cams" aria-selected="false" aria-controls="pane-cams">Sudut pandang</button>
         </div>
         <div class="side-pane" id="pane-sheets" role="tabpanel" aria-labelledby="tab-sheets">
           <label class="search">
@@ -46,8 +46,8 @@
           <nav class="sheet-list" id="sheet-list" aria-label="Lembar"></nav>
         </div>
         <div class="side-pane" id="pane-cams" role="tabpanel" aria-labelledby="tab-cams" hidden>
-          <p class="side-note">38 sudut pandang yang disimpan arsitek di file SketchUp. Ruang ditentukan dari posisi kamera pada denah DED.</p>
-          <nav class="cam-list" id="cam-list" aria-label="Kamera"></nav>
+          <p class="side-note">Disusun dari luar ke dalam mengikuti alur masuk rumah: orientasi, tampak, potongan, lalu perspektif setinggi mata 1,60 m dengan garis tegak tetap tegak. Lensa 24 mm, ruang kecil 18 mm, toilet 16 mm. Arah mata angin dari kompas DED.</p>
+          <nav class="view-list" id="view-list" aria-label="Sudut pandang"></nav>
         </div>
       </aside>
       <div class="scrim" id="scrim" hidden></div>
@@ -64,6 +64,7 @@
             </div>
           </div>
           <div class="readout" id="readout" aria-live="off"></div>
+          <div class="compass" id="compass" role="img" aria-label="Kompas: arah utara"><span class="needle"><b>U</b></span></div>
           <div class="panel-card" id="card-3d" hidden></div>
           <div class="toolbar" id="tb-3d" role="toolbar" aria-label="Alat 3D">
             <div class="tgroup" role="group" aria-label="Alat">
