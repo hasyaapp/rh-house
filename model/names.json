@@ -920,6 +920,2389 @@
     "AR-908"
    ],
    "dasar": "keran di dinding toilet kantor (tanpa shower) = FC-01 AR-907"
+  },
+  {
+   "id": 114,
+   "name": "Footplat FP1 dekat as K-14",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 115,
+   "name": "Footplat FP1 dekat as L-14",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 116,
+   "name": "Footplat FP1 di as K-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 117,
+   "name": "Footplat FP1 di as L-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 118,
+   "name": "Footplat FP1 dekat as K-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 119,
+   "name": "Footplat FP1 di as L-8",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 120,
+   "name": "Footplat FP1 dekat as E-7",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 121,
+   "name": "Footplat FP1 dekat as H-7",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 122,
+   "name": "Footplat FP1 dekat as H-3",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 123,
+   "name": "Footplat FP1 dekat as J-3",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 124,
+   "name": "Footplat FP1 dekat as I-2",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 125,
+   "name": "Lantai kerja footplat dekat as K-14",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 126,
+   "name": "Lantai kerja footplat dekat as L-14",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 127,
+   "name": "Lantai kerja footplat di as K-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 128,
+   "name": "Lantai kerja footplat di as L-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 129,
+   "name": "Lantai kerja footplat dekat as K-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 130,
+   "name": "Lantai kerja footplat di as L-8",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 131,
+   "name": "Lantai kerja footplat dekat as E-7",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 132,
+   "name": "Lantai kerja footplat dekat as H-7",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 133,
+   "name": "Lantai kerja footplat dekat as H-3",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 134,
+   "name": "Lantai kerja footplat dekat as J-3",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 135,
+   "name": "Lantai kerja footplat dekat as I-2",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 136,
+   "name": "Kolom K-1 dekat as L-14",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-1 250 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 137,
+   "name": "Kolom K-1 di as L-10",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-1 250 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 138,
+   "name": "Kolom K-1 dekat as L-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom K-1 250 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 139,
+   "name": "Kolom K-1 di as L-8",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-1 250 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 140,
+   "name": "Kolom K-2 dekat as K-14",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-2 120 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 141,
+   "name": "Kolom K-2 di as K-10",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-2 120 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 142,
+   "name": "Kolom K-2 dekat as E-7",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-2 120 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 143,
+   "name": "Kolom K-2 dekat as H-7",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-2 120 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 144,
+   "name": "Kolom praktis KP dekat as A-17",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 145,
+   "name": "Kolom praktis KP dekat as C-17",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 146,
+   "name": "Kolom praktis KP dekat as F-17",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 147,
+   "name": "Kolom praktis KP dekat as H-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 148,
+   "name": "Kolom praktis KP dekat as J-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 149,
+   "name": "Kolom praktis KP dekat as K-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 150,
+   "name": "Kolom praktis KP dekat as L-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 151,
+   "name": "Kolom praktis KP dekat as N-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 152,
+   "name": "Kolom praktis KP dekat as A-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 153,
+   "name": "Kolom praktis KP dekat as N-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 154,
+   "name": "Kolom praktis KP dekat as A-15",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 155,
+   "name": "Kolom praktis KP dekat as N-15",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 156,
+   "name": "Kolom praktis KP di as B-15",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 157,
+   "name": "Kolom praktis KP di as D-15",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 158,
+   "name": "Kolom praktis KP dekat as B-14",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 159,
+   "name": "Kolom praktis KP di as D-14",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 160,
+   "name": "Kolom praktis KP di as D-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 161,
+   "name": "Kolom praktis KP dekat as F-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 162,
+   "name": "Kolom praktis KP di as F-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 163,
+   "name": "Kolom praktis KP di as G-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 164,
+   "name": "Kolom praktis KP dekat as H-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 165,
+   "name": "Kolom praktis KP di as I-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 166,
+   "name": "Kolom praktis KP dekat as K-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 167,
+   "name": "Kolom praktis KP dekat as A-12",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 168,
+   "name": "Kolom praktis KP dekat as N-12",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 169,
+   "name": "Kolom praktis KP di as I-12",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 170,
+   "name": "Kolom praktis KP di as K-12",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 171,
+   "name": "Kolom praktis KP di as F-11",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 172,
+   "name": "Kolom praktis KP di as G-11",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 173,
+   "name": "Kolom praktis KP di as B-11",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 174,
+   "name": "Kolom praktis KP di as D-11",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 175,
+   "name": "Kolom praktis KP di as D-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 176,
+   "name": "Kolom praktis KP di as E-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 177,
+   "name": "Kolom praktis KP di as F-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 178,
+   "name": "Kolom praktis KP di as G-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 179,
+   "name": "Kolom praktis KP di as H-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 180,
+   "name": "Kolom praktis KP di as I-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 181,
+   "name": "Kolom praktis KP dekat as K-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 182,
+   "name": "Kolom praktis KP dekat as A-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 183,
+   "name": "Kolom praktis KP dekat as K-10",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 184,
+   "name": "Kolom praktis KP dekat as N-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 185,
+   "name": "Kolom praktis KP dekat as E-9",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 186,
+   "name": "Kolom praktis KP di as B-9",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 187,
+   "name": "Kolom praktis KP di as E-9",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 188,
+   "name": "Kolom praktis KP dekat as A-8",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 189,
+   "name": "Kolom praktis KP dekat as N-8",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 190,
+   "name": "Kolom praktis KP di as B-7",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 191,
+   "name": "Kolom praktis KP dekat as A-7",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 192,
+   "name": "Kolom praktis KP dekat as N-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 193,
+   "name": "Kolom praktis KP dekat as B-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 194,
+   "name": "Kolom praktis KP dekat as E-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 195,
+   "name": "Kolom praktis KP dekat as H-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 196,
+   "name": "Kolom praktis KP di as B-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 197,
+   "name": "Kolom praktis KP dekat as C-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 198,
+   "name": "Kolom praktis KP dekat as D-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 199,
+   "name": "Kolom praktis KP di as E-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 200,
+   "name": "Kolom praktis KP dekat as F-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 201,
+   "name": "Kolom praktis KP di as H-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 202,
+   "name": "Kolom praktis KP di as J-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 203,
+   "name": "Kolom praktis KP dekat as B-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 204,
+   "name": "Kolom praktis KP dekat as A-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 205,
+   "name": "Kolom praktis KP dekat as M-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 206,
+   "name": "Kolom praktis KP dekat as N-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 207,
+   "name": "Kolom praktis KP di as B-5",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 208,
+   "name": "Kolom praktis KP di as C-5",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 209,
+   "name": "Kolom praktis KP di as E-5",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 210,
+   "name": "Kolom praktis KP dekat as M-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 211,
+   "name": "Kolom praktis KP dekat as A-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 212,
+   "name": "Kolom praktis KP di as B-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 213,
+   "name": "Kolom praktis KP di as C-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 214,
+   "name": "Kolom praktis KP di as E-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 215,
+   "name": "Kolom praktis KP di as H-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 216,
+   "name": "Kolom praktis KP di as J-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 217,
+   "name": "Kolom praktis KP dekat as F-3",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 218,
+   "name": "Kolom praktis KP dekat as I-3",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 219,
+   "name": "Kolom praktis KP dekat as N-3",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 220,
+   "name": "Kolom praktis KP dekat as H-3",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 221,
+   "name": "Kolom praktis KP dekat as J-3",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 222,
+   "name": "Kolom praktis KP dekat as G-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 223,
+   "name": "Kolom praktis KP dekat as F-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 224,
+   "name": "Kolom praktis KP dekat as H-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 225,
+   "name": "Kolom praktis KP dekat as J-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 226,
+   "name": "Kolom praktis KP dekat as M-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 227,
+   "name": "Kolom praktis KP dekat as A-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 228,
+   "name": "Kolom praktis KP dekat as B-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 229,
+   "name": "Kolom praktis KP dekat as I-2",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 230,
+   "name": "Kolom praktis KP dekat as M-1",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 231,
+   "name": "Kolom praktis KP dekat as N-1",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 232,
+   "name": "Sloof S-1 −0,50, as A-17 s.d. N-16",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 233,
+   "name": "Sloof S-1 −0,50, as N-16 s.d. N-15",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 234,
+   "name": "Sloof S-1 −0,30, as B (15 s.d. 15)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 235,
+   "name": "Sloof S-1 −0,30, as 15 (B s.d. D)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 236,
+   "name": "Sloof S-1 −0,30, as D (15 s.d. 13)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 237,
+   "name": "Sloof S-1 −0,30, as 14 (K s.d. L)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 238,
+   "name": "Sloof S-1 −0,50, as N-15 s.d. N-12",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 239,
+   "name": "Sloof S-1 −0,30, as B (15 s.d. 11)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 240,
+   "name": "Sloof S-1 −0,30, as 13 (D s.d. F)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 241,
+   "name": "Sloof S-1 −0,30, as 13 (F s.d. G)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 242,
+   "name": "Sloof S-1 −0,30, as 13 (G s.d. I)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 243,
+   "name": "Sloof S-1 −0,30, as K (14 s.d. 12)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 244,
+   "name": "Sloof S-1 −0,30, as I (13 s.d. 12)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 245,
+   "name": "Sloof S-1 −0,30, as D (13 s.d. 11)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 246,
+   "name": "Sloof S-1 −0,30, as F (13 s.d. 11)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 247,
+   "name": "Sloof S-1 −0,30, as G (13 s.d. 11)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 248,
+   "name": "Sloof S-1 −0,30, as L (14 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 249,
+   "name": "Sloof S-1 −0,30, as 12 (I s.d. K)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 250,
+   "name": "Sloof S-1 −0,30, as 11 (B s.d. D)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 251,
+   "name": "Sloof S-1 −0,30, as 11 (F s.d. G)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 252,
+   "name": "Sloof S-1 −0,30, as I (12 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 253,
+   "name": "Sloof S-1 −0,30, as K (12 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 254,
+   "name": "Sloof S-1 −0,30, as D (11 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 255,
+   "name": "Sloof S-1 −0,30, as F (11 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 256,
+   "name": "Sloof S-1 −0,30, as G (11 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 257,
+   "name": "Sloof S-1 −0,30, as 10 (D s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 258,
+   "name": "Sloof S-1 −0,30, as 10 (E s.d. F)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 259,
+   "name": "Sloof S-1 −0,30, as 10 (G s.d. H)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 260,
+   "name": "Sloof S-1 −0,30, as 10 (H s.d. I)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 261,
+   "name": "Sloof S-1 −0,30, as 10 (I s.d. K)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 262,
+   "name": "Sloof S-1 −0,30, as 10 (K s.d. K)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 263,
+   "name": "Sloof S-1 −0,30, as 10 (K s.d. L)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 264,
+   "name": "Sloof S-1 −0,30, as B (11 s.d. 9)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 265,
+   "name": "Sloof S-1 −0,30, as K-10 s.d. K-9",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 266,
+   "name": "Sloof S-1 −0,30, as E (10 s.d. 9)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 267,
+   "name": "Sloof S-1 −0,30, as L (10 s.d. 8)",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 268,
+   "name": "Sloof S-1 −0,50, as A (17 s.d. 2)",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 269,
+   "name": "Sloof S-1 −0,30, as 9 (B s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 270,
+   "name": "Sloof S-1 −0,30, as E (9 s.d. 7)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 271,
+   "name": "Sloof S-1 −0,50, as N-12 s.d. N-6",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 272,
+   "name": "Sloof S-1 −0,30, as H (10 s.d. 6)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 273,
+   "name": "Sloof S-1 −0,30, as 7 (B s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 274,
+   "name": "Sloof S-1 −0,30, as B (7 s.d. 6)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 275,
+   "name": "Sloof S-1 −0,30, as E (7 s.d. 6)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 276,
+   "name": "Sloof S-1 −0,30, as 6 (B s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 277,
+   "name": "Sloof S-1 −0,30, as 6 (E s.d. H)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 278,
+   "name": "Sloof S-1 −0,30, as 6 (H s.d. J)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 279,
+   "name": "Sloof S-1 −0,30, as B (6 s.d. 5)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 280,
+   "name": "Sloof S-1 −0,30, as E (6 s.d. 5)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 281,
+   "name": "Sloof S-1 −0,30, as H (6 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 282,
+   "name": "Sloof S-1 −0,30, as J (6 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 283,
+   "name": "Sloof S-1 −0,30, as 5 (B s.d. C)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 284,
+   "name": "Sloof S-1 −0,30, as 5 (C s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 285,
+   "name": "Sloof S-1 −0,50, as M (6 s.d. 4)",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 286,
+   "name": "Sloof S-1 −0,30, as B (5 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 287,
+   "name": "Sloof S-1 −0,30, as C (5 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 288,
+   "name": "Sloof S-1 −0,30, as E (5 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 289,
+   "name": "Sloof S-1 −0,50, as N-6 s.d. N-3",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 290,
+   "name": "Sloof S-1 −0,30, as 4 (B s.d. C)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 291,
+   "name": "Sloof S-1 −0,30, as 4 (C s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 292,
+   "name": "Sloof S-1 −0,30, as 4 (E s.d. H)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 293,
+   "name": "Sloof S-1 −0,30, as 4 (H s.d. J)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 294,
+   "name": "Sloof S-1 −0,50, as M-4 s.d. N-3",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 295,
+   "name": "Sloof S-1 −0,30, as H (4 s.d. 3)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 296,
+   "name": "Sloof S-1 −0,30, as J (4 s.d. 3)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 297,
+   "name": "Sloof S-1 −0,30, as 3 (F s.d. H)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 298,
+   "name": "Sloof S-1 −0,30, as 3 (H s.d. J)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 299,
+   "name": "Sloof S-1 −0,30, as F (3 s.d. 2)",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 300,
+   "name": "Sloof S-1 −0,30, as H (3 s.d. 2)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 301,
+   "name": "Sloof S-1 −0,30, as J (3 s.d. 2)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 302,
+   "name": "Sloof S-1 −0,50, as M (4 s.d. 1)",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 303,
+   "name": "Sloof S-1 −0,30, as F-2 s.d. G-2",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 304,
+   "name": "Sloof S-1 −0,30, as H-2 s.d. J-2",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 305,
+   "name": "Sloof S-1 −0,30, as A-2 s.d. F-2",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 306,
+   "name": "Sloof S-1 −0,50, as N-3 s.d. N-1",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 307,
+   "name": "Pondasi batu kali P-1, as 15 (B s.d. D)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 308,
+   "name": "Pondasi batu kali P-1, as D (15 s.d. 13)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 309,
+   "name": "Pondasi batu kali P-1, as 14 (K s.d. L)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 310,
+   "name": "Pondasi batu kali P-1, as 13 (D s.d. F)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 311,
+   "name": "Pondasi batu kali P-1, as 13 (F s.d. G)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 312,
+   "name": "Pondasi batu kali P-1, as 13 (G s.d. I)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 313,
+   "name": "Pondasi batu kali P-1, as K (14 s.d. 12)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 314,
+   "name": "Pondasi batu kali P-1, as I (13 s.d. 12)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 315,
+   "name": "Pondasi batu kali P-1, as F (13 s.d. 11)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 316,
+   "name": "Pondasi batu kali P-1, as G (13 s.d. 11)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 317,
+   "name": "Pondasi batu kali P-1, as L (14 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 318,
+   "name": "Pondasi batu kali P-1, as 12 (I s.d. K)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 319,
+   "name": "Pondasi batu kali P-1, as D (13 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 320,
+   "name": "Pondasi batu kali P-1, as 11 (F s.d. G)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 321,
+   "name": "Pondasi batu kali P-1, as B (15 s.d. 9)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 322,
+   "name": "Pondasi batu kali P-1, as I (12 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 323,
+   "name": "Pondasi batu kali P-1, as K (12 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 324,
+   "name": "Pondasi batu kali P-1, as F (11 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 325,
+   "name": "Pondasi batu kali P-1, as G (11 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 326,
+   "name": "Pondasi batu kali P-1, as 10 (D s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 327,
+   "name": "Pondasi batu kali P-1, as 10 (E s.d. F)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 328,
+   "name": "Pondasi batu kali P-1, as 10 (G s.d. H)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 329,
+   "name": "Pondasi batu kali P-1, as 10 (H s.d. I)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 330,
+   "name": "Pondasi batu kali P-1, as 10 (I s.d. K)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 331,
+   "name": "Pondasi batu kali P-1, as 10 (K s.d. L)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 332,
+   "name": "Pondasi batu kali P-1, as H (10 s.d. 9)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 333,
+   "name": "Pondasi batu kali P-1, as E (10 s.d. 9)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 334,
+   "name": "Pondasi batu kali P-1, as H-9 s.d. J-9",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 335,
+   "name": "Pondasi batu kali P-1, as L (10 s.d. 8)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 336,
+   "name": "Pondasi batu kali P-1, as 9 (B s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 337,
+   "name": "Pondasi batu kali P-1, as H (9 s.d. 7)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 338,
+   "name": "Pondasi batu kali P-1, as J (9 s.d. 7)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 339,
+   "name": "Pondasi batu kali P-1, as B (9 s.d. 7)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 340,
+   "name": "Pondasi batu kali P-1, as E (9 s.d. 7)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 341,
+   "name": "Pondasi batu kali P-1, as 7 (H s.d. J)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 342,
+   "name": "Pondasi batu kali P-1, as 7 (B s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 343,
+   "name": "Pondasi batu kali P-1, as H (7 s.d. 6)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 344,
+   "name": "Pondasi batu kali P-1, as B (7 s.d. 6)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 345,
+   "name": "Pondasi batu kali P-1, as E (7 s.d. 6)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 346,
+   "name": "Pondasi batu kali P-1, as 6 (B s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 347,
+   "name": "Pondasi batu kali P-1, as 6 (E s.d. H)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 348,
+   "name": "Pondasi batu kali P-1, as 6 (H s.d. J)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 349,
+   "name": "Pondasi batu kali P-1, as B (6 s.d. 5)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 350,
+   "name": "Pondasi batu kali P-1, as E (6 s.d. 5)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 351,
+   "name": "Pondasi batu kali P-1, as H (6 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 352,
+   "name": "Pondasi batu kali P-1, as J (6 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 353,
+   "name": "Pondasi batu kali P-1, as M (6 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 354,
+   "name": "Pondasi batu kali P-1, as 5 (B s.d. C)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 355,
+   "name": "Pondasi batu kali P-1, as 5 (C s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 356,
+   "name": "Pondasi batu kali P-1, as B (5 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 357,
+   "name": "Pondasi batu kali P-1, as C (5 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 358,
+   "name": "Pondasi batu kali P-1, as E (5 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 359,
+   "name": "Pondasi batu kali P-1, as 4 (B s.d. C)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 360,
+   "name": "Pondasi batu kali P-1, as 4 (C s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 361,
+   "name": "Pondasi batu kali P-1, as 4 (E s.d. H)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 362,
+   "name": "Pondasi batu kali P-1, as 4 (H s.d. J)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 363,
+   "name": "Pondasi batu kali P-1, as M-4 s.d. N-3",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 364,
+   "name": "Pondasi batu kali P-1, as 3 (F s.d. H)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 365,
+   "name": "Pondasi batu kali P-1, as 3 (H s.d. J)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 366,
+   "name": "Pondasi batu kali P-1, as F-3 s.d. F-2",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 367,
+   "name": "Pondasi batu kali P-1, as H (3 s.d. 2)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 368,
+   "name": "Pondasi batu kali P-1, as J (3 s.d. 2)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 369,
+   "name": "Pondasi batu kali P-1, as M (4 s.d. 1)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 370,
+   "name": "Pondasi batu kali P-1, as F-2 s.d. G-2",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 371,
+   "name": "Pondasi batu kali P-1, as H-2 s.d. J-2",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 372,
+   "name": "Pondasi batu kali P-1, as B-2 s.d. F-2",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 373,
+   "name": "Pondasi batu kali P-2, as A-17 s.d. N-16",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-2 (tepi tapak) atas 250, bawah 600, tinggi 600, satu sisi tegak di tepi tapak; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 374,
+   "name": "Pondasi batu kali P-2, as N-16 s.d. N-3",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-2 (tepi tapak) atas 250, bawah 600, tinggi 600, satu sisi tegak di tepi tapak; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 375,
+   "name": "Pondasi batu kali P-2, as A (17 s.d. 2)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-2 (tepi tapak) atas 250, bawah 600, tinggi 600, satu sisi tegak di tepi tapak; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 376,
+   "name": "Pondasi batu kali P-2, as N-3 s.d. N-1",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-2 (tepi tapak) atas 250, bawah 600, tinggi 600, satu sisi tegak di tepi tapak; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
   }
  ],
  "materials": {
