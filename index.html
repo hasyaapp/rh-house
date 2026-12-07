@@ -19,8 +19,8 @@
     <meta property="og:image:alt" content="Isometri tenggara rumah H-House Lampung dari model 3D" />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23fff' stroke='%231e1e1c' stroke-width='2.5'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='15' text-anchor='middle' fill='%231e1e1c'%3EH%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-BveTdY0F.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CtPaQ_wC.css">
+    <script type="module" crossorigin src="./assets/index-BDIwX00q.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DHydmST4.css">
   </head>
   <body>
     <div id="app" class="mode-split">
@@ -84,7 +84,7 @@
             </div>
             <div class="tgroup">
               <button class="btn tool" id="btn-cut" aria-haspopup="true" aria-expanded="false" aria-controls="pop-cut"><i data-lucide="scissors"></i>Potong</button>
-              <button class="btn tool" id="btn-layers" aria-haspopup="true" aria-expanded="false" aria-controls="pop-layers"><i data-lucide="layers"></i>Lapisan</button>
+              <button class="btn tool" id="btn-layers" aria-haspopup="true" aria-expanded="false" aria-controls="pop-layers"><i data-lucide="layers"></i>Lapisan<span class="visually-hidden" id="layers-state"></span></button>
             </div>
             <div class="tgroup">
               <button class="btn tool" id="btn-iso" title="Pandangan menyeluruh"><i data-lucide="box"></i>Iso</button>
@@ -118,12 +118,19 @@
               <output id="sec-out">tanpa potongan</output>
             </label>
           </div>
-          <div class="popover" id="pop-layers" hidden>
-            <h3>Tampilkan</h3>
-            <label class="check"><input type="checkbox" data-layer="perabot" checked /> Perabot &amp; lampu <small>disederhanakan, ±2 mm</small></label>
-            <label class="check"><input type="checkbox" data-layer="vegetasi" checked /> Tanaman &amp; pohon <small>disederhanakan, ±30 mm</small></label>
-            <label class="check"><input type="checkbox" data-layer="garis" checked /> Garis tepi</label>
-            <label class="check"><input type="checkbox" data-layer="as" /> As (grid) A–N, 1–17</label>
+          <div class="popover pop-layers" id="pop-layers" hidden>
+            <div class="pop-head">
+              <h3>Tampilkan</h3>
+              <button class="btn" id="layers-all" disabled>Tampilkan semua</button>
+            </div>
+            <div id="layer-list"></div>
+            <fieldset class="layer-sec">
+              <legend>Bantu</legend>
+              <div class="layer-grid">
+                <label class="check"><input type="checkbox" data-guide="garis" checked /> Garis tepi</label>
+                <label class="check"><input type="checkbox" data-guide="as" /> As (grid) A–N, 1–17</label>
+              </div>
+            </fieldset>
           </div>
         </section>
 
