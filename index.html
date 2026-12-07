@@ -8,8 +8,8 @@
     <meta name="description" content="Model 3D dan gambar kerja DED H-House Lampung (Rumah Bapak Hasya), terhubung satu sama lain dan bisa diukur." />
     <title>H-House Lampung · Model 3D &amp; Gambar Kerja</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23fff' stroke='%231e1e1c' stroke-width='2.5'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='15' text-anchor='middle' fill='%231e1e1c'%3EH%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-BLyCcXNu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-3b1y-Wxq.css">
+    <script type="module" crossorigin src="./assets/index-Ch_9boVd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-radIV46o.css">
   </head>
   <body>
     <div id="app" class="mode-split">
@@ -29,7 +29,7 @@
           <button role="radio" data-mode="split" aria-checked="true">Split</button>
           <button role="radio" data-mode="drawing" aria-checked="false">Gambar</button>
         </div>
-        <button class="btn ghost" id="btn-help">Panduan &amp; ketelitian</button>
+        <button class="btn ghost" id="btn-help" data-help>Panduan &amp; ketelitian</button>
       </header>
 
       <aside class="sidebar" id="sidebar" aria-label="Daftar lembar dan kamera">
@@ -46,9 +46,10 @@
           <nav class="sheet-list" id="sheet-list" aria-label="Lembar"></nav>
         </div>
         <div class="side-pane" id="pane-cams" role="tabpanel" aria-labelledby="tab-cams" hidden>
-          <p class="side-note">Disusun dari luar ke dalam mengikuti alur masuk rumah: orientasi, tampak, potongan, lalu perspektif setinggi mata 1,60 m dengan garis tegak tetap tegak. Lensa 24 mm, ruang kecil 18 mm, toilet 16 mm. Arah mata angin dari kompas DED.</p>
+          <p class="side-note">Disusun dari luar ke dalam mengikuti alur masuk rumah: orientasi, tampak, potongan, lalu perspektif setinggi mata 1,60&nbsp;m dengan garis tegak tetap tegak. Lensa 24&nbsp;mm, ruang kecil 18&nbsp;mm, toilet 16&nbsp;mm. Arah mata angin dari kompas DED.</p>
           <nav class="view-list" id="view-list" aria-label="Sudut pandang"></nav>
         </div>
+        <div class="side-foot"><button class="btn ghost" data-help>Panduan &amp; ketelitian</button></div>
       </aside>
       <div class="scrim" id="scrim" hidden></div>
 
@@ -105,11 +106,11 @@
                 <option value="x">Sejajar as angka (memotong as huruf)</option>
                 <option value="y">Sejajar as huruf (memotong as angka)</option>
               </select>
-              <button class="btn" id="sec-flip" title="Balik arah pandang">Balik</button>
+              <button class="btn" id="sec-flip" title="Balik arah pandang" disabled>Balik</button>
             </div>
             <label class="slider">
               <input type="range" id="sec-pos" min="0" max="30" step="0.005" value="10" disabled />
-              <output id="sec-out">–</output>
+              <output id="sec-out">tanpa potongan</output>
             </label>
           </div>
           <div class="popover" id="pop-layers" hidden>
@@ -123,7 +124,7 @@
 
         <section class="pane pane-2d" aria-label="Gambar kerja">
           <header class="sheet-head" id="sheet-head">
-            <div class="sheet-id"><span class="code">–</span><span class="title">Pilih lembar dari daftar</span></div>
+            <div class="sheet-id"><span class="title">Pilih lembar dari daftar</span></div>
             <a class="btn ghost" id="sheet-pdf" href="#" target="_blank" rel="noopener" hidden>Buka PDF lembar</a>
           </header>
           <div class="sheet-view" id="sheet-view" data-tool="pan"></div>

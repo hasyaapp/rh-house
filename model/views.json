@@ -135,7 +135,7 @@
    "id": "burung",
    "group": "Orientasi",
    "name": "Mata burung dari jalan",
-   "meta": "dari timur · perspektif 35 mm · elevasi 30° · konteks tapak",
+   "meta": "dari timur · perspektif 35 mm · elevasi 30° · konteks tapak",
    "type": "persp",
    "eye": [
     -0.559,
@@ -302,7 +302,7 @@
    "id": "pot-a",
    "group": "Denah & potongan 3D",
    "name": "Potongan perspektif memanjang",
-   "meta": "AR-301 Potongan A · mata 1,60 m · 24 mm",
+   "meta": "AR-301 Potongan A · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     24.392,
@@ -327,7 +327,7 @@
    "id": "pot-c",
    "group": "Denah & potongan 3D",
    "name": "Potongan perspektif melintang",
-   "meta": "AR-302 Potongan C · mata 1,60 m · 24 mm",
+   "meta": "AR-302 Potongan C · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     12.889,
@@ -352,7 +352,7 @@
    "id": "jalan",
    "group": "Kedatangan",
    "name": "Dari seberang jalan",
-   "meta": "menghadap barat · perspektif satu titik · pagar, gerbang, atap · mata 1,60 m",
+   "meta": "menghadap barat · perspektif satu titik · pagar, gerbang, atap · mata 1,60 m",
    "type": "persp",
    "eye": [
     12.889,
@@ -373,7 +373,7 @@
    "id": "carport",
    "group": "Kedatangan",
    "name": "Carport ke pintu utama",
-   "meta": "menghadap tenggara, 8,1 m ke pintu P-1 · mata 1,60 m · 24 mm",
+   "meta": "menghadap tenggara, 8,1 m ke pintu P-1 · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     20.99,
@@ -394,7 +394,7 @@
    "id": "open-space",
    "group": "Ruang bersama",
    "name": "Open Space",
-   "meta": "dari pintu P-2, menghadap tenggara · mata 1,60 m · 24 mm",
+   "meta": "dari pintu P-2, menghadap tenggara · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     11.64,
@@ -415,7 +415,7 @@
    "id": "r-keluarga-makan-1",
    "group": "Ruang bersama",
    "name": "R. Keluarga + Makan (1)",
-   "meta": "dari tepi ruang, menghadap timur laut · mata 1,60 m · 24 mm",
+   "meta": "dari tepi ruang, menghadap timur laut · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     7.44,
@@ -436,7 +436,7 @@
    "id": "r-keluarga-makan-2",
    "group": "Ruang bersama",
    "name": "R. Keluarga + Makan (2)",
-   "meta": "dari sudut ruang, menghadap barat laut · mata 1,60 m · 24 mm",
+   "meta": "dari sudut ruang, menghadap barat laut · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     7.44,
@@ -457,7 +457,7 @@
    "id": "dapur",
    "group": "Ruang bersama",
    "name": "Dapur",
-   "meta": "dari tepi ruang, menghadap tenggara · mata 1,60 m · 18 mm",
+   "meta": "dari tepi ruang, menghadap tenggara · mata 1,60 m · 18 mm",
    "type": "persp",
    "eye": [
     6.39,
@@ -478,7 +478,7 @@
    "id": "mushola",
    "group": "Ruang bersama",
    "name": "Mushola",
-   "meta": "dari tepi ruang, menghadap barat laut · mata 1,60 m · 18 mm",
+   "meta": "dari tepi ruang, menghadap barat laut · mata 1,60 m · 18 mm",
    "type": "persp",
    "eye": [
     12.917,
@@ -499,7 +499,7 @@
    "id": "kantor",
    "group": "Ruang bersama",
    "name": "Kantor",
-   "meta": "dari sudut ruang, menghadap barat daya · mata 1,60 m · 24 mm",
+   "meta": "dari sudut ruang, menghadap barat daya · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     20.09,
@@ -520,7 +520,7 @@
    "id": "kamar-tamu",
    "group": "Ruang bersama",
    "name": "Kamar Tamu",
-   "meta": "dari sudut ruang, menghadap barat daya · mata 1,60 m · 18 mm",
+   "meta": "dari sudut ruang, menghadap barat daya · mata 1,60 m · 18 mm",
    "type": "persp",
    "eye": [
     14.19,
@@ -541,7 +541,7 @@
    "id": "r-tidur-utama",
    "group": "Ruang pribadi",
    "name": "R. Tidur Utama",
-   "meta": "dari tepi ruang, menghadap barat · mata 1,60 m · 18 mm",
+   "meta": "dari tepi ruang, menghadap barat · mata 1,60 m · 18 mm",
    "type": "persp",
    "eye": [
     4.49,
@@ -562,7 +562,7 @@
    "id": "r-tidur-1",
    "group": "Ruang pribadi",
    "name": "R. Tidur 1",
-   "meta": "dari pintu P-2, menghadap barat daya · mata 1,60 m · 18 mm",
+   "meta": "dari pintu P-2, menghadap barat daya · mata 1,60 m · 18 mm",
    "type": "persp",
    "eye": [
     8.74,
@@ -583,7 +583,7 @@
    "id": "r-tidur-2",
    "group": "Ruang pribadi",
    "name": "R. Tidur 2",
-   "meta": "dari pintu P-2, menghadap barat laut · mata 1,60 m · 18 mm",
+   "meta": "dari pintu P-2, menghadap barat laut · mata 1,60 m · 18 mm",
    "type": "persp",
    "eye": [
     11.74,
@@ -604,7 +604,7 @@
    "id": "laundry",
    "group": "Servis",
    "name": "Laundry",
-   "meta": "dari pintu P-3, menghadap tenggara · mata 1,60 m · 18 mm",
+   "meta": "dari pintu P-3, menghadap tenggara · mata 1,60 m · 18 mm",
    "type": "persp",
    "eye": [
     5.59,
@@ -625,7 +625,7 @@
    "id": "toilet-utama",
    "group": "Servis",
    "name": "Toilet Utama",
-   "meta": "dari ambang pintu P-3, menghadap timur · mata 1,60 m · 16 mm",
+   "meta": "dari ambang pintu P-3, menghadap timur · mata 1,60 m · 16 mm",
    "type": "persp",
    "eye": [
     4.913,
@@ -646,7 +646,7 @@
    "id": "toilet-tamu",
    "group": "Servis",
    "name": "Toilet Tamu",
-   "meta": "dari ambang pintu P-3, menghadap barat · mata 1,60 m · 16 mm",
+   "meta": "dari ambang pintu P-3, menghadap barat · mata 1,60 m · 16 mm",
    "type": "persp",
    "eye": [
     5.767,
@@ -667,7 +667,7 @@
    "id": "toilet-anak",
    "group": "Servis",
    "name": "Toilet Anak",
-   "meta": "dari ambang pintu P-3, menghadap barat laut · mata 1,60 m · 16 mm",
+   "meta": "dari ambang pintu P-3, menghadap barat laut · mata 1,60 m · 16 mm",
    "type": "persp",
    "eye": [
     9.762,
@@ -688,7 +688,7 @@
    "id": "toilet-kantor",
    "group": "Servis",
    "name": "Toilet Kantor",
-   "meta": "dari ambang pintu P-3, menghadap timur · mata 1,60 m · 16 mm",
+   "meta": "dari ambang pintu P-3, menghadap timur · mata 1,60 m · 16 mm",
    "type": "persp",
    "eye": [
     14.715,
@@ -709,7 +709,7 @@
    "id": "kolam",
    "group": "Luar ruang",
    "name": "Kolam & taman dalam",
-   "meta": "menghadap tenggara · mata 1,60 m · 24 mm",
+   "meta": "menghadap tenggara · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     20.695,
@@ -730,7 +730,7 @@
    "id": "taman-belakang",
    "group": "Luar ruang",
    "name": "Taman belakang",
-   "meta": "fasad barat, menghadap timur laut · perspektif dua titik · mata 1,60 m · 24 mm",
+   "meta": "fasad barat, menghadap timur laut · perspektif dua titik · mata 1,60 m · 24 mm",
    "type": "persp",
    "eye": [
     4.313,
