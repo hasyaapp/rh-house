@@ -5372,12 +5372,12 @@
   },
   {
    "id": 633,
-   "name": "Lantai area kering dan ruang basah (usulan)",
+   "name": "Lantai area kering dan shower (usulan)",
    "ded": [
     "AR-501",
     "AR-903"
    ],
-   "dasar": "usulan: granit 600 × 600 stone grey (F-06) di atas pelat lantai bertulang; area kering −0,10 miring 1% ke floor drain, ruang basah −0,15 miring 1% ke saluran memanjang di tepi bathtub"
+   "dasar": "usulan: granit 600 × 600 stone grey (F-06) di atas pelat lantai bertulang; area kering −0,10 miring 1% ke floor drain di pojok depan, shower −0,15 miring 1% ke saluran memanjang di dinding as E"
   },
   {
    "id": 634,
@@ -5409,38 +5409,37 @@
   },
   {
    "id": 637,
+   "name": "Wastafel 500 × 800 dengan kabinet gantung (usulan)",
+   "ded": [
+    "AR-903"
+   ],
+   "dasar": "usulan: kabinet gantung HPL motif kayu menempel dinding as B dekat pintu (as 4 + 975 s.d. as 5 − 75), meja granit 850 dari lantai, mangkuk keramik putih di atas meja, kran tinggi gun metal di meja"
+  },
+  {
+   "id": 638,
+   "name": "Cermin di atas wastafel (usulan)",
+   "ded": [
+    "AR-903"
+   ],
+   "dasar": "usulan: cermin 580 × 850 di dinding as B di atas meja wastafel, di tengah mangkuk; jendela J-3 di atas kloset tidak terhalang"
+  },
+  {
+   "id": 639,
    "name": "Floor drain area kering 100 × 100 (usulan)",
    "ded": [
     "AR-903",
     "PL-201"
    ],
-   "dasar": "usulan: floor drain kecil di as B + 1.025, as 4 + 1.425, di depan pintu geser kaca tempat kaki basah keluar dari ruang basah, tepat di atas jalur pipa bekas; lantai area kering miring 1% ke sini"
+   "dasar": "usulan: floor drain kecil di pojok depan area kering (as C + 150, as 4 + 225), di sudut kaca mati dan dinding depan, tidak di jalur jalan; lantai area kering miring 1% ke sini"
   },
   {
-   "id": 638,
+   "id": 640,
    "name": "Pintu P-3 dari walk-in, membuka ke walk-in (usulan)",
    "ded": [
     "AR-601",
     "AR-604"
    ],
-   "dasar": "usulan: pintu P-3 R0 yang sama, engsel tetap di sisi as C, daun dibalik membuka ke walk-in supaya tidak berayun di depan pintu kaca dan area handuk"
-  },
-  {
-   "id": 639,
-   "name": "Bathtub tanam 1.700 × 700 di dinding as E (usulan)",
-   "ded": [
-    "AR-903"
-   ],
-   "dasar": "usulan: bathtub akrilik putih di atas dudukan bata berlapis granit F-06 sepanjang dinding as E, tepi atas +0,45 (600 di atas lantai −0,15); buangan di ujung dekat as 5 dengan lubang periksa 300 × 300 di apron"
-  },
-  {
-   "id": 640,
-   "name": "Mixer bathtub dinding (usulan)",
-   "ded": [
-    "AR-903",
-    "PL-101"
-   ],
-   "dasar": "usulan: mixer air panas dan dingin di dinding as E di tengah bathtub (as 4 + 925), +0,70, gun metal seperti SH-01"
+   "dasar": "usulan: pintu P-3 R0 yang sama, engsel tetap di sisi as C, daun dibalik membuka ke walk-in supaya tidak berayun di depan wastafel dan bukaan shower"
   },
   {
    "id": 641,
@@ -5449,25 +5448,24 @@
     "AR-903",
     "PL-101"
    ],
-   "dasar": "usulan: shower tiang SH-01 toilet utama R0 pindah ke dinding as 4 di as C + 350, mixer 1.050 di atas lantai −0,15, di bawah kaca mati J-9; orang mandi di ujung depan, jauh dari pintu kaca"
+   "dasar": "usulan: shower tiang SH-01 toilet utama R0 pindah ke dinding as 4 di as C + 900, mixer 1.050 di atas lantai −0,15, di bawah kaca mati J-9; air menyembur ke arah dinding belakang, kaca mati melindungi area kloset"
   },
   {
    "id": 642,
-   "name": "Saluran memanjang 60 × 1.600 di tepi bathtub (usulan)",
+   "name": "Saluran memanjang 60 × 1.600 di dinding as E (usulan)",
    "ded": [
     "AR-903",
     "PL-201"
    ],
-   "dasar": "usulan: saluran stainless di tepi bathtub, as E − 835 s.d. as E − 775; lantai ruang basah miring 1% ke saluran ini, buangan di ujung dekat as 5"
+   "dasar": "usulan: saluran stainless sepanjang dinding as E, as E − 165 s.d. as E − 105; lantai shower miring 1% ke saluran ini, menjauhi bukaan masuk; buangan di ujung dekat as 5"
   },
   {
    "id": 643,
-   "name": "Dinding kaca ruang basah, pintu geser 750 (usulan)",
+   "name": "Kaca mati shower 950, tanpa pintu (usulan)",
    "ded": [
-    "AR-601",
     "AR-903"
    ],
-   "dasar": "usulan: kaca tempered 10 mm tanpa kusen di as C − 40 di atas sloof pengikat as C, tinggi 2.200 dari lantai ruang basah (+2,05): kaca mati 950 di depan (profil U dibaut ke KP C/4), pintu geser 750 di belakang dekat pintu masuk, daun di sisi kering menggeser 730 ke arah as 4 di depan kaca mati, rel atas stainless dari dinding as 4 ke dinding as 5 dibaut ke KP C/4 dan C/5"
+   "dasar": "usulan: kaca tempered 10 mm di as C + 300, dari dinding as 4 sepanjang 950 (as 4 + 75 s.d. as 4 + 1.025), tinggi 2.000 dari lantai shower (+1,85), profil U di dinding as 4, batang penguat stainless dari ujung atas kaca ke dinding as E; bukaan masuk 750 tanpa pintu di ujung belakang"
   },
   {
    "id": 644,
@@ -5482,6 +5480,82 @@
   },
   {
    "id": 645,
+   "name": "Lantai toilet kantor dicerminkan (usulan)",
+   "ded": [
+    "AR-501",
+    "AR-907"
+   ],
+   "dasar": "usulan: granit 600 × 600 stone grey (F-06); area kering −0,15 di depan (as 10 + 75 s.d. as 10 + 925), area basah −0,20 di belakang dengan floor drain, seperti R0 tetapi dicerminkan"
+  },
+  {
+   "id": 646,
+   "name": "Floor drain area basah toilet kantor (usulan)",
+   "ded": [
+    "AR-907",
+    "PL-201"
+   ],
+   "dasar": "usulan: floor drain FD-01 di area basah, as K − 191, as 12 − 376, di bawah kran FC-01; lantai area basah miring 1% ke sini"
+  },
+  {
+   "id": 647,
+   "name": "Lubang pintu baru di dinding depan toilet kantor (usulan)",
+   "ded": [
+    "AR-101",
+    "AR-601",
+    "AR-907"
+   ],
+   "dasar": "usulan: lubang 700 × 2.000 di dinding as 10 (as I + 75 s.d. as I + 775) dari lantai selasar, balok latei di atasnya (di bawah dak toren); sisi lubang diplester, ambang granit dengan ambang aluminium 20"
+  },
+  {
+   "id": 648,
+   "name": "Pintu P-3 toilet kantor dari selasar (usulan)",
+   "ded": [
+    "AR-601",
+    "AR-604",
+    "AR-907"
+   ],
+   "dasar": "usulan: pintu P-3-02 R0 yang sama dipindah ke dinding as 10 menghadap selasar, dicerminkan supaya tetap membuka ke dalam toilet dengan engsel di sisi as I; ambang di level selasar"
+  },
+  {
+   "id": 649,
+   "name": "Bekas lubang pintu P-3 diisi bata dan jalusi (usulan)",
+   "ded": [
+    "AR-101",
+    "AR-601",
+    "AR-907"
+   ],
+   "dasar": "usulan: lubang P-3-02 di dinding as 12 diisi bata di atas sloof, diangkur ke kolom praktis dan dinding; di atasnya jendela jalusi kaca buram 600 × 400 (ambang +1,45, kepala +1,85) untuk udara dan cahaya; sisi toilet granit sampai +0,75 lalu aci, sisi teras diaci"
+  },
+  {
+   "id": 650,
+   "name": "Jendela jalusi kaca buram 600 × 400 toilet kantor (usulan)",
+   "ded": [
+    "AR-601",
+    "AR-907"
+   ],
+   "dasar": "usulan: kusen aluminium putih 600 × 400 di bekas lubang pintu, 5 bilah kaca buram yang bisa diatur miringnya; tidak menonjol ke teras kantor"
+  },
+  {
+   "id": 651,
+   "name": "Kloset duduk TO-01 toilet kantor di depan (usulan)",
+   "ded": [
+    "AR-907",
+    "PL-101",
+    "PL-301"
+   ],
+   "dasar": "usulan: kloset TO-01 R0 dicerminkan ke area kering depan, menempel dinding as K menghadap selatan, sumbu as 10 + 500; tertutup dinding 550 di samping pintu sehingga tidak terlihat langsung dari selasar; jet washer ikut"
+  },
+  {
+   "id": 652,
+   "name": "Kran dinding FC-01 di area basah toilet kantor (usulan)",
+   "ded": [
+    "AR-907",
+    "PL-101"
+   ],
+   "dasar": "usulan: kran dinding FC-01 R0 dicerminkan ke area basah belakang di dinding as K, +0,45, di atas floor drain; untuk cebok dan wudhu"
+  },
+  {
+   "id": 653,
    "name": "Kloset CL-U1, AREA KERING USULAN",
    "ded": [
     "PL-101"
@@ -5489,7 +5563,7 @@
    "dasar": "Kloset, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset 200 mm di atas lantai di samping kloset, seperti CL-A3 R0; bukan dari DED)"
   },
   {
-   "id": 646,
+   "id": 654,
    "name": "Kloset CL-U2, AREA KERING USULAN",
    "ded": [
     "PL-301"
@@ -5497,7 +5571,7 @@
    "dasar": "Kloset, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301); tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
   },
   {
-   "id": 647,
+   "id": 655,
    "name": "Jet washer JW-U1, AREA KERING USULAN",
    "ded": [
     "PL-101"
@@ -5505,39 +5579,39 @@
    "dasar": "Jet washer, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
   },
   {
-   "id": 648,
-   "name": "Shower SW-U1, RUANG BASAH USULAN",
+   "id": 656,
+   "name": "Kran KR-U1, AREA KERING USULAN",
    "ded": [
     "PL-101"
    ],
-   "dasar": "Shower, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi 1050 mm dari lantai RUANG BASAH USULAN (sama dengan kran shower AR-903: 1.050 mm di atas lantai −0,15)"
+   "dasar": "Kran, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 550 mm (usulan: kran sudut di dalam kabinet wastafel)"
   },
   {
-   "id": 649,
-   "name": "Kran KR-U1, RUANG BASAH USULAN",
+   "id": 657,
+   "name": "Buangan wastafel BW-U1, AREA KERING USULAN",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Buangan wastafel, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai AREA KERING USULAN (lubang buang di lantai di dalam kabinet wastafel)"
+  },
+  {
+   "id": 658,
+   "name": "Shower SW-U1, SHOWER USULAN",
    "ded": [
     "PL-101"
    ],
-   "dasar": "Kran, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 850 mm (usulan: mixer bathtub di dinding as E, 250 di atas tepi bathtub)"
+   "dasar": "Shower, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi 1050 mm dari lantai SHOWER USULAN (sama dengan kran shower AR-903: 1.050 mm di atas lantai −0,15)"
   },
   {
-   "id": 650,
-   "name": "Buangan bathtub BT-U1, RUANG BASAH USULAN",
+   "id": 659,
+   "name": "Floor drain FD-U1, SHOWER USULAN",
    "ded": [
     "PL-201"
    ],
-   "dasar": "Buangan bathtub, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai RUANG BASAH USULAN (lubang buang di lantai di bawah ujung bathtub dekat as 5)"
+   "dasar": "Floor drain, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai SHOWER USULAN (rata lantai shower)"
   },
   {
-   "id": 651,
-   "name": "Floor drain FD-U1, RUANG BASAH USULAN",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "Floor drain, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai RUANG BASAH USULAN (rata lantai ruang basah)"
-  },
-  {
-   "id": 652,
+   "id": 660,
    "name": "Floor drain FD-U2, AREA KERING USULAN",
    "ded": [
     "PL-201"
@@ -5545,15 +5619,15 @@
    "dasar": "Floor drain, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai AREA KERING USULAN (rata lantai area kering)"
   },
   {
-   "id": 653,
-   "name": "Exhaust fan plafon EF-U1, RUANG BASAH USULAN",
+   "id": 661,
+   "name": "Exhaust fan plafon EF-U1, SHOWER USULAN",
    "ded": [
     "EL-101"
    ],
-   "dasar": "Exhaust fan plafon; usulan Usulan, belum di DED (lembar yang direvisi: EL-101); tinggi 3550 mm dari lantai RUANG BASAH USULAN (plafon miring (plafon +3,40 di titik ini), dikurangi lantai −0,15)"
+   "dasar": "Exhaust fan plafon; usulan Usulan, belum di DED (lembar yang direvisi: EL-101); tinggi 3550 mm dari lantai SHOWER USULAN (plafon miring (plafon +3,40 di titik ini), dikurangi lantai −0,15)"
   },
   {
-   "id": 654,
+   "id": 662,
    "name": "Saklar ganda S2-U1, WALK-IN",
    "ded": [
     "EL-101"
@@ -5561,7 +5635,63 @@
    "dasar": "Saklar ganda; usulan Usulan, belum di DED (lembar yang direvisi: EL-101); tinggi 1500 mm dari lantai WALK-IN (legenda EL-101/201/202: +1500 mm)"
   },
   {
-   "id": 655,
+   "id": 663,
+   "name": "Stop kontak tahan cuaca KKW-U1, AREA KERING USULAN",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak tahan cuaca; usulan Usulan, belum di DED (lembar yang direvisi: EL-201); tinggi tidak tertulis di DED, 3D memakai usulan 1250 mm (usulan: 400 di atas meja wastafel)"
+  },
+  {
+   "id": 664,
+   "name": "Kloset CL-U3, TOILET KANTOR",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kloset, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset 200 mm di atas lantai di samping kloset, seperti CL-A2 R0; bukan dari DED)"
+  },
+  {
+   "id": 665,
+   "name": "Kloset CL-U4, TOILET KANTOR",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "Kloset, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301); tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 666,
+   "name": "Jet washer JW-U2, TOILET KANTOR",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Jet washer, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 667,
+   "name": "Kran KR-U2, SHOWER TOILET KANTOR",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 650 mm (tinggi kran FC-01 di model R0: +0,45)"
+  },
+  {
+   "id": 668,
+   "name": "Floor drain FD-U3, SHOWER TOILET KANTOR",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Floor drain, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai SHOWER TOILET KANTOR (rata lantai area basah)"
+  },
+  {
+   "id": 669,
+   "name": "Saklar tunggal S1-U1, TOILET KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; usulan Usulan, belum di DED (lembar yang direvisi: EL-101); tinggi 1500 mm dari lantai TOILET KANTOR (legenda EL-101: single switch (+1500 mm))"
+  },
+  {
+   "id": 670,
    "name": "Pipa air kotor Ø 4\" kotor-U1",
    "ded": [
     "PL-301"
@@ -5569,7 +5699,7 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 656,
+   "id": 671,
    "name": "Pipa air bekas Ø 3\" bekas-U1",
    "ded": [
     "PL-201"
@@ -5577,7 +5707,7 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 657,
+   "id": 672,
    "name": "Pipa air bekas Ø 3\" bekas-U2",
    "ded": [
     "PL-201"
@@ -5585,7 +5715,7 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 658,
+   "id": 673,
    "name": "Pipa air bersih Ø 1/2\" bersih-U1",
    "ded": [
     "PL-101"
@@ -5593,7 +5723,7 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 659,
+   "id": 674,
    "name": "Pipa air bersih Ø 1/2\" bersih-U2",
    "ded": [
     "PL-101"
@@ -5601,7 +5731,7 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 660,
+   "id": 675,
    "name": "Pipa air bersih Ø 1/2\" bersih-U3",
    "ded": [
     "PL-101"
@@ -5609,12 +5739,20 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 661,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U4",
+   "id": 676,
+   "name": "Pipa air kotor Ø 4\" kotor-U2",
    "ded": [
-    "PL-101"
+    "PL-301"
    ],
-   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 677,
+   "name": "Pipa air bekas Ø 3\" bekas-U3",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   }
  ],
  "materials": {
