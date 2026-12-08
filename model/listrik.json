@@ -244,11 +244,11 @@
    "jenis": "DL",
    "x": 7.068,
    "y": 25.311,
-   "ruang": "SELASAR UTARA",
+   "ruang": "SELASAR BARAT",
    "ffl": -0.2,
-   "fflRuang": "SELASAR UTARA",
+   "fflRuang": "SELASAR BARAT",
    "tinggi": 3.504,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR BARAT −0,20",
    "arah": null,
    "saklar": "S2-05",
    "lembar": [
@@ -268,11 +268,11 @@
    "jenis": "DL",
    "x": 10.568,
    "y": 25.311,
-   "ruang": "SELASAR UTARA",
+   "ruang": "SELASAR BARAT",
    "ffl": -0.2,
-   "fflRuang": "SELASAR UTARA",
+   "fflRuang": "SELASAR BARAT",
    "tinggi": 3.504,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR BARAT −0,20",
    "arah": null,
    "saklar": "S2-05",
    "lembar": [
@@ -292,11 +292,11 @@
    "jenis": "DL",
    "x": 14.069,
    "y": 25.311,
-   "ruang": "SELASAR UTARA",
+   "ruang": "SELASAR BARAT",
    "ffl": -0.2,
-   "fflRuang": "SELASAR UTARA",
+   "fflRuang": "SELASAR BARAT",
    "tinggi": 3.504,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR BARAT −0,20",
    "arah": null,
    "saklar": "S2-05",
    "lembar": [
@@ -384,7 +384,7 @@
    "tinggi": null,
    "tinggiDasar": null,
    "usulan": 3.829,
-   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,83 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00.",
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,83 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00.",
    "arah": null,
    "garis": [
     [
@@ -417,7 +417,7 @@
    "tinggi": null,
    "tinggiDasar": null,
    "usulan": 3.808,
-   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,81 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00.",
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,81 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00.",
    "arah": null,
    "garis": [
     [
@@ -473,7 +473,7 @@
    "ffl": -0.1,
    "fflRuang": "LAUNDRY",
    "tinggi": 3.985,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,89 di titik ini, dikurangi lantai LAUNDRY −0,10",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,89 di titik ini, dikurangi lantai LAUNDRY −0,10",
    "arah": null,
    "saklar": "S2-05",
    "lembar": [
@@ -497,7 +497,7 @@
    "ffl": -0.05,
    "fflRuang": "TOILET ANAK",
    "tinggi": 4.128,
-   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +4,08 di titik ini, dikurangi lantai TOILET ANAK −0,05",
+   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +4,08 di titik ini, dikurangi lantai TOILET ANAK −0,05",
    "arah": null,
    "saklar": "S1-03",
    "lembar": [
@@ -517,7 +517,7 @@
    "ffl": -0.1,
    "fflRuang": "TERAS KANTOR",
    "tinggi": 3.306,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,21 di titik ini, dikurangi lantai TERAS KANTOR −0,10",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,21 di titik ini, dikurangi lantai TERAS KANTOR −0,10",
    "arah": null,
    "saklar": "S2-01",
    "lembar": [
@@ -570,7 +570,7 @@
    "ffl": 0.0,
    "fflRuang": "R. TIDUR 1",
    "tinggi": 4.314,
-   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +4,31 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +4,31 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00",
    "arah": null,
    "saklar": "S2-02",
    "lembar": [
@@ -593,7 +593,7 @@
    "ffl": 0.0,
    "fflRuang": "R. TIDUR 2",
    "tinggi": 3.805,
-   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,80 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,80 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00",
    "arah": null,
    "saklar": "S2-03",
    "lembar": [
@@ -826,7 +826,7 @@
    "ffl": -0.15,
    "fflRuang": "TOILET KANTOR",
    "tinggi": 3.356,
-   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,21 di titik ini, dikurangi lantai TOILET KANTOR −0,15",
+   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,21 di titik ini, dikurangi lantai TOILET KANTOR −0,15",
    "arah": null,
    "saklar": "S1-02",
    "lembar": [
@@ -900,7 +900,7 @@
    "ffl": -0.5,
    "fflRuang": "SELASAR",
    "tinggi": 4.087,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,59 di titik ini, dikurangi lantai SELASAR −0,50",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,59 di titik ini, dikurangi lantai SELASAR −0,50",
    "arah": null,
    "saklar": "S2-06",
    "lembar": [
@@ -969,7 +969,7 @@
    "ffl": 0.0,
    "fflRuang": "DAPUR",
    "tinggi": 4.149,
-   "tinggiDasar": "plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00",
    "arah": null,
    "saklar": "S2-07",
    "lembar": [
@@ -1080,7 +1080,7 @@
    "tinggi": null,
    "tinggiDasar": null,
    "usulan": 3.498,
-   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.",
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.",
    "arah": null,
    "garis": [
     [
@@ -1113,7 +1113,7 @@
    "tinggi": null,
    "tinggiDasar": null,
    "usulan": 4.149,
-   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00.",
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00.",
    "arah": null,
    "garis": [
     [
@@ -1170,7 +1170,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.458,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-08",
    "lembar": [
@@ -1213,7 +1213,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.663,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-08",
    "lembar": [
@@ -1237,7 +1237,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.458,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-08",
    "lembar": [
@@ -1257,7 +1257,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.663,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-08",
    "lembar": [
@@ -1281,7 +1281,7 @@
    "ffl": 0.1,
    "fflRuang": "MUSHOLA",
    "tinggi": 3.499,
-   "tinggiDasar": "plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10",
    "arah": null,
    "saklar": "S2-09",
    "lembar": [
@@ -1305,7 +1305,7 @@
    "tinggi": null,
    "tinggiDasar": null,
    "usulan": 3.19,
-   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,29 di titik ini, dikurangi lantai MUSHOLA +0,10.",
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,29 di titik ini, dikurangi lantai MUSHOLA +0,10.",
    "arah": null,
    "garis": [
     [
@@ -1336,7 +1336,7 @@
    "ffl": -0.1,
    "fflRuang": "R. TRANSIT",
    "tinggi": 4.249,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai R. TRANSIT −0,10",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +4,15 di titik ini, dikurangi lantai R. TRANSIT −0,10",
    "arah": null,
    "saklar": "S1-04",
    "lembar": [
@@ -1360,7 +1360,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.663,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-08",
    "lembar": [
@@ -1384,7 +1384,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.458,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-08",
    "lembar": [
@@ -1404,7 +1404,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.458,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-08",
    "lembar": [
@@ -1454,7 +1454,7 @@
    "tinggi": null,
    "tinggiDasar": null,
    "usulan": 3.498,
-   "usulanDasar": "Usulan, bukan dari DED: strip di tengah ruang (jarak ke muka dinding terdekat 431 mm) di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.",
+   "usulanDasar": "Usulan, bukan dari DED: strip di tengah ruang (jarak ke muka dinding terdekat 431 mm) di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.",
    "arah": null,
    "garis": [
     [
@@ -1485,7 +1485,7 @@
    "ffl": 0.0,
    "fflRuang": "R. TIDUR UTAMA",
    "tinggi": 3.68,
-   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
    "arah": null,
    "saklar": "S2-11",
    "lembar": [
@@ -1510,7 +1510,7 @@
    "ffl": 0.0,
    "fflRuang": "R. TIDUR UTAMA",
    "tinggi": 4.619,
-   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,62 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +4,62 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
    "arah": null,
    "saklar": "S2-11",
    "lembar": [
@@ -1647,7 +1647,7 @@
    "ffl": 0.0,
    "fflRuang": "SELASAR ±0.00",
    "tinggi": 3.795,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
    "arah": null,
    "saklar": "S2-12",
    "lembar": [
@@ -1673,7 +1673,7 @@
    "tinggi": null,
    "tinggiDasar": null,
    "usulan": 3.442,
-   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,44 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00.",
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +3,44 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00.",
    "arah": null,
    "garis": [
     [
@@ -1733,7 +1733,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.343,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-10",
    "lembar": [
@@ -1753,7 +1753,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.343,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-10",
    "lembar": [
@@ -1773,7 +1773,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.343,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-10",
    "lembar": [
@@ -1793,7 +1793,7 @@
    "ffl": 0.0,
    "fflRuang": "R. KELUARGA + MAKAN",
    "tinggi": 4.343,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
    "arah": null,
    "saklar": "S2-10",
    "lembar": [
@@ -1813,7 +1813,7 @@
    "ffl": 0.0,
    "fflRuang": "SELASAR ±0.00",
    "tinggi": 3.795,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
    "arah": null,
    "saklar": "S2-12",
    "lembar": [
@@ -1898,7 +1898,7 @@
    "ffl": 0.0,
    "fflRuang": "SELASAR ±0.00",
    "tinggi": 3.795,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
    "arah": null,
    "saklar": "S2-12",
    "lembar": [
@@ -1922,7 +1922,7 @@
    "ffl": 0.0,
    "fflRuang": "R. TIDUR UTAMA",
    "tinggi": 3.68,
-   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
    "arah": null,
    "saklar": "S2-11",
    "lembar": [
@@ -1945,7 +1945,7 @@
    "ffl": 0.0,
    "fflRuang": "R. TIDUR UTAMA",
    "tinggi": 4.055,
-   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,05 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,05 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
    "arah": null,
    "saklar": "S2-11",
    "lembar": [
@@ -2020,7 +2020,7 @@
    "ffl": 0.1,
    "fflRuang": "OPEN SPACE",
    "tinggi": 3.721,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10",
    "arah": null,
    "saklar": "S2-12",
    "lembar": [
@@ -2040,7 +2040,7 @@
    "ffl": 0.1,
    "fflRuang": "OPEN SPACE",
    "tinggi": 3.721,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10",
    "arah": null,
    "saklar": "S2-12",
    "lembar": [
@@ -2063,7 +2063,7 @@
    "ffl": 0.1,
    "fflRuang": "KAMAR TAMU",
    "tinggi": 3.682,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,78 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,78 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
    "arah": null,
    "saklar": "S2-13",
    "lembar": [
@@ -2086,7 +2086,7 @@
    "ffl": 0.1,
    "fflRuang": "KAMAR TAMU",
    "tinggi": 3.327,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,43 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,43 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
    "arah": null,
    "saklar": "S2-13",
    "lembar": [
@@ -2109,7 +2109,7 @@
    "ffl": 0.0,
    "fflRuang": "WALK-IN",
    "tinggi": 3.721,
-   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,72 di titik ini, dikurangi lantai WALK-IN ±0,00",
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,72 di titik ini, dikurangi lantai WALK-IN ±0,00",
    "arah": null,
    "saklar": "S1-05",
    "lembar": [
@@ -2189,7 +2189,7 @@
    "tinggi": null,
    "tinggiDasar": null,
    "usulan": 3.203,
-   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,30 di titik ini, dikurangi lantai KAMAR TAMU +0,10.",
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,30 di titik ini, dikurangi lantai KAMAR TAMU +0,10.",
    "arah": null,
    "garis": [
     [
@@ -2220,7 +2220,7 @@
    "ffl": -0.1,
    "fflRuang": "TOILET",
    "tinggi": 3.43,
-   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,33 di titik ini, dikurangi lantai TOILET −0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,33 di titik ini, dikurangi lantai TOILET −0,10",
    "arah": null,
    "saklar": "S1-06",
    "lembar": [
@@ -2243,7 +2243,7 @@
    "ffl": -0.1,
    "fflRuang": "TOILET TAMU",
    "tinggi": 3.415,
-   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,32 di titik ini, dikurangi lantai TOILET TAMU −0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,32 di titik ini, dikurangi lantai TOILET TAMU −0,10",
    "arah": null,
    "saklar": "S1-07",
    "lembar": [
@@ -2266,7 +2266,7 @@
    "ffl": 0.1,
    "fflRuang": "KAMAR TAMU",
    "tinggi": 3.145,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
    "arah": null,
    "saklar": "S2-13",
    "lembar": [
@@ -2291,7 +2291,7 @@
    "ffl": 0.1,
    "fflRuang": "KAMAR TAMU",
    "tinggi": 3.145,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
    "arah": null,
    "saklar": "S2-13",
    "lembar": [
@@ -2316,7 +2316,7 @@
    "ffl": 0.1,
    "fflRuang": "OPEN SPACE",
    "tinggi": 3.114,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10",
    "arah": null,
    "saklar": "S2-12",
    "lembar": [
@@ -2339,7 +2339,7 @@
    "ffl": 0.1,
    "fflRuang": "OPEN SPACE",
    "tinggi": 3.114,
-   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10",
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10",
    "arah": null,
    "saklar": "S2-12",
    "lembar": [

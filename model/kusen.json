@@ -248,7 +248,7 @@
     "AR-613"
    ],
    "jumlah": 1,
-   "catatan": "Kepala 3.400 (ujung selatan) s.d. 3.800 (ujung utara) dari FFL +0,10, mengikuti kemiringan atap (AR-613)."
+   "catatan": "Kepala 3.400 (ujung timur) s.d. 3.800 (ujung barat) dari FFL +0,10, mengikuti kemiringan atap (AR-613)."
   },
   "J-9": {
    "nama": "Kaca mati",
@@ -355,7 +355,7 @@
     "tinggi": 2.42,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke R. KELUARGA + MAKAN, poros pivot di ujung selatan (dekat as 9)",
+   "arah": "daun membuka ke R. KELUARGA + MAKAN, poros pivot di ujung timur (dekat as 9)",
    "lembar": [
     "AR-601",
     "AR-603",
@@ -396,7 +396,7 @@
     "tinggi": 2.42,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke TERAS, poros pivot di ujung selatan (dekat as 3)",
+   "arah": "daun membuka ke TERAS, poros pivot di ujung timur (dekat as 3)",
    "lembar": [
     "AR-601",
     "AR-603",
@@ -438,7 +438,7 @@
     "tinggi": 2.32,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke KANTOR, poros pivot di ujung selatan (dekat as 12)",
+   "arah": "daun membuka ke KANTOR, poros pivot di ujung timur (dekat as 12)",
    "lembar": [
     "AR-601",
     "AR-603"
@@ -476,7 +476,7 @@
     "tinggi": 2.32,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke R. TIDUR 1, poros pivot di ujung selatan (dekat as 10)",
+   "arah": "daun membuka ke R. TIDUR 1, poros pivot di ujung timur (dekat as 10)",
    "lembar": [
     "AR-601",
     "AR-603"
@@ -514,7 +514,7 @@
     "tinggi": 2.32,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke R. TIDUR 2, poros pivot di ujung selatan (dekat as 10)",
+   "arah": "daun membuka ke R. TIDUR 2, poros pivot di ujung timur (dekat as 10)",
    "lembar": [
     "AR-601",
     "AR-603",
@@ -555,7 +555,7 @@
     "tinggi": 2.32,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke R. TIDUR UTAMA, poros pivot di ujung selatan (dekat as 6)",
+   "arah": "daun membuka ke R. TIDUR UTAMA, poros pivot di ujung timur (dekat as 6)",
    "lembar": [
     "AR-601",
     "AR-603",
@@ -594,7 +594,7 @@
     "tinggi": 2.32,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke KAMAR TAMU, poros pivot di ujung utara (dekat as 6)",
+   "arah": "daun membuka ke KAMAR TAMU, poros pivot di ujung barat (dekat as 6)",
    "lembar": [
     "AR-601",
     "AR-603",
@@ -611,7 +611,7 @@
    "obj": 110,
    "ruang": [
     "TERAS TENGAH",
-    "luar sisi barat (tanpa nama ruang di AR-101)"
+    "luar sisi selatan (tanpa nama ruang di AR-101)"
    ],
    "ffl": -0.05,
    "fflRuang": "TERAS TENGAH",
@@ -633,7 +633,7 @@
     "tinggi": 2.32,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke luar sisi barat (tanpa nama ruang di AR-101), poros pivot di ujung selatan (dekat as 2)",
+   "arah": "daun membuka ke luar sisi selatan (tanpa nama ruang di AR-101), poros pivot di ujung timur (dekat as 2)",
    "lembar": [
     "AR-601",
     "AR-603"
@@ -651,7 +651,7 @@
    "obj": 104,
    "ruang": [
     "LAUNDRY",
-    "SELASAR UTARA"
+    "SELASAR BARAT"
    ],
    "ffl": -0.1,
    "fflRuang": "LAUNDRY",
@@ -673,7 +673,7 @@
     "tinggi": 2.02,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke LAUNDRY, engsel di ujung utara (dekat as 15)",
+   "arah": "daun membuka ke LAUNDRY, engsel di ujung barat (dekat as 15)",
    "lembar": [
     "AR-601",
     "AR-604",
@@ -681,7 +681,7 @@
    ],
    "catatan": [
     "Celah denah AR-601 800 (kusen 700 + daun). Dipakai kusen P-3 700 di sisi engsel, sisa ±100 diisi dinding bata (docs/spesifikasi-teknis.md §15 no. 2).",
-    "Lantai SELASAR UTARA −0,20 lebih rendah 100 dari lantai LAUNDRY −0,10: ada turunan di ambang."
+    "Lantai SELASAR BARAT −0,20 lebih rendah 100 dari lantai LAUNDRY −0,10: ada turunan di ambang."
    ],
    "cek": [
     "Cocok dengan AR-301 Potongan A: tinggi 2.000, ambang 0 dari garis lantai gambar."
@@ -715,7 +715,7 @@
     "tinggi": 2.02,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke TOILET KANTOR, engsel di ujung barat (dekat as I)",
+   "arah": "daun membuka ke TOILET KANTOR, engsel di ujung selatan (dekat as I)",
    "lembar": [
     "AR-601",
     "AR-604"
@@ -754,7 +754,7 @@
     "tinggi": 2.02,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke TOILET ANAK, engsel di ujung barat (dekat as F)",
+   "arah": "daun membuka ke TOILET ANAK, engsel di ujung selatan (dekat as F)",
    "lembar": [
     "AR-601",
     "AR-604",
@@ -796,7 +796,7 @@
     "tinggi": 2.02,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke TOILET, engsel di ujung timur (dekat as C)",
+   "arah": "daun membuka ke TOILET, engsel di ujung utara (dekat as C)",
    "lembar": [
     "AR-601",
     "AR-604"
@@ -835,7 +835,7 @@
     "tinggi": 2.02,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke TOILET TAMU, engsel di ujung barat (dekat as C)",
+   "arah": "daun membuka ke TOILET TAMU, engsel di ujung selatan (dekat as C)",
    "lembar": [
     "AR-601",
     "AR-604"
@@ -874,7 +874,7 @@
     "tinggi": 2.02,
     "ambang": 0.0
    },
-   "arah": "daun membuka ke GUDANG, engsel di ujung barat (dekat as H)",
+   "arah": "daun membuka ke GUDANG, engsel di ujung selatan (dekat as H)",
    "lembar": [
     "AR-601",
     "AR-604"
@@ -1275,7 +1275,7 @@
    "obj": 30,
    "ruang": [
     "KANTOR",
-    "SELASAR UTARA"
+    "SELASAR BARAT"
    ],
    "ffl": 0.0,
    "fflRuang": "KANTOR",
@@ -1382,7 +1382,7 @@
     "AR-301"
    ],
    "catatan": [
-    "Sisi atas kaca miring mengikuti atap: kepala 3.400 dari lantai di ujung selatan (as 5), 3.800 di ujung utara (as 6); ujung utara lebih tinggi juga terlihat di AR-301 Potongan A. AR-613: ketinggian dan kemiringan kaca mengikuti ukuran atap di lapangan.",
+    "Sisi atas kaca miring mengikuti atap: kepala 3.400 dari lantai di ujung timur (as 5), 3.800 di ujung barat (as 6); ujung barat lebih tinggi juga terlihat di AR-301 Potongan A. AR-613: ketinggian dan kemiringan kaca mengikuti ukuran atap di lapangan.",
     "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
    ],
    "cek": []
@@ -1540,7 +1540,7 @@
     "AR-301"
    ],
    "catatan": [
-    "Kaca 4.120 menerus di atas kolom praktis di as H, 390 s.d. 540 di utara as 6 (kolom yang mengapit PS-3). Kolom itu harus berhenti di balok bawah kaca +3,10; kalau kolom naik sampai balok atas, kaca terpotong. Tunggu jawaban arsitek.",
+    "Kaca 4.120 menerus di atas kolom praktis di as H, 390 s.d. 540 di barat as 6 (kolom yang mengapit PS-3). Kolom itu harus berhenti di balok bawah kaca +3,10; kalau kolom naik sampai balok atas, kaca terpotong. Tunggu jawaban arsitek.",
     "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
    ],
    "cek": [
@@ -1802,7 +1802,7 @@
   },
   {
    "tempat": "Letak P-2 di tabel tipe",
-   "ded": "Tabel AR-603 kolom POSITION: \"R. TIDUR & R. TAMU\". Denah AR-601: P-2-01 antara KANTOR dan TERAS KANTOR, P-2-02 antara R. TIDUR 1 dan LOBI, P-2-03 antara R. TIDUR 2 dan LOBI, P-2-04 antara R. TIDUR UTAMA dan R. KELUARGA + MAKAN, P-2-05 antara KAMAR TAMU dan OPEN SPACE, P-2-06 antara TERAS TENGAH dan luar sisi barat (tanpa nama ruang di AR-101).",
+   "ded": "Tabel AR-603 kolom POSITION: \"R. TIDUR & R. TAMU\". Denah AR-601: P-2-01 antara KANTOR dan TERAS KANTOR, P-2-02 antara R. TIDUR 1 dan LOBI, P-2-03 antara R. TIDUR 2 dan LOBI, P-2-04 antara R. TIDUR UTAMA dan R. KELUARGA + MAKAN, P-2-05 antara KAMAR TAMU dan OPEN SPACE, P-2-06 antara TERAS TENGAH dan luar sisi selatan (tanpa nama ruang di AR-101).",
    "dipakai": "letak dari denah kusen",
    "lembar": [
     "AR-603",

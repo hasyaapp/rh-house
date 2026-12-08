@@ -5087,7 +5087,7 @@
   },
   {
    "tempat": "Taman tanpa label FFL",
-   "ded": "AR-101 hanya memberi 5 label FFL taman (−0,25 taman barat, −0,35 taman utara, −0,35 taman timur); TAMAN MIRING di depan teras tengah dan sudut taman di antara label yang berbeda tidak diberi muka.",
+   "ded": "AR-101 hanya memberi 5 label FFL taman (−0,25 taman selatan, −0,35 taman barat, −0,35 taman utara); TAMAN MIRING di depan teras tengah dan sudut taman di antara label yang berbeda tidak diberi muka.",
    "dipakai": "muka label FFL taman terdekat",
    "lembar": [
     "AR-101"

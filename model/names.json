@@ -28,7 +28,7 @@
   },
   {
    "id": 3,
-   "name": "Roster kerawang K3 laundry barat",
+   "name": "Roster kerawang K3 laundry selatan",
    "ded": [
     "AR-101",
     "AR-702"
@@ -37,7 +37,7 @@
   },
   {
    "id": 4,
-   "name": "Roster kerawang K4 laundry utara",
+   "name": "Roster kerawang K4 laundry barat",
    "ded": [
     "AR-101",
     "AR-702"
@@ -75,19 +75,19 @@
    "id": 8,
    "name": "Kitchen set, meja island & kabinet tinggi R. Makan",
    "ded": [],
-   "dasar": "perabot di bagian utara R. keluarga + makan; DED tidak memberi kode perabot"
+   "dasar": "perabot di bagian barat R. keluarga + makan; DED tidak memberi kode perabot"
   },
   {
    "id": 9,
    "name": "Sofa, meja & dinding TV R. Keluarga",
    "ded": [],
-   "dasar": "perabot di bagian selatan R. keluarga + makan; DED tidak memberi kode perabot"
+   "dasar": "perabot di bagian timur R. keluarga + makan; DED tidak memberi kode perabot"
   },
   {
    "id": 10,
    "name": "Kitchen set dapur",
    "ded": [],
-   "dasar": "kabinet atas dan bawah sepanjang dinding selatan dapur; DED tidak memberi kode perabot"
+   "dasar": "kabinet atas dan bawah sepanjang dinding timur dapur; DED tidak memberi kode perabot"
   },
   {
    "id": 11,
@@ -95,7 +95,7 @@
    "ded": [
     "AR-608"
    ],
-   "dasar": "blok 150 × 150 setinggi J-1 (0 s.d. 400) di ujung barat J-1"
+   "dasar": "blok 150 × 150 setinggi J-1 (0 s.d. 400) di ujung selatan J-1"
   },
   {
    "id": 12,
@@ -108,13 +108,13 @@
   },
   {
    "id": 13,
-   "name": "Blok tumpuan kanopi di dinding timur carport",
+   "name": "Blok tumpuan kanopi di dinding utara carport",
    "ded": [],
    "dasar": "blok 150 × 300, +2,30 s.d. +2,50 DED, dari puncak dinding ke bawah kanopi; tidak berlabel di DED"
   },
   {
    "id": 14,
-   "name": "Blok tumpuan kanopi di dinding timur carport",
+   "name": "Blok tumpuan kanopi di dinding utara carport",
    "ded": [],
    "dasar": "blok 150 × 600, +2,30 s.d. +2,50 DED, dari puncak dinding ke bawah kanopi; tidak berlabel di DED"
   },
@@ -125,7 +125,7 @@
     "AR-602",
     "AR-614"
    ],
-   "dasar": "kaca 1.650 di +2,70 s.d. +3,70 dinding utara toilet anak = J-11 denah AR-602"
+   "dasar": "kaca 1.650 di +2,70 s.d. +3,70 dinding barat toilet anak = J-11 denah AR-602"
   },
   {
    "id": 16,
@@ -187,7 +187,7 @@
     "AR-502",
     "STR-014"
    ],
-   "dasar": "plat dengan denah sama dengan DAK TOREN +2,85 AR-102 (sisi selatan miring)"
+   "dasar": "plat dengan denah sama dengan DAK TOREN +2,85 AR-102 (sisi timur miring)"
   },
   {
    "id": 23,
@@ -211,7 +211,7 @@
    "id": 25,
    "name": "Kotak kecil di dinding R. Keluarga",
    "ded": [],
-   "dasar": "kotak 150 × 250 × 400 di ujung barat dinding TV; tidak ditemukan padanannya di DED"
+   "dasar": "kotak 150 × 250 × 400 di ujung selatan dinding TV; tidak ditemukan padanannya di DED"
   },
   {
    "id": 26,
@@ -231,15 +231,15 @@
   },
   {
    "id": 28,
-   "name": "Blok beton kecil di sisi timur sirip kolam",
+   "name": "Blok beton kecil di sisi utara sirip kolam",
    "ded": [],
-   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip timur; tidak berlabel di DED"
+   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip utara kolam; tidak berlabel di DED"
   },
   {
    "id": 29,
-   "name": "Blok beton kecil di sisi timur sirip kolam",
+   "name": "Blok beton kecil di sisi utara sirip kolam",
    "ded": [],
-   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip timur; tidak berlabel di DED"
+   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip utara kolam; tidak berlabel di DED"
   },
   {
    "id": 30,
@@ -248,49 +248,49 @@
     "AR-601",
     "AR-611"
    ],
-   "dasar": "kaca 4.750 di +0,80 s.d. +2,00 dinding utara kantor = J-6"
+   "dasar": "kaca 4.750 di +0,80 s.d. +2,00 dinding barat kantor = J-6"
   },
   {
    "id": 31,
-   "name": "Blok beton kecil di kaki sirip timur",
+   "name": "Blok beton kecil di kaki sirip utara kolam",
    "ded": [],
    "dasar": "blok 250 × 200 × 200 di −0,20 s.d. ±0,00 di ujung kolam; tidak berlabel di DED"
   },
   {
    "id": 32,
-   "name": "Blok beton kecil di kaki sirip timur",
+   "name": "Blok beton kecil di kaki sirip utara kolam",
    "ded": [],
    "dasar": "blok 250 × 200 × 200 di −0,20 s.d. ±0,00 di ujung kolam; tidak berlabel di DED"
   },
   {
    "id": 33,
+   "name": "Roster kerawang K5 mushola barat",
+   "ded": [
+    "AR-101",
+    "AR-703",
+    "AR-704"
+   ],
+   "dasar": "roster 2.483 sisi barat mushola, +0,10 s.d. +2,80 = K5 AR-703"
+  },
+  {
+   "id": 34,
    "name": "Roster kerawang K5 mushola utara",
    "ded": [
     "AR-101",
     "AR-703",
     "AR-704"
    ],
-   "dasar": "roster 2.483 sisi utara mushola, +0,10 s.d. +2,80 = K5 AR-703"
+   "dasar": "roster 2.850 sisi utara mushola, +0,10 s.d. +2,80 = K5 AR-703"
   },
   {
-   "id": 34,
+   "id": 35,
    "name": "Roster kerawang K5 mushola timur",
    "ded": [
     "AR-101",
     "AR-703",
     "AR-704"
    ],
-   "dasar": "roster 2.850 sisi timur mushola, +0,10 s.d. +2,80 = K5 AR-703"
-  },
-  {
-   "id": 35,
-   "name": "Roster kerawang K5 mushola selatan",
-   "ded": [
-    "AR-101",
-    "AR-703",
-    "AR-704"
-   ],
-   "dasar": "roster 2.383 sisi selatan mushola, +0,10 s.d. +2,80 = K5 AR-703"
+   "dasar": "roster 2.383 sisi timur mushola, +0,10 s.d. +2,80 = K5 AR-703"
   },
   {
    "id": 36,
@@ -338,9 +338,9 @@
   },
   {
    "id": 41,
-   "name": "Lemari pakaian walk-in sisi barat",
+   "name": "Lemari pakaian walk-in sisi selatan",
    "ded": [],
-   "dasar": "lemari setinggi ±3,2 m di sisi barat walk-in; DED tidak memberi kode perabot"
+   "dasar": "lemari setinggi ±3,2 m di sisi selatan walk-in; DED tidak memberi kode perabot"
   },
   {
    "id": 42,
@@ -404,9 +404,9 @@
   },
   {
    "id": 49,
-   "name": "Lemari walk-in sisi timur",
+   "name": "Lemari walk-in sisi utara",
    "ded": [],
-   "dasar": "kotak lemari setinggi ±3,1 m di sisi timur walk-in; DED tidak memberi kode perabot"
+   "dasar": "kotak lemari setinggi ±3,1 m di sisi utara walk-in; DED tidak memberi kode perabot"
   },
   {
    "id": 50,
@@ -415,7 +415,7 @@
     "AR-601",
     "AR-603"
    ],
-   "dasar": "pintu pivot 1.200 di dinding timur R. keluarga = P-1 AR-601"
+   "dasar": "pintu pivot 1.200 di dinding utara R. keluarga = P-1 AR-601"
   },
   {
    "id": 51,
@@ -433,7 +433,7 @@
     "AR-601",
     "AR-609"
    ],
-   "dasar": "jendela 645 × 1.600 di +1,25 dinding barat shower toilet utama = J-3"
+   "dasar": "jendela 645 × 1.600 di +1,25 dinding selatan shower toilet utama = J-3"
   },
   {
    "id": 53,
@@ -515,7 +515,7 @@
   },
   {
    "id": 62,
-   "name": "Kolom ujung barat roster K1",
+   "name": "Kolom ujung selatan roster K1",
    "ded": [
     "AR-101"
    ],
@@ -544,19 +544,19 @@
     "AR-601",
     "AR-607"
    ],
-   "dasar": "pintu kaca 3.950 di dinding selatan kantor = PJ-1 AR-607"
+   "dasar": "pintu kaca 3.950 di dinding timur kantor = PJ-1 AR-607"
   },
   {
    "id": 66,
-   "name": "Blok beton kecil di sisi timur sirip kolam",
+   "name": "Blok beton kecil di sisi utara sirip kolam",
    "ded": [],
-   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip timur; tidak berlabel di DED"
+   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip utara kolam; tidak berlabel di DED"
   },
   {
    "id": 67,
    "name": "Meja kerja menerus kantor",
    "ded": [],
-   "dasar": "papan 4,75 × 0,60 di +0,76 DED sepanjang dinding utara kantor; EL-101 menggambar 3 kursi di depannya"
+   "dasar": "papan 4,75 × 0,60 di +0,76 DED sepanjang dinding barat kantor; EL-101 menggambar 3 kursi di depannya"
   },
   {
    "id": 68,
@@ -581,7 +581,7 @@
     "AR-601",
     "AR-612"
    ],
-   "dasar": "kaca 5.200 di +2,60 s.d. +3,00 dinding selatan open space = J-7"
+   "dasar": "kaca 5.200 di +2,60 s.d. +3,00 dinding timur open space = J-7"
   },
   {
    "id": 71,
@@ -590,7 +590,7 @@
     "AR-601",
     "AR-613"
    ],
-   "dasar": "kaca 1.400 di +2,70 s.d. +3,10 dinding selatan toilet tamu = J-9"
+   "dasar": "kaca 1.400 di +2,70 s.d. +3,10 dinding timur toilet tamu = J-9"
   },
   {
    "id": 72,
@@ -599,7 +599,7 @@
     "AR-601",
     "AR-614"
    ],
-   "dasar": "kaca 1.300 di +2,70 s.d. +3,10 dinding selatan toilet utama = J-10"
+   "dasar": "kaca 1.300 di +2,70 s.d. +3,10 dinding timur toilet utama = J-10"
   },
   {
    "id": 73,
@@ -617,7 +617,7 @@
     "AR-601",
     "AR-604"
    ],
-   "dasar": "kusen 700 × 2.000 = P-3 AR-604, engsel di barat sesuai busur AR-601 (model asli 900 × 2.200, dikoreksi)"
+   "dasar": "kusen 700 × 2.000 = P-3 AR-604, engsel di selatan sesuai busur AR-601 (model asli 900 × 2.200, dikoreksi)"
   },
   {
    "id": 75,
@@ -633,7 +633,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "dua dudukan berkepala ganda di timur meja makan = 2 pasang simbol SPOTLIGHT LED 6 W EL-101"
+   "dasar": "dua dudukan berkepala ganda di utara meja makan = 2 pasang simbol SPOTLIGHT LED 6 W EL-101"
   },
   {
    "id": 77,
@@ -675,7 +675,7 @@
     "AR-601",
     "AR-608"
    ],
-   "dasar": "kaca 200 × 2.300 dari lantai di dinding barat R. tidur utama = J-2"
+   "dasar": "kaca 200 × 2.300 dari lantai di dinding selatan R. tidur utama = J-2"
   },
   {
    "id": 83,
@@ -719,13 +719,13 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "tiga dudukan berkepala ganda di selatan meja kantor = 3 pasang simbol SPOTLIGHT LED 6 W EL-101"
+   "dasar": "tiga dudukan berkepala ganda di timur meja kantor = 3 pasang simbol SPOTLIGHT LED 6 W EL-101"
   },
   {
    "id": 90,
    "name": "Lemari kantor",
    "ded": [],
-   "dasar": "lemari 0,6 × 1,6 m di sisi barat kantor; DED tidak memberi kode perabot"
+   "dasar": "lemari 0,6 × 1,6 m di sisi selatan kantor; DED tidak memberi kode perabot"
   },
   {
    "id": 91,
@@ -756,27 +756,27 @@
   },
   {
    "id": 95,
-   "name": "Bangku logam selasar, sisi utara mushola",
+   "name": "Bangku logam selasar, sisi barat mushola",
    "ded": [],
    "dasar": "balok logam 2,5 × 0,45 × 0,45 m di lantai selasar sepanjang mushola; tidak digambar di DED"
   },
   {
    "id": 96,
-   "name": "Toren air utara",
+   "name": "Toren air barat",
    "ded": [
     "AR-102",
     "PL-102"
    ],
-   "dasar": "tabung Ø±1.020 di dak toren, titik utara dari 2 toren AR-102"
+   "dasar": "tabung Ø±1.020 di dak toren, titik barat dari 2 toren AR-102"
   },
   {
    "id": 97,
-   "name": "Toren air selatan",
+   "name": "Toren air timur",
    "ded": [
     "AR-102",
     "PL-102"
    ],
-   "dasar": "tabung Ø±1.020 di dak toren, titik selatan dari 2 toren AR-102"
+   "dasar": "tabung Ø±1.020 di dak toren, titik timur dari 2 toren AR-102"
   },
   {
    "id": 98,
@@ -785,7 +785,7 @@
     "AR-601",
     "AR-610"
    ],
-   "dasar": "jendela 2.400 di +0,80 s.d. +1,90 dinding utara R. tidur 2 = J-5"
+   "dasar": "jendela 2.400 di +0,80 s.d. +1,90 dinding barat R. tidur 2 = J-5"
   },
   {
    "id": 99,
@@ -794,7 +794,7 @@
     "AR-601",
     "AR-610"
    ],
-   "dasar": "jendela 2.400 di +0,80 s.d. +1,90 dinding utara R. tidur 1 = J-5"
+   "dasar": "jendela 2.400 di +0,80 s.d. +1,90 dinding barat R. tidur 1 = J-5"
   },
   {
    "id": 100,
@@ -839,7 +839,7 @@
     "AR-601",
     "AR-604"
    ],
-   "dasar": "pintu 700 laundry dari selasar utara = P-3 AR-601"
+   "dasar": "pintu 700 laundry dari selasar barat = P-3 AR-601"
   },
   {
    "id": 105,
@@ -857,7 +857,7 @@
     "AR-601",
     "AR-606"
    ],
-   "dasar": "pintu geser 4 panel di dinding timur R. keluarga = PS-3 AR-606"
+   "dasar": "pintu geser 4 panel di dinding utara R. keluarga = PS-3 AR-606"
   },
   {
    "id": 107,
@@ -893,7 +893,7 @@
     "AR-601",
     "AR-603"
    ],
-   "dasar": "pintu pivot 900 di sisi barat teras tengah = P-2 AR-601"
+   "dasar": "pintu pivot 900 di sisi selatan teras tengah = P-2 AR-601"
   },
   {
    "id": 111,
@@ -910,7 +910,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "empat kepala lampu sebaris di selatan sofa = 4 simbol SPOTLIGHT LED 6 W EL-101"
+   "dasar": "empat kepala lampu sebaris di timur sofa = 4 simbol SPOTLIGHT LED 6 W EL-101"
   },
   {
    "id": 113,
@@ -3306,27 +3306,27 @@
   },
   {
    "id": 377,
-   "name": "Lampu downlight outbow DL-01, SELASAR UTARA",
+   "name": "Lampu downlight outbow DL-01, SELASAR BARAT",
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR UTARA (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR BARAT (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR BARAT −0,20)"
   },
   {
    "id": 378,
-   "name": "Lampu downlight outbow DL-02, SELASAR UTARA",
+   "name": "Lampu downlight outbow DL-02, SELASAR BARAT",
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR UTARA (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR BARAT (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR BARAT −0,20)"
   },
   {
    "id": 379,
-   "name": "Lampu downlight outbow DL-03, SELASAR UTARA",
+   "name": "Lampu downlight outbow DL-03, SELASAR BARAT",
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR UTARA (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR BARAT (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR BARAT −0,20)"
   },
   {
    "id": 380,
@@ -3350,7 +3350,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3829 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,83 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00.)"
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3829 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,83 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00.)"
   },
   {
    "id": 383,
@@ -3358,7 +3358,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3808 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,81 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00.)"
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3808 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,81 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00.)"
   },
   {
    "id": 384,
@@ -3374,7 +3374,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3985 mm dari lantai LAUNDRY (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,89 di titik ini, dikurangi lantai LAUNDRY −0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3985 mm dari lantai LAUNDRY (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +3,89 di titik ini, dikurangi lantai LAUNDRY −0,10)"
   },
   {
    "id": 386,
@@ -3382,7 +3382,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4128 mm dari lantai TOILET ANAK (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +4,08 di titik ini, dikurangi lantai TOILET ANAK −0,05)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4128 mm dari lantai TOILET ANAK (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +4,08 di titik ini, dikurangi lantai TOILET ANAK −0,05)"
   },
   {
    "id": 387,
@@ -3390,7 +3390,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3306 mm dari lantai TERAS KANTOR (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,21 di titik ini, dikurangi lantai TERAS KANTOR −0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3306 mm dari lantai TERAS KANTOR (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,21 di titik ini, dikurangi lantai TERAS KANTOR −0,10)"
   },
   {
    "id": 388,
@@ -3406,7 +3406,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4314 mm dari lantai R. TIDUR 1 (plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +4,31 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4314 mm dari lantai R. TIDUR 1 (plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap barat 19°: plafon +4,31 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00)"
   },
   {
    "id": 390,
@@ -3414,7 +3414,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3805 mm dari lantai R. TIDUR 2 (plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,80 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3805 mm dari lantai R. TIDUR 2 (plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,80 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00)"
   },
   {
    "id": 391,
@@ -3502,7 +3502,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3356 mm dari lantai TOILET KANTOR (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,21 di titik ini, dikurangi lantai TOILET KANTOR −0,15)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3356 mm dari lantai TOILET KANTOR (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,21 di titik ini, dikurangi lantai TOILET KANTOR −0,15)"
   },
   {
    "id": 402,
@@ -3526,7 +3526,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4087 mm dari lantai SELASAR (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,59 di titik ini, dikurangi lantai SELASAR −0,50)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4087 mm dari lantai SELASAR (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,59 di titik ini, dikurangi lantai SELASAR −0,50)"
   },
   {
    "id": 405,
@@ -3550,7 +3550,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4149 mm dari lantai DAPUR (plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4149 mm dari lantai DAPUR (plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00)"
   },
   {
    "id": 408,
@@ -3582,7 +3582,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3498 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3498 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
   },
   {
    "id": 412,
@@ -3590,7 +3590,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 4149 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00.)"
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 4149 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00.)"
   },
   {
    "id": 413,
@@ -3606,7 +3606,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 415,
@@ -3622,7 +3622,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 417,
@@ -3630,7 +3630,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 418,
@@ -3638,7 +3638,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 419,
@@ -3646,7 +3646,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3499 mm dari lantai MUSHOLA (plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3499 mm dari lantai MUSHOLA (plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10)"
   },
   {
    "id": 420,
@@ -3654,7 +3654,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3190 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,29 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3190 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,29 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
   },
   {
    "id": 421,
@@ -3662,7 +3662,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4249 mm dari lantai R. TRANSIT (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai R. TRANSIT −0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4249 mm dari lantai R. TRANSIT (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +4,15 di titik ini, dikurangi lantai R. TRANSIT −0,10)"
   },
   {
    "id": 422,
@@ -3670,7 +3670,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 423,
@@ -3678,7 +3678,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 424,
@@ -3686,7 +3686,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 425,
@@ -3702,7 +3702,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3498 mm (Usulan, bukan dari DED: strip di tengah ruang (jarak ke muka dinding terdekat 431 mm) di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3498 mm (Usulan, bukan dari DED: strip di tengah ruang (jarak ke muka dinding terdekat 431 mm) di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
   },
   {
    "id": 427,
@@ -3710,7 +3710,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3680 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3680 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
   },
   {
    "id": 428,
@@ -3718,7 +3718,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4619 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,62 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4619 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +4,62 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
   },
   {
    "id": 429,
@@ -3734,7 +3734,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
   },
   {
    "id": 431,
@@ -3742,7 +3742,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3442 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,44 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00.)"
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3442 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +3,44 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00.)"
   },
   {
    "id": 432,
@@ -3758,7 +3758,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 434,
@@ -3766,7 +3766,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 435,
@@ -3774,7 +3774,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 436,
@@ -3782,7 +3782,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
   },
   {
    "id": 437,
@@ -3790,7 +3790,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
   },
   {
    "id": 438,
@@ -3814,7 +3814,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
   },
   {
    "id": 441,
@@ -3822,7 +3822,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3680 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3680 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap selatan 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
   },
   {
    "id": 442,
@@ -3830,7 +3830,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4055 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,05 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4055 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +4,05 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
   },
   {
    "id": 443,
@@ -3854,7 +3854,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
   },
   {
    "id": 446,
@@ -3862,7 +3862,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
   },
   {
    "id": 447,
@@ -3870,7 +3870,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3682 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,78 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3682 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,78 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
   },
   {
    "id": 448,
@@ -3878,7 +3878,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3327 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,43 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3327 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,43 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
   },
   {
    "id": 449,
@@ -3886,7 +3886,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai WALK-IN (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,72 di titik ini, dikurangi lantai WALK-IN ±0,00)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai WALK-IN (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,72 di titik ini, dikurangi lantai WALK-IN ±0,00)"
   },
   {
    "id": 450,
@@ -3910,7 +3910,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3203 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,30 di titik ini, dikurangi lantai KAMAR TAMU +0,10.)"
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3203 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,30 di titik ini, dikurangi lantai KAMAR TAMU +0,10.)"
   },
   {
    "id": 453,
@@ -3918,7 +3918,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3430 mm dari lantai TOILET (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,33 di titik ini, dikurangi lantai TOILET −0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3430 mm dari lantai TOILET (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,33 di titik ini, dikurangi lantai TOILET −0,10)"
   },
   {
    "id": 454,
@@ -3926,7 +3926,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3415 mm dari lantai TOILET TAMU (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,32 di titik ini, dikurangi lantai TOILET TAMU −0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3415 mm dari lantai TOILET TAMU (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,32 di titik ini, dikurangi lantai TOILET TAMU −0,10)"
   },
   {
    "id": 455,
@@ -3934,7 +3934,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3145 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3145 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
   },
   {
    "id": 456,
@@ -3942,7 +3942,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3145 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3145 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
   },
   {
    "id": 457,
@@ -3950,7 +3950,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3114 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3114 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
   },
   {
    "id": 458,
@@ -3958,7 +3958,7 @@
    "ded": [
     "EL-101"
    ],
-   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3114 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3114 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
   },
   {
    "id": 459,
@@ -5377,7 +5377,7 @@
     "AR-501",
     "AR-903"
    ],
-   "dasar": "usulan U-01: granit 600 × 600 stone grey (F-06), lantai −0,10 dan area shower −0,15 seperti toilet utama R0"
+   "dasar": "usulan U-01: granit 600 × 600 stone grey (F-06), lantai −0,10 dan area shower −0,15 seperti toilet utama R0, di atas pelat lantai bertulang"
   },
   {
    "id": 634,
@@ -5395,7 +5395,7 @@
     "AR-101",
     "AR-601"
    ],
-   "dasar": "usulan U-01: lubang P-3 700 × 2.000 dari teras diisi bata dan diplester; muka luar dicat seperti dinding teras"
+   "dasar": "usulan U-01: lubang P-3 700 × 2.000 dari teras diisi bata di atas sloof as 4 yang menerus, diangkur ke dinding di sampingnya, diplester; muka luar dicat seperti dinding teras"
   },
   {
    "id": 636,
@@ -5450,6 +5450,17 @@
   },
   {
    "id": 642,
+   "name": "Selongsong pipa di pondasi as 4 dan as B (usulan U-01)",
+   "ded": [
+    "STR-003",
+    "STR-021",
+    "PL-201",
+    "PL-301"
+   ],
+   "dasar": "usulan U-01: PVC satu ukuran di atas pipanya, dipasang sebelum pasangan batu kali, ±−0,65 di bawah sloof: pipa kotor Ø4\" kotor-U1 di pondasi as 4 (as B + 453), air bekas Ø3\" bekas-13 di pondasi as B (as 4 + 1.425). Pipa di 3D digambar di muka lantai karena kedalamannya belum ada di DED"
+  },
+  {
+   "id": 643,
    "name": "Shower SW-U1, KM UTAMA U-01",
    "ded": [
     "PL-101"
@@ -5457,7 +5468,7 @@
    "dasar": "Shower, air bersih; usulan U-01, belum di DED (lembar yang direvisi: PL-101); tinggi 1050 mm dari lantai SHOWER U-01 (sama dengan kran shower AR-903: 1.050 mm di atas lantai shower −0,15)"
   },
   {
-   "id": 643,
+   "id": 644,
    "name": "Floor drain FD-U1, KM UTAMA U-01",
    "ded": [
     "PL-201"
@@ -5465,7 +5476,7 @@
    "dasar": "Floor drain, air bekas; usulan U-01, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai SHOWER U-01 (rata lantai shower)"
   },
   {
-   "id": 644,
+   "id": 645,
    "name": "Kran KR-U1, KM UTAMA U-01",
    "ded": [
     "PL-101"
@@ -5473,7 +5484,7 @@
    "dasar": "Kran, air bersih; usulan U-01, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 800 mm (usulan U-01: mixer bathtub di dinding as E, 350 di atas tepi bathtub)"
   },
   {
-   "id": 645,
+   "id": 646,
    "name": "Kran KR-U2, KM UTAMA U-01",
    "ded": [
     "PL-101"
@@ -5481,15 +5492,15 @@
    "dasar": "Kran, air bersih; usulan U-01, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 550 mm (usulan U-01: kran sudut di dalam kabinet wastafel)"
   },
   {
-   "id": 646,
+   "id": 647,
    "name": "Buangan bathtub BT-U1, KM UTAMA U-01",
    "ded": [
     "PL-201"
    ],
-   "dasar": "Buangan bathtub, air bekas; usulan U-01, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai KM UTAMA U-01 (lubang buang di lantai di bawah bathtub)"
+   "dasar": "Buangan bathtub, air bekas; usulan U-01, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai KM UTAMA U-01 (lubang buang di lantai di bawah ujung utara bathtub)"
   },
   {
-   "id": 647,
+   "id": 648,
    "name": "Buangan wastafel BW-U1, KM UTAMA U-01",
    "ded": [
     "PL-201"
@@ -5497,7 +5508,7 @@
    "dasar": "Buangan wastafel, air bekas; usulan U-01, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai KM UTAMA U-01 (lubang buang di lantai di dalam kabinet wastafel)"
   },
   {
-   "id": 648,
+   "id": 649,
    "name": "Saklar ganda S2-U1, WALK-IN",
    "ded": [
     "EL-101"
@@ -5505,7 +5516,7 @@
    "dasar": "Saklar ganda; usulan U-01, belum di DED (lembar yang direvisi: EL-101); tinggi 1500 mm dari lantai WALK-IN (legenda EL-101/201/202: +1500 mm)"
   },
   {
-   "id": 649,
+   "id": 650,
    "name": "Stop kontak tahan cuaca KKW-U1, KM UTAMA U-01",
    "ded": [
     "EL-201"
@@ -5513,7 +5524,7 @@
    "dasar": "Stop kontak tahan cuaca; usulan U-01, belum di DED (lembar yang direvisi: EL-201); tinggi tidak tertulis di DED, 3D memakai usulan 1250 mm (usulan U-01: 400 di atas meja wastafel)"
   },
   {
-   "id": 650,
+   "id": 651,
    "name": "Pipa air bekas Ø 3\" bekas-U1",
    "ded": [
     "PL-201"
@@ -5521,7 +5532,7 @@
    "dasar": "jalur usulan U-01, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 651,
+   "id": 652,
    "name": "Pipa air bekas Ø 2\" bekas-U2",
    "ded": [
     "PL-201"
@@ -5529,7 +5540,7 @@
    "dasar": "jalur usulan U-01, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 652,
+   "id": 653,
    "name": "Pipa air bekas Ø 3\" bekas-U3",
    "ded": [
     "PL-201"
@@ -5537,7 +5548,7 @@
    "dasar": "jalur usulan U-01, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 653,
+   "id": 654,
    "name": "Pipa air bersih Ø 1/2\" bersih-U1",
    "ded": [
     "PL-101"
@@ -5545,12 +5556,374 @@
    "dasar": "jalur usulan U-01, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 654,
+   "id": 655,
    "name": "Pipa air bersih Ø 1/2\" bersih-U2",
    "ded": [
     "PL-101"
    ],
    "dasar": "jalur usulan U-01, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 656,
+   "name": "Pipa air kotor Ø 4\" kotor-U1",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur usulan U-01, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 657,
+   "name": "Lantai WC, ruang ganti, dan ruang basah (usulan U-02)",
+   "ded": [
+    "AR-501",
+    "AR-903"
+   ],
+   "dasar": "usulan U-02: granit 600 × 600 stone grey (F-06) di atas pelat lantai bertulang; WC dan ruang ganti −0,10, ruang basah −0,15 miring ke floor drain memanjang"
+  },
+  {
+   "id": 658,
+   "name": "Finishing dinding kamar mandi tiga ruang (usulan U-02)",
+   "ded": [
+    "AR-503",
+    "AR-903"
+   ],
+   "dasar": "usulan U-02: seperti toilet utama R0, granit (WF-05) sampai 1.200 dari lantai −0,10 (+1,10) dan keramik precut putih (WF-06) sampai bawah kaca mati +2,70"
+  },
+  {
+   "id": 659,
+   "name": "Bekas lubang pintu P-3 ditutup bata (usulan U-02)",
+   "ded": [
+    "AR-101",
+    "AR-601"
+   ],
+   "dasar": "usulan U-02: lubang P-3 700 × 2.000 dari teras diisi bata di atas sloof as 4 yang menerus, diangkur ke dinding di sampingnya, diplester; muka luar dicat seperti dinding teras"
+  },
+  {
+   "id": 660,
+   "name": "Partisi WC bata ringan, pintu geser 600 (usulan U-02)",
+   "ded": [
+    "AR-101",
+    "AR-903"
+   ],
+   "dasar": "usulan U-02: bata ringan 75 diplester, setinggi plafon, as 4 + 975 s.d. as 4 + 1.075 dari dinding as B ke dinding as C; pintu geser masuk dinding lebar 600 tinggi 2.000 dengan balok latei, daun masuk ke rongga di sisi as B"
+  },
+  {
+   "id": 661,
+   "name": "Kloset duduk TO-01 dan jet washer di WC (usulan U-02)",
+   "ded": [
+    "AR-903",
+    "PL-101",
+    "PL-301"
+   ],
+   "dasar": "usulan U-02: kloset TO-01 toilet utama R0 digeser 790 ke arah depan, sumbu as 4 + 525, tetap menempel dinding as B; jet washer ikut"
+  },
+  {
+   "id": 662,
+   "name": "Floor drain WC 100 × 100 (usulan U-02)",
+   "ded": [
+    "AR-903",
+    "PL-201"
+   ],
+   "dasar": "usulan U-02: floor drain kecil untuk percikan jet washer dan mencuci lantai WC, di as B + 1.075, as 4 + 225"
+  },
+  {
+   "id": 663,
+   "name": "Wastafel 500 × 700 di ruang ganti (usulan U-02)",
+   "ded": [
+    "AR-903"
+   ],
+   "dasar": "usulan U-02: kabinet gantung HPL motif kayu menempel dinding as B, meja granit 850 dari lantai, mangkuk keramik putih di atas meja, kran gun metal"
+  },
+  {
+   "id": 664,
+   "name": "Cermin di atas wastafel (usulan U-02)",
+   "ded": [
+    "AR-903"
+   ],
+   "dasar": "usulan U-02: cermin di dinding as B di atas meja wastafel, 580 × 850"
+  },
+  {
+   "id": 665,
+   "name": "Pintu P-3 dari walk-in, membuka ke walk-in (usulan U-02)",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "usulan U-02: pintu P-3 R0 yang sama, engsel tetap di sisi as C, daun dibalik membuka ke walk-in supaya tidak menghalangi pintu kaca dan pintu WC"
+  },
+  {
+   "id": 666,
+   "name": "Bathtub tanam 1.700 × 700 di dinding as E (usulan U-02)",
+   "ded": [
+    "AR-903"
+   ],
+   "dasar": "usulan U-02: bathtub akrilik putih di atas dudukan bata berlapis granit F-06 sepanjang dinding as E, tepi atas +0,45 (600 di atas lantai −0,15); buangan di ujung dekat as 5"
+  },
+  {
+   "id": 667,
+   "name": "Mixer bathtub dinding (usulan U-02)",
+   "ded": [
+    "AR-903",
+    "PL-101"
+   ],
+   "dasar": "usulan U-02: mixer air panas dan dingin di dinding as E di tengah bathtub (as 4 + 925), +0,70, gun metal seperti SH-01"
+  },
+  {
+   "id": 668,
+   "name": "Shower tiang SH-01 di area shower (usulan U-02)",
+   "ded": [
+    "AR-903",
+    "PL-101"
+   ],
+   "dasar": "usulan U-02: shower tiang SH-01 toilet utama R0 dipindah ke dinding as 4 di as C + 425, mixer 1.050 di atas lantai −0,15"
+  },
+  {
+   "id": 669,
+   "name": "Floor drain memanjang 60 × 1.600 (usulan U-02)",
+   "ded": [
+    "AR-903",
+    "PL-201"
+   ],
+   "dasar": "usulan U-02: saluran stainless di tepi bathtub, as E − 835 s.d. as E − 775; lantai ruang basah miring ke saluran ini, buangan di ujung dekat as 5"
+  },
+  {
+   "id": 670,
+   "name": "Pintu kaca ruang basah 700 tanpa kusen (usulan U-02)",
+   "ded": [
+    "AR-601",
+    "AR-903"
+   ],
+   "dasar": "usulan U-02: kaca tempered 10 mm di bukaan dinding as C, engsel pivot di sisi as 5, membuka ke ruang basah, tinggi 2.000"
+  },
+  {
+   "id": 671,
+   "name": "Sloof S-1 baru 120 × 200 di bawah partisi WC (usulan U-02)",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "usulan U-02: tipe S-1 DED (2D10 + 2D10, begel Ø8-150), garis tengah as 4 + 1.025, dari sloof as B ke sloof as C, atas −0,30, dasar −0,50, diangkur ke kedua sloof; tanpa pondasi batu kali baru"
+  },
+  {
+   "id": 672,
+   "name": "Kolom praktis KP baru di ujung dinding as C (usulan U-02)",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "usulan U-02: KP 120 × 120 (4D10, begel Ø8-150) di as 4 + 855 s.d. as 4 + 975, dari sloof as C sampai balok ring; di 3D digambar sampai lantai seperti KP R0"
+  },
+  {
+   "id": 673,
+   "name": "Selongsong pipa di pondasi (usulan U-02)",
+   "ded": [
+    "STR-003",
+    "STR-021",
+    "PL-201",
+    "PL-301"
+   ],
+   "dasar": "usulan U-02: PVC satu ukuran di atas pipanya, dipasang sebelum pasangan batu kali, ±−0,65 di bawah sloof: (1) pipa kotor Ø4\" di pondasi as 4, as B + 453; (2) air bekas Ø3\" di pondasi as C, as 4 + 1.425; (3) air bekas Ø3\" di pondasi as B, as 4 + 1.425; (4) floor drain WC Ø3\" di pondasi as B, as 4 + 225. Pipa di 3D digambar di muka lantai karena kedalamannya belum ada di DED"
+  },
+  {
+   "id": 674,
+   "name": "Kloset CL-U2.1, WC U-02",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kloset, air bersih; usulan U-02, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset 200 mm di atas lantai di samping kloset, seperti CL-A3 R0; bukan dari DED)"
+  },
+  {
+   "id": 675,
+   "name": "Kloset CL-U2.2, WC U-02",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "Kloset, air kotor; usulan U-02, belum di DED (lembar yang direvisi: PL-301); tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 676,
+   "name": "Jet washer JW-U2.1, WC U-02",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Jet washer, air bersih; usulan U-02, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 677,
+   "name": "Floor drain FD-U2.1, WC U-02",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Floor drain, air bekas; usulan U-02, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai WC U-02 (rata lantai WC)"
+  },
+  {
+   "id": 678,
+   "name": "Floor drain FD-U2.2, RUANG BASAH U-02",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Floor drain, air bekas; usulan U-02, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai RUANG BASAH U-02 (rata lantai ruang basah)"
+  },
+  {
+   "id": 679,
+   "name": "Shower SW-U2.1, RUANG BASAH U-02",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Shower, air bersih; usulan U-02, belum di DED (lembar yang direvisi: PL-101); tinggi 1050 mm dari lantai RUANG BASAH U-02 (sama dengan kran shower AR-903: 1.050 mm di atas lantai −0,15)"
+  },
+  {
+   "id": 680,
+   "name": "Kran KR-U2.1, RUANG BASAH U-02",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; usulan U-02, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 850 mm (usulan U-02: mixer bathtub di dinding as E, 250 di atas tepi bathtub)"
+  },
+  {
+   "id": 681,
+   "name": "Kran KR-U2.2, RUANG GANTI U-02",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; usulan U-02, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 550 mm (usulan U-02: kran sudut di dalam kabinet wastafel)"
+  },
+  {
+   "id": 682,
+   "name": "Buangan bathtub BT-U2.1, RUANG BASAH U-02",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Buangan bathtub, air bekas; usulan U-02, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai RUANG BASAH U-02 (lubang buang di lantai di bawah ujung bathtub dekat as 5)"
+  },
+  {
+   "id": 683,
+   "name": "Buangan wastafel BW-U2.1, RUANG GANTI U-02",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Buangan wastafel, air bekas; usulan U-02, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai RUANG GANTI U-02 (lubang buang di lantai di dalam kabinet wastafel)"
+  },
+  {
+   "id": 684,
+   "name": "Lampu downlight outbow DL-U2.1, WC U-02",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; usulan U-02, belum di DED (lembar yang direvisi: EL-101); tinggi 3330 mm dari lantai WC U-02 (plafon miring seperti DL-28 R0 (plafon +3,23 di titik ini), dikurangi lantai −0,10)"
+  },
+  {
+   "id": 685,
+   "name": "Lampu downlight outbow DL-U2.2, RUANG GANTI U-02",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; usulan U-02, belum di DED (lembar yang direvisi: EL-101); tinggi 3520 mm dari lantai RUANG GANTI U-02 (plafon miring seperti DL-28 R0 (plafon +3,42 di titik ini), dikurangi lantai −0,10)"
+  },
+  {
+   "id": 686,
+   "name": "Exhaust fan plafon EF-U2.1, WC U-02",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Exhaust fan plafon; usulan U-02, belum di DED (lembar yang direvisi: EL-101); tinggi 3370 mm dari lantai WC U-02 (plafon miring (plafon +3,27 di titik ini), dikurangi lantai −0,10)"
+  },
+  {
+   "id": 687,
+   "name": "Exhaust fan plafon EF-U2.2, RUANG BASAH U-02",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Exhaust fan plafon; usulan U-02, belum di DED (lembar yang direvisi: EL-101); tinggi 3560 mm dari lantai RUANG BASAH U-02 (plafon miring (plafon +3,41 di titik ini), dikurangi lantai −0,15)"
+  },
+  {
+   "id": 688,
+   "name": "Saklar ganda S2-U2.1, WALK-IN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; usulan U-02, belum di DED (lembar yang direvisi: EL-101); tinggi 1500 mm dari lantai WALK-IN (legenda EL-101/201/202: +1500 mm)"
+  },
+  {
+   "id": 689,
+   "name": "Saklar ganda S2-U2.2, WALK-IN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; usulan U-02, belum di DED (lembar yang direvisi: EL-101); tinggi 1500 mm dari lantai WALK-IN (legenda EL-101/201/202: +1500 mm)"
+  },
+  {
+   "id": 690,
+   "name": "Stop kontak tahan cuaca KKW-U2.1, RUANG GANTI U-02",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak tahan cuaca; usulan U-02, belum di DED (lembar yang direvisi: EL-201); tinggi tidak tertulis di DED, 3D memakai usulan 1250 mm (usulan U-02: 400 di atas meja wastafel)"
+  },
+  {
+   "id": 691,
+   "name": "Pipa air kotor Ø 4\" kotor-U2.1",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur usulan U-02, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 692,
+   "name": "Pipa air bekas Ø 3\" bekas-U2.1",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur usulan U-02, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 693,
+   "name": "Pipa air bekas Ø 3\" bekas-U2.2",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur usulan U-02, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 694,
+   "name": "Pipa air bekas Ø 3\" bekas-U2.3",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur usulan U-02, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 695,
+   "name": "Pipa air bersih Ø 1/2\" bersih-U2.1",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur usulan U-02, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 696,
+   "name": "Pipa air bersih Ø 1/2\" bersih-U2.2",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur usulan U-02, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 697,
+   "name": "Pipa air bersih Ø 1/2\" bersih-U2.3",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur usulan U-02, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 698,
+   "name": "Pipa air bersih Ø 1/2\" bersih-U2.4",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur usulan U-02, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   }
  ],
  "materials": {
@@ -5584,7 +5957,7 @@
    "ded": [
     "AR-401"
    ],
-   "dasar": "plafon miring di bawah atap utama = C-03; juga lantai selasar ber-F-08 (WPC); luas: plafon C-03 219 m², plafon SELASAR UTARA 16 m²"
+   "dasar": "plafon miring di bawah atap utama = C-03; juga lantai selasar ber-F-08 (WPC); luas: plafon C-03 219 m², plafon SELASAR BARAT 16 m²"
   },
   "4": {
    "name": "Granit putih carrara (F-09)",
@@ -5603,7 +5976,7 @@
    "dasar": "tekstur panel beton berlubang di dinding berlabel WF-09; sebagian muka yang sama berlabel WF-10; luas: dinding WF-10 18 m², dinding WF-09 10 m²"
   },
   "6": {
-   "name": "Plester abu tua (dinding utara kantor & sirip)",
+   "name": "Plester abu tua (dinding utara kantor & sirip kolam)",
    "code": null,
    "ded": [
     "AR-503"
@@ -5643,7 +6016,7 @@
    "ded": [
     "AR-503"
    ],
-   "dasar": "tekstur alur tegak; dinding depan berlabel WF-01, juga dinding timur carport dan gudang yang tak berlabel; luas: dinding tanpa label 89 m², dinding/bidang tegak lain 44 m²"
+   "dasar": "tekstur alur tegak; dinding depan berlabel WF-01, juga dinding utara carport dan gudang yang tak berlabel; luas: dinding tanpa label 89 m², dinding/bidang tegak lain 44 m²"
   },
   "11": {
    "name": "Rumput gajah mini (F-12)",
@@ -5731,7 +6104,7 @@
     "AR-703",
     "AR-704"
    ],
-   "dasar": "hanya dipakai di grup roster K1 s.d. K5; dipakai di: Roster kerawang K5 mushola utara 38 m², Roster kerawang K5 mushola timur 37 m²"
+   "dasar": "hanya dipakai di grup roster K1 s.d. K5; dipakai di: Roster kerawang K5 mushola barat 38 m², Roster kerawang K5 mushola utara 37 m²"
   },
   "22": {
    "name": "Pelat perforated pintu pagar (lubang 6 mm)",
@@ -6097,7 +6470,7 @@
    "ded": [
     "AR-603"
    ],
-   "dasar": "daun P-1/P-2 multiplek fin. HPL AR-603, lemari dan meja kantor; dipakai di: Lemari walk-in sisi timur 19 m², Lemari kantor 18 m²"
+   "dasar": "daun P-1/P-2 multiplek fin. HPL AR-603, lemari dan meja kantor; dipakai di: Lemari walk-in sisi utara 19 m², Lemari kantor 18 m²"
   },
   "80": {
    "name": "Handle pintu P-1/P-2 (logam gelap)",
@@ -6314,7 +6687,7 @@
    "ded": [
     "AR-102"
    ],
-   "dasar": "tekstur badan 2 toren di dak toren; dipakai di: Toren air utara 6,3 m², Toren air selatan 6,3 m²"
+   "dasar": "tekstur badan 2 toren di dak toren; dipakai di: Toren air barat 6,3 m², Toren air timur 6,3 m²"
   },
   "114": {
    "name": "Dudukan toren (hitam)",
@@ -6322,7 +6695,7 @@
    "ded": [
     "AR-102"
    ],
-   "dasar": "bagian bawah kedua toren; dipakai di: Toren air utara 0,69 m², Toren air selatan 0,69 m²"
+   "dasar": "bagian bawah kedua toren; dipakai di: Toren air barat 0,69 m², Toren air timur 0,69 m²"
   },
   "115": {
    "name": "Material spotlight: abu tua",
