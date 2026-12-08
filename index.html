@@ -22,8 +22,8 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="H-House" />
-    <script type="module" crossorigin src="./assets/index-BKGvqLik.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DP6u2nqs.css">
+    <script type="module" crossorigin src="./assets/index-DNZDB6If.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BNObGyKg.css">
   </head>
   <body>
     <div id="app" class="mode-split">
@@ -51,6 +51,7 @@
         <div class="side-tabs" role="tablist">
           <button role="tab" id="tab-sheets" aria-selected="true" aria-controls="pane-sheets">Lembar DED</button>
           <button role="tab" id="tab-cams" aria-selected="false" aria-controls="pane-cams">Sudut pandang</button>
+          <button role="tab" id="tab-usulan" aria-selected="false" aria-controls="pane-usulan" hidden>Usulan</button>
         </div>
         <div class="side-pane" id="pane-sheets" role="tabpanel" aria-labelledby="tab-sheets">
           <label class="search">
@@ -64,6 +65,10 @@
           <p class="side-note">Disusun dari luar ke dalam mengikuti alur masuk rumah: orientasi, tampak, potongan, lalu perspektif setinggi mata 1,60&nbsp;m dengan garis tegak tetap tegak. Lensa 24&nbsp;mm, ruang kecil 18&nbsp;mm, toilet 16&nbsp;mm. Arah mata angin dari kompas DED.</p>
           <nav class="view-list" id="view-list" aria-label="Sudut pandang"></nav>
         </div>
+        <div class="side-pane" id="pane-usulan" role="tabpanel" aria-labelledby="tab-usulan" hidden>
+          <p class="side-note">Usulan perubahan dari pemilik, digambar di atas model R0. Belum berlaku di lapangan: bangun tetap menurut DED R0 sampai arsitek menerbitkan revisi.</p>
+          <div class="usulan-list" id="usulan-list"></div>
+        </div>
         <div class="side-foot"><button class="btn ghost" data-help><i data-lucide="circle-help"></i>Panduan &amp; ketelitian</button></div>
       </aside>
       <div class="scrim" id="scrim" hidden></div>
@@ -72,6 +77,10 @@
         <section class="pane pane-3d" aria-label="Model 3D">
           <div class="viewport" id="viewport"></div>
           <div class="ctx" id="ctx-3d" hidden></div>
+          <div class="versi-bar" id="versi-bar" hidden>
+            <div class="versi" id="versi" role="radiogroup" aria-label="Versi desain"></div>
+            <p class="versi-legend" id="versi-legend" hidden><span class="sw merah" aria-hidden="true"></span>hanya R0 <span class="sw biru" aria-hidden="true"></span>baru</p>
+          </div>
           <div class="loader" id="loader" role="status">
             <div class="loader-box">
               <strong id="loader-title">Memuat model 3D</strong>
