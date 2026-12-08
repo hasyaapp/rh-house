@@ -4636,7 +4636,7 @@ void main() {`).replace(`#include <project_vertex>`,`#include <project_vertex>
 	vMpp = uMpp.x - uMpp.y * mvPosition.z;`),e.fragmentShader=e.fragmentShader.replace(`void main() {`,`varying float vMpp;
 void main() {`).replace(`#include <opaque_fragment>`,`#include <opaque_fragment>
 	gl_FragColor.a *= clamp(1.0 - (vMpp - 0.006) * 43.0, 0.4, 1.0);`)},Ug=e=>t=>{t.vertexShader=t.vertexShader.replace(`void main() {`,`attribute float zlevel;
-void main() {`).replace(`#include <project_vertex>`,`#include <project_vertex>\n\tgl_Position.z += zlevel * ${(e*2/16777216).toExponential(6)} * gl_Position.w;`)},Wg=8,Gg=e=>t=>{Object.assign(t.uniforms,{uHidden:e.hidden,uVersi:e.versi,uPotong:e.potong,uMerah:e.merah,uBiru:e.biru,uBeda:e.beda,uKMin:e.kMin,uKMax:e.kMax,uKN:e.kN,uKHapus:e.kHapus}),t.vertexShader=t.vertexShader.replace(`void main() {`,`attribute float lyr;
+void main() {`).replace(`#include <project_vertex>`,`#include <project_vertex>\n\tgl_Position.z += zlevel * ${(e*2/16777216).toExponential(6)} * gl_Position.w;`)},Wg=16,Gg=e=>t=>{Object.assign(t.uniforms,{uHidden:e.hidden,uVersi:e.versi,uPotong:e.potong,uMerah:e.merah,uBiru:e.biru,uBeda:e.beda,uKMin:e.kMin,uKMax:e.kMax,uKN:e.kN,uKHapus:e.kHapus}),t.vertexShader=t.vertexShader.replace(`void main() {`,`attribute float lyr;
 uniform int uHidden, uVersi, uPotong, uMerah, uBiru, uBeda;
 varying float vHHt;
 varying float vHHk;
