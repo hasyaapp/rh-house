@@ -5571,15 +5571,15 @@
     "AR-501",
     "AR-802"
    ],
-   "dasar": "usulan: kisi baja galvanis celup panas dicat hitam, bilah 30 × 3 jarak 30 membentang ±850 di antara dua balok tepi, batang silang tiap 100; dua panel ±1.020 dan ±975 × 900 yang bisa diangkat, diklem ke rangka; puncak −0,05 rata dengan selasar depan kantor"
+   "dasar": "usulan: kisi baja galvanis celup panas dicat hitam, bilah bergerigi 30 × 3 jarak 30 membentang ±850 di antara dua balok tepi, batang silang tiap 100; dua panel ±1.020 dan ±975 × 900 yang bisa diangkat, 4 klem tahan karat per panel; puncak −0,05 rata dengan selasar depan kantor; terpakai paling banyak ±55% kekuatannya (beban terpusat 1,33 kN)"
   },
   {
    "id": 655,
-   "name": "Rangka hollow galvanis 50 × 100 deck kolam (usulan)",
+   "name": "Rangka hollow 100 × 50 × 3,2 galvanis deck kolam (usulan)",
    "ded": [
     "AR-802"
    ],
-   "dasar": "usulan: hollow galvanis 50 × 100 × 3 keliling dan satu balok tengah di bawah sambungan panel kisi, bentang 2.045 dari dinding kolam selatan ke dinding kolam utara di celah sirip; bawah rangka −0,18, 120 di atas muka air −0,30"
+   "dasar": "usulan: hollow 100 × 50 × 3,2 (fy ≥ 240 MPa) dilas sudut 4 keliling, galvanis celup panas setelah dilas dan dibor (lubang ventilasi Ø10 di tiap ujung, ditutup sesudahnya); dua balok tepi, balok ujung selatan dan utara, satu balok tengah di bawah sambungan panel; bentang 2.045 dari dinding kolam selatan ke dinding kolam utara di celah sirip; bawah rangka −0,18, 120 di atas muka air −0,30; balok tepi terpakai ±36%, lendutan 1,9"
   },
   {
    "id": 656,
@@ -5587,7 +5587,7 @@
    "ded": [
     "AR-802"
    ],
-   "dasar": "usulan: siku L60.60.6 galvanis diangkur ke muka dinding kolam di bawah tepi selasar (kaki datar −0,18); pelat dudukan 20 menerus di atas dinding kolam di celah sirip (−0,20), diangkur; lapisan kedap air dinding kolam dijaga di titik angkur"
+   "dasar": "usulan: selatan siku L60.60.6 galvanis sepanjang 900 dengan 2 pengaku 6 di bawah balok tepi, diangkur 4 × M12 tahan karat (angkur kimia tanam 100, atau pelat tanam saat dinding kolam dicor) ke muka dinding kolam di bawah tepi selasar, kaki datar −0,18; utara pelat 10 di atas grout tanpa susut 10 di puncak dinding kolam di celah sirip (−0,20 s.d. −0,18), 4 × M12; titik angkur ditutup sealant; siku terpakai ±39%, tiap angkur menerima ±3 kN tarik dan ±2 kN geser (kapasitas rencana angkur minimal 8 kN)"
   },
   {
    "id": 657,
@@ -5595,7 +5595,7 @@
    "ded": [
     "AR-101"
    ],
-   "dasar": "usulan: list nosing aluminium bergerigi 40 di ujung kisi, tepi anak tangga 150 di muka luar sirip (as L + 124), turun ke selasar utara −0,20"
+   "dasar": "usulan: list nosing aluminium bergerigi 40 di ujung kisi, disekrup tahan karat dengan ring nilon ke balok ujung utara, tepi anak tangga 150 di muka luar sirip (as L + 124), turun ke selasar utara −0,20"
   },
   {
    "id": 658,
