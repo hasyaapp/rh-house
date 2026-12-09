@@ -5476,7 +5476,7 @@
     "PL-201",
     "PL-301"
    ],
-   "dasar": "usulan: PVC satu ukuran di atas pipanya, dipasang saat pasangan batu kali, ±−0,65 di bawah sloof: (1) pipa kotor Ø4\" kotor-U1 di pondasi as 4, as B + 453; (2) air bekas Ø3\" bekas-U1 di pondasi as B, as 4 + 1.425. Pipa di 3D digambar di muka lantai karena kedalamannya belum ada di DED"
+   "dasar": "usulan: PVC satu ukuran di atas pipanya, dipasang saat pasangan batu kali di bawah sloof, sesumbu dengan pipanya: (1) pipa kotor Ø4\" kotor-U1 di pondasi as 4, as B + 453, sumbu −0,644 (dasar pipa −0,696); (2) air bekas Ø3\" bekas-U1 di pondasi as B, as 4 + 1.425, sumbu −0,65. Pipa di 3D digambar di muka lantai karena kedalamannya belum ada di DED"
   },
   {
    "id": 645,
@@ -5570,7 +5570,7 @@
     "PL-301",
     "PL-501"
    ],
-   "dasar": "usulan: khusus air kotor ketiga kloset (±0,4 m³/hari); dalam 2.100 × 1.000, dinding 150 dan pelat dasar 200 beton f'c 20 D10-150 dua lapis, sekat 100 D8-150; R1 pengendapan 1.000, R2 pengendapan 500, R3 saringan naik 400; muka air −1,05, dasar dalam −2,35, galian −2,65; ±8,4 m dari sumur bor; dinding barat dihitung sebagai penahan tanah dekat pondasi tembok batas belakang (galian dengan turap); uji rendam 24 jam sebelum diurug"
+   "dasar": "usulan: khusus air kotor ketiga kloset (±0,4 m³/hari); ukuran dalam 2.100 × 1.000, dinding 150 dan pelat dasar 200 beton f'c 20 D10-150 dua lapis, sekat 100 D8-150; R1 pengendapan 1.000, R2 pengendapan 500, R3 saringan naik 400; sekat S1 dengan satu lubang 300 × 150 rapat dinding utara (200–500 di utara sumbu), −1,57 s.d. −1,42: di atas ruang lumpur dan jauh dari kedua T masuk; muka air −1,05, dasar dalam −2,35, galian −2,65; ±8,4 m dari sumur bor; dinding barat dihitung sebagai penahan tanah dekat pondasi tembok batas belakang (galian dengan turap); uji rendam 24 jam sebelum diurug"
   },
   {
    "id": 655,
@@ -5597,7 +5597,7 @@
     "PL-301",
     "PL-501"
    ],
-   "dasar": "usulan: PVC Ø4\"; dua pipa masuk ke R1 dengan T (kaki bawah −1,30): dari BK-U1 di dinding timur dasar −0,87, dari kamar mandi utama di dinding selatan dasar −0,97; pindah R2 ke R3 mengambil air di −1,35, turun ke pipa pembagi berlubang Ø10 tiap 50 melintang di dasar R3 (sumbu −2,30); keluar dari R3 di dinding selatan dasar −1,05 dengan T (kaki −1,25 s.d. −0,85), lurus ke RS-U1 miring 2%; selongsong ditanam saat cor"
+   "dasar": "usulan: PVC AW Ø4\"; dua pipa masuk ke R1 dengan T (kaki bawah −1,30): dari kamar mandi utama di dinding selatan dasar −0,973, dari BK-U1 di dinding timur dasar −0,95, 77 dan 100 di atas pipa keluar −1,05 (SNI 2398:2017: 63–110); pindah R2 ke R3 mengambil air di −1,35, turun ke pipa pembagi berlubang Ø10 tiap 50 melintang di atas pelat dasar R3 (sumbu −2,29); keluar dari R3 dengan T (kaki −1,25 s.d. −0,85), datar sampai muka luar dinding selatan dasar −1,05, lalu miring minimal 2% ke RS-U1 (masuk −1,07); selongsong ditanam saat cor"
   },
   {
    "id": 658,
@@ -5606,7 +5606,7 @@
     "PL-301",
     "PL-501"
    ],
-   "dasar": "usulan: PVC Ø2½\" (63 mm, SNI 2398:2017) dari pelat atas ruang 3, ±5 m dari dinding laundry, selongsong dicor bersama pelat dan disealant; naik tegak diklem tiap ±900 ke tiang besi galvanis 40 × 40 yang diangkur ke pelat; ujung +2,60, 300 di atas puncak tembok batas belakang +2,30; T menghadap ke bawah dengan kasa nyamuk dan saringan arang"
+   "dasar": "usulan: PVC AW Ø2½\" (luar 76 mm; SNI 2398:2017: 63 mm) dari pelat atas ruang 3, ±5 m dari dinding laundry, selongsong dicor bersama pelat dan disealant; naik tegak diklem di +0,60, +1,50, dan +2,40 ke tiang besi galvanis 40 × 40, 110 di utara sumbu pipa, yang diangkur ke pelat dengan pelat dasar 120 × 120; ujung +2,60, 300 di atas puncak tembok batas belakang +2,30; T menghadap ke bawah dengan kasa nyamuk dan saringan arang"
   },
   {
    "id": 659,
@@ -5624,7 +5624,7 @@
     "PL-201",
     "PL-502"
    ],
-   "dasar": "usulan: buis beton Ø80 cm (luar ±920) dinding polos, 3 cincin × 1.000 (atau 6 × 500) dari −0,40 s.d. −3,40; cincin atas rapat, cincin bawah (−1,40 s.d. −3,40) dibor Ø25 tiap ±150 di lokasi; isi kerikil 30–80 sampai −1,50, selubung kerikil 20–40 setebal 150 dibungkus geotekstil, alas kerikil 150; digali di dalam cincin dekat pondasi tembok batas; menerima air bekas sisi selatan dari bak pengendap BP-U1 (masuk −0,97); pipa penyeimbang ke RS-U1; luas resap ±8,8 m²; ±10,4 m dari sumur bor, 1,96 m dari dinding laundry"
+   "dasar": "usulan: buis beton Ø80 cm (luar ±920) dinding polos, 3 cincin × 1.000 (atau 6 × 500) dari −0,40 s.d. −3,40; cincin atas rapat, cincin bawah (−1,40 s.d. −3,40) dibor Ø25 tiap ±150 di lokasi; isi kerikil 30–80 sampai −1,50, selubung kerikil 20–40 setebal 150 dibungkus geotekstil, alas kerikil 150; digali di dalam cincin dekat pondasi tembok batas; menerima air bekas sisi selatan dari bak pengendap BP-U1 (masuk −0,98); pipa penyeimbang ke RS-U1; luas resap ±8,8 m²; ±10,4 m dari sumur bor, 1,96 m dari dinding laundry"
   },
   {
    "id": 661,
@@ -5633,7 +5633,7 @@
     "PL-301",
     "PL-502"
    ],
-   "dasar": "usulan: bak kontrol BK-K1 dan BK-U1 (dalam 500 × 500, dalam 600) beton bertulang cor di tempat, dinding dan dasar 100 D8-150, lantai kerja 50, dasar dibentuk saluran setengah pipa; lubang pembersih pipa air kotor LP-U1, LP-U5, dan LP-U4: pipa tegak PVC Ø4\" dari sambungan Y atau belokan 45° sampai 80 di bawah muka taman, dop ulir, di dalam kotak beton pracetak 300 × 300 tebal 50 di atas kerikil"
+   "dasar": "usulan: bak kontrol BK-K1 dan BK-U1 (ukuran dalam 500 × 500, kedalaman 600, dasar bak −0,95) beton bertulang cor di tempat, dinding dan dasar 100 D8-150, lantai kerja 50; saluran setengah pipa dibentuk dari beton isi di atas dasar bak: di BK-K1 dasar saluran −0,80, di BK-U1 turun 85 (masuk −0,845, keluar −0,93); lubang pembersih pipa air kotor LP-U1, LP-U5, dan LP-U4: pipa tegak PVC Ø4\" dari sambungan Y atau belokan 45° sampai 80 di bawah muka taman, cabang Y menghadap ke hulu supaya alat pembersih masuk searah aliran, dop ulir, di dalam kotak beton pracetak ukuran dalam 300 × 300, tebal 50, kedalaman 300, di atas kerikil"
   },
   {
    "id": 662,
@@ -5642,7 +5642,7 @@
     "PL-201",
     "PL-502"
    ],
-   "dasar": "usulan: bak pengendap BP-U1 beton bertulang cor di tempat, dalam 600 × 600, dinding dan dasar 100 D8-150, lantai kerja 50; masuk −0,92 di dinding selatan, keluar −0,96 di dinding barat ke RS-U2, keduanya dengan T terbenam 250 (lemak dan buih tertahan di atas, endapan di dasar); muka air −0,96, dasar −1,46; lemak dan buih diambil tiap bulan, endapan dikuras tiap 6 bulan; lubang pembersih pipa air bekas LP-U2 dan LP-U3 seperti pipa air kotor"
+   "dasar": "usulan: bak pengendap BP-U1 beton bertulang cor di tempat, ukuran dalam 600 × 600, dinding dan dasar 100 D8-150, lantai kerja 50; masuk −0,925 di dinding selatan, keluar −0,96 di dinding barat ke RS-U2, keduanya dengan T terbenam 250 (lemak dan buih tertahan di atas, endapan di dasar); muka air −0,96, dasar −1,46; lemak dan buih diambil tiap bulan, endapan dikuras tiap 6 bulan; lubang pembersih pipa air bekas LP-U2 dan LP-U3 seperti pipa air kotor"
   },
   {
    "id": 663,
@@ -5651,7 +5651,7 @@
     "PL-301",
     "PL-502"
    ],
-   "dasar": "usulan: tutup beton pracetak kedap karet; bak kontrol dan bak pengendap 50 di atas muka taman (tebal 80), lubang pembersih 400 × 400 tebal 50, 20 di atas muka taman"
+   "dasar": "usulan: tutup beton pracetak; bak kontrol dan bak pengendap kedap karet, tebal 80, 50 di atas muka taman; kotak lubang pembersih 400 × 400 tebal 50, 20 di atas muka taman (pipa tegaknya ditutup dop ulir)"
   },
   {
    "id": 664,
@@ -5659,7 +5659,7 @@
    "ded": [
     "PL-301"
    ],
-   "dasar": "usulan: PVC Ø4\" miring 1%: dari teras depan (dasar −0,71) lewat LP-U1, LP-U5, dan LP-U4 di sisi tembok batas taman samping selatan, lalu ke utara di antara RS-U2 dan RS-U1 sampai dinding selatan septic tank (−0,97); dari BK-K1 (−0,80) lewat BK-U1 ke dinding timur septic tank (−0,87)"
+   "dasar": "usulan: PVC AW Ø4\" miring minimal 1%: dari ujung pipa kloset kamar mandi utama di teras depan (dasar −0,71) lewat LP-U1 (−0,722), LP-U5 (−0,817), dan LP-U4 (−0,945) di sisi tembok batas taman samping selatan, lalu ke utara di antara RS-U2 dan RS-U1 sampai dinding selatan septic tank (−0,973); dari BK-K1 (−0,80) ke BK-U1 (−0,845), turun di BK-U1 (−0,93), lalu ke dinding timur septic tank (−0,95)"
   },
   {
    "id": 665,
@@ -5667,7 +5667,7 @@
    "ded": [
     "PL-201"
    ],
-   "dasar": "usulan: PVC Ø4\" miring 1%, sejajar 220 di sisi rumah dari pipa air kotor: dari LP-U2 (dasar −0,74) lewat LP-U3 ke bak pengendap BP-U1 (−0,92), dua belokan 45° di y 27,0"
+   "dasar": "usulan: PVC AW Ø4\" miring minimal 1%, sejajar 220 di sisi rumah dari pipa air kotor: dari LP-U2 (dasar −0,74) lewat LP-U3 (−0,821) ke bak pengendap BP-U1 (−0,925), dua belokan 45° di y 27,0"
   },
   {
    "id": 666,
@@ -5932,7 +5932,7 @@
     "PL-201",
     "PL-502"
    ],
-   "dasar": "Bak pengendap air bekas, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
+   "dasar": "Bak pengendap air bekas, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201, PL-502); tinggi 50 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
   },
   {
    "id": 698,
@@ -5941,7 +5941,7 @@
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
+   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 50 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
   },
   {
    "id": 699,
@@ -5950,7 +5950,7 @@
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
+   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 50 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
   },
   {
    "id": 700,
@@ -5959,7 +5959,7 @@
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Lubang pembersih pipa air kotor, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
+   "dasar": "Lubang pembersih pipa air kotor, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 20 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
   },
   {
    "id": 701,
@@ -5968,7 +5968,7 @@
     "PL-201",
     "PL-502"
    ],
-   "dasar": "Lubang pembersih pipa air bekas, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
+   "dasar": "Lubang pembersih pipa air bekas, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201, PL-502); tinggi 20 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
   },
   {
    "id": 702,
@@ -5977,7 +5977,7 @@
     "PL-201",
     "PL-502"
    ],
-   "dasar": "Lubang pembersih pipa air bekas, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
+   "dasar": "Lubang pembersih pipa air bekas, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201, PL-502); tinggi 20 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
   },
   {
    "id": 703,
@@ -5986,7 +5986,7 @@
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Lubang pembersih pipa air kotor, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
+   "dasar": "Lubang pembersih pipa air kotor, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 20 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
   },
   {
    "id": 704,
@@ -5995,7 +5995,7 @@
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Lubang pembersih pipa air kotor, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
+   "dasar": "Lubang pembersih pipa air kotor, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 20 mm dari lantai TAMAN (tutup beton 20 di atas muka taman)"
   },
   {
    "id": 705,
