@@ -5565,56 +5565,57 @@
   },
   {
    "id": 654,
-   "name": "Septic tank 3 ruang beton bertulang di carport (usulan)",
+   "name": "Septic tank 3 ruang beton bertulang (usulan)",
    "ded": [
     "PL-301",
     "PL-501"
    ],
-   "dasar": "usulan: dalam 3.000 × 1.200, dinding 150 dan pelat dasar 200 beton f'c 20 D10-150 dua lapis, sekat 100 D8-150; R1 pengendapan 1.300, R2 pengendapan 700, R3 saringan naik 800; muka air −1,30, dasar dalam −2,60, galian −2,90; pelat atas 200 kelas mobil (D10-100 bawah, D10-200 atas) dengan 3 lubang periksa; muka dalam segaris muka dinding gudang dan kamar tamu; uji rendam 24 jam sebelum diurug"
+   "dasar": "usulan: dalam 3.000 × 1.200, dinding 150 dan pelat dasar 200 beton f'c 20 D10-150 dua lapis, sekat 100 D8-150; R1 pengendapan 1.300, R2 pengendapan 700, R3 saringan naik 800; muka air −1,14, dasar dalam −2,44, galian −2,74; ±8,3 m dari sumur bor; dinding barat dihitung sebagai penahan tanah dekat pondasi tembok batas belakang (galian dengan turap); uji rendam 24 jam sebelum diurug"
   },
   {
    "id": 655,
-   "name": "Muka air dan kerikil saringan septic tank (usulan)",
-   "ded": [
-    "PL-501"
-   ],
-   "dasar": "usulan: muka air −1,30 di ketiga ruang (tinggi air 1.300); R3 saringan naik: kerikil 40–60 setebal 200 menutup pipa pembagi, kerikil 20–30 setebal 750 sampai −1,65, air jernih di atasnya; buih di atas dan lumpur di dasar R1 dan R2 disedot tiap 3 tahun"
-  },
-  {
-   "id": 656,
-   "name": "Pipa masuk, pindah, dan keluar septic tank (usulan)",
-   "ded": [
-    "PL-301",
-    "PL-501"
-   ],
-   "dasar": "usulan: PVC Ø4\"; masuk di dinding selatan dasar −1,22 dengan T (kaki −1,55 s.d. −1,05); pindah R2 ke R3 mengambil air di −1,60, turun ke pipa pembagi berlubang Ø10 tiap 50 di dasar R3 (sumbu −2,55); keluar dari R3 di dinding barat dasar −1,30 dengan T (kaki −1,50 s.d. −1,10), lurus 1.100 ke RS-U1 miring 2%; selongsong ditanam saat cor"
-  },
-  {
-   "id": 657,
-   "name": "Pipa udara Ø2½\" septic tank (usulan)",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "usulan: PVC Ø2½\" (63 mm, SNI 2398:2017) dari ruang 1 di atas muka air (−0,70), di bawah lantai carport ke dinding utara kamar tamu, naik di muka dinding menembus tritisan atap dengan flashing karet sampai 300 di atas atap; ujung T menghadap ke bawah dengan kasa nyamuk dan arang"
-  },
-  {
-   "id": 658,
-   "name": "Tutup lubang periksa septic tank dan sumur resapan (usulan)",
+   "name": "Pelat atas dan tutup septic tank dan sumur resapan (usulan)",
    "ded": [
     "PL-301",
     "PL-501",
     "PL-502"
    ],
-   "dasar": "usulan: tutup kelas mobil rata lantai carport −0,20, kedap dengan karet, permukaan bermotif anti selip: septic tank R1 600 × 600 dan R2 500 × 500 (sedot), R3 600 × 600 (bilas kerikil); sumur resapan RS-U1 dan RS-U2 Ø600"
+   "dasar": "usulan: pelat atas tangki 150 D10-150 dua arah, puncak −0,25 (100 di atas muka taman −0,35, SNI 2398:2017), 3 lubang periksa R1 600 × 600, R2 500 × 500, R3 600 × 600 dengan tutup beton pracetak kedap karet; pelat tutup sumur resapan 150 dengan tutup beton Ø600"
+  },
+  {
+   "id": 656,
+   "name": "Muka air dan kerikil saringan septic tank (usulan)",
+   "ded": [
+    "PL-501"
+   ],
+   "dasar": "usulan: muka air −1,14 di ketiga ruang (tinggi air 1.300); R3 saringan naik: kerikil 40–60 setebal 200 menutup pipa pembagi, kerikil 20–30 setebal 750 sampai −1,49, air jernih di atasnya; buih dan lumpur R1 dan R2 disedot tiap 3 tahun"
+  },
+  {
+   "id": 657,
+   "name": "Pipa masuk, pindah, dan keluar septic tank (usulan)",
+   "ded": [
+    "PL-301",
+    "PL-501"
+   ],
+   "dasar": "usulan: PVC Ø4\"; masuk di dinding timur dasar −1,06 dengan T (kaki −1,39 s.d. −0,89); pindah R2 ke R3 mengambil air di −1,44, turun ke pipa pembagi berlubang Ø10 tiap 50 di dasar R3 (sumbu −2,39); keluar dari R3 di dinding selatan dasar −1,14 dengan T (kaki −1,34 s.d. −0,94), lurus ke RS-U1 miring 2%; selongsong ditanam saat cor"
+  },
+  {
+   "id": 658,
+   "name": "Pipa udara Ø2½\" septic tank di tiang tegak (usulan)",
+   "ded": [
+    "PL-301",
+    "PL-501"
+   ],
+   "dasar": "usulan: PVC Ø2½\" (63 mm, SNI 2398:2017) dari pelat atas ruang 3, ±5 m dari dinding laundry, selongsong dicor bersama pelat dan disealant; naik tegak diklem tiap ±900 ke tiang besi galvanis 40 × 40 yang diangkur ke pelat; ujung +2,60, 300 di atas puncak tembok batas belakang +2,30; T menghadap ke bawah dengan kasa nyamuk dan saringan arang"
   },
   {
    "id": 659,
-   "name": "Sumur resapan RS-U1 dan RS-U2, buis beton Ø100 (usulan)",
+   "name": "Sumur resapan RS-U1 dan RS-U2, buis beton Ø80 (usulan)",
    "ded": [
     "PL-301",
     "PL-502"
    ],
-   "dasar": "usulan: buis beton Ø100 cm (luar ±1.150), 6 cincin dari −0,35 s.d. −3,35, cincin 1–2 utuh, cincin 3–6 dilubangi Ø25 tiap 150; isi kerikil 30–80 sampai −1,45, selubung kerikil 20–40 setebal 150 dibungkus geotekstil, alas kerikil 150; tutup beton 150 kelas mobil; RS-U1 menerima efluen (masuk −1,33) dan meluap ke RS-U2 (−1,40 ke −1,45); luas resap ±10,8 m² per sumur"
+   "dasar": "usulan: buis beton Ø80 cm (luar ±920), 6 cincin dari −0,40 s.d. −3,40, cincin 1–2 utuh, cincin 3–6 dilubangi Ø25 tiap 150; isi kerikil 30–80 sampai −1,50, selubung kerikil 20–40 setebal 150 dibungkus geotekstil, alas kerikil 150; digali di dalam cincin dekat pondasi tembok batas; RS-U1 menerima efluen (masuk −1,16) dan meluap ke RS-U2 (−1,26 ke −1,30); luas resap ±8,8 m² per sumur; 10,4–10,5 m dari sumur bor"
   },
   {
    "id": 660,
@@ -5847,30 +5848,30 @@
   },
   {
    "id": 688,
-   "name": "Septic tank konvensional ST-U1, CARPORT",
+   "name": "Septic tank konvensional ST-U1, TAMAN",
    "ded": [
     "PL-301",
     "PL-501"
    ],
-   "dasar": "Septic tank konvensional 3 ruang, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-501); tinggi 0 mm dari lantai CARPORT (tutup lubang periksa rata lantai carport)"
+   "dasar": "Septic tank konvensional 3 ruang, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-501); tinggi 100 mm dari lantai TAMAN (tutup lubang periksa 100 di atas muka taman (SNI 2398:2017))"
   },
   {
    "id": 689,
-   "name": "Resapan RS-U1, CARPORT",
+   "name": "Resapan RS-U1, TAMAN",
    "ded": [
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Resapan, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai CARPORT (tutup rata lantai carport)"
+   "dasar": "Resapan, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 100 mm dari lantai TAMAN (tutup 100 di atas muka taman)"
   },
   {
    "id": 690,
-   "name": "Resapan RS-U2, CARPORT",
+   "name": "Resapan RS-U2, TAMAN",
    "ded": [
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Resapan, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai CARPORT (tutup rata lantai carport)"
+   "dasar": "Resapan, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 100 mm dari lantai TAMAN (tutup 100 di atas muka taman)"
   },
   {
    "id": 691,
@@ -5879,20 +5880,20 @@
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 50 di atas muka taman)"
+   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
   },
   {
    "id": 692,
-   "name": "Bak kontrol BK-K2, TAMAN",
+   "name": "Bak kontrol BK-U1, TAMAN",
    "ded": [
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 50 di atas muka taman)"
+   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
   },
   {
    "id": 693,
-   "name": "Bak kontrol BK-B3-U, TAMAN",
+   "name": "Bak kontrol BK-B4-U, TAMAN",
    "ded": [
     "PL-201",
     "PL-301",
@@ -5902,7 +5903,7 @@
   },
   {
    "id": 694,
-   "name": "Bak kontrol BK-B4-U, TAMAN",
+   "name": "Bak kontrol BK-B3-U, TAMAN",
    "ded": [
     "PL-201",
     "PL-301",
@@ -5912,15 +5913,24 @@
   },
   {
    "id": 695,
-   "name": "Bak kontrol BK-K3, TAMAN",
+   "name": "Bak kontrol BK-U2, TAMAN",
    "ded": [
     "PL-301",
     "PL-502"
    ],
-   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 50 di atas muka taman)"
+   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
   },
   {
    "id": 696,
+   "name": "Bak kontrol BK-U3, TAMAN",
+   "ded": [
+    "PL-301",
+    "PL-502"
+   ],
+   "dasar": "Bak kontrol, air kotor; usulan Usulan, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton kedap 50 di atas muka taman)"
+  },
+  {
+   "id": 697,
    "name": "Bak penangkap lemak GT-U1, DAPUR",
    "ded": [
     "PL-201"
@@ -5928,7 +5938,7 @@
    "dasar": "Bak penangkap lemak, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai DAPUR (di lantai di bawah bak cuci)"
   },
   {
-   "id": 697,
+   "id": 698,
    "name": "Bak penangkap lemak GT-U2, R. KELUARGA + MAKAN",
    "ded": [
     "PL-201"
@@ -5936,7 +5946,7 @@
    "dasar": "Bak penangkap lemak, air bekas; usulan Usulan, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai R. KELUARGA + MAKAN (di lantai di bawah bak cuci)"
   },
   {
-   "id": 698,
+   "id": 699,
    "name": "Kran KR-U4, TAMAN TENGAH",
    "ded": [
     "PL-101"
@@ -5944,7 +5954,7 @@
    "dasar": "Kran, air bersih; usulan Usulan, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (usulan: kran taman di tiang pipa 600 di atas lajur koral)"
   },
   {
-   "id": 699,
+   "id": 700,
    "name": "Lampu sorot LED SP-08-U, TAMAN TENGAH",
    "ded": [
     "EL-101"
@@ -5952,16 +5962,8 @@
    "dasar": "Lampu sorot LED 6 W warna kuning hangat; usulan Usulan, belum di DED (lembar yang direvisi: EL-101); tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (usulan: lampu sorot di tanah di kaki pohon)"
   },
   {
-   "id": 700,
-   "name": "Pipa air bekas Ø 3\" bekas-U1",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
    "id": 701,
-   "name": "Pipa air bekas Ø 3\" bekas-U2",
+   "name": "Pipa air bekas Ø 3\" bekas-U1",
    "ded": [
     "PL-201"
    ],
@@ -5969,15 +5971,15 @@
   },
   {
    "id": 702,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U1",
+   "name": "Pipa air bekas Ø 3\" bekas-U2",
    "ded": [
-    "PL-101"
+    "PL-201"
    ],
-   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
    "id": 703,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U2",
+   "name": "Pipa air bersih Ø 1/2\" bersih-U1",
    "ded": [
     "PL-101"
    ],
@@ -5985,7 +5987,7 @@
   },
   {
    "id": 704,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U3",
+   "name": "Pipa air bersih Ø 1/2\" bersih-U2",
    "ded": [
     "PL-101"
    ],
@@ -5993,7 +5995,7 @@
   },
   {
    "id": 705,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U4",
+   "name": "Pipa air bersih Ø 1/2\" bersih-U3",
    "ded": [
     "PL-101"
    ],
@@ -6001,6 +6003,14 @@
   },
   {
    "id": 706,
+   "name": "Pipa air bersih Ø 1/2\" bersih-U4",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 707,
    "name": "Pipa air kotor Ø 4\" kotor-U2",
    "ded": [
     "PL-301"
@@ -6008,7 +6018,7 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 707,
+   "id": 708,
    "name": "Pipa air bekas Ø 3\" bekas-U3",
    "ded": [
     "PL-201"
@@ -6016,16 +6026,8 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 708,
-   "name": "Pipa air bersih Ø 1/2\" bersih-04-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
    "id": 709,
-   "name": "Pipa air bersih Ø 1/2\" bersih-12-U",
+   "name": "Pipa air bersih Ø 1/2\" bersih-04-U",
    "ded": [
     "PL-101"
    ],
@@ -6033,7 +6035,7 @@
   },
   {
    "id": 710,
-   "name": "Pipa air bersih Ø 1/2\" bersih-18-U",
+   "name": "Pipa air bersih Ø 1/2\" bersih-12-U",
    "ded": [
     "PL-101"
    ],
@@ -6041,7 +6043,7 @@
   },
   {
    "id": 711,
-   "name": "Pipa air bersih Ø 1/2\" bersih-19-U",
+   "name": "Pipa air bersih Ø 1/2\" bersih-18-U",
    "ded": [
     "PL-101"
    ],
@@ -6049,7 +6051,7 @@
   },
   {
    "id": 712,
-   "name": "Pipa air bersih Ø 1/2\" bersih-20-U",
+   "name": "Pipa air bersih Ø 1/2\" bersih-19-U",
    "ded": [
     "PL-101"
    ],
@@ -6057,7 +6059,7 @@
   },
   {
    "id": 713,
-   "name": "Pipa air bersih Ø 1/2\" bersih-22-U",
+   "name": "Pipa air bersih Ø 1/2\" bersih-20-U",
    "ded": [
     "PL-101"
    ],
@@ -6065,6 +6067,14 @@
   },
   {
    "id": 714,
+   "name": "Pipa air bersih Ø 1/2\" bersih-22-U",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 715,
    "name": "Pipa air hujan Ø 3\" hujan-03-U",
    "ded": [
     "PL-401"
@@ -6072,16 +6082,8 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-401), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 715,
-   "name": "Pipa air kotor Ø 4\" kotor-U1",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
    "id": 716,
-   "name": "Pipa air kotor Ø 4\" kotor-02-U",
+   "name": "Pipa air kotor Ø 4\" kotor-U1",
    "ded": [
     "PL-301"
    ],
@@ -6089,7 +6091,7 @@
   },
   {
    "id": 717,
-   "name": "Pipa air kotor Ø 4\" kotor-U3",
+   "name": "Pipa air kotor Ø 4\" kotor-02-U",
    "ded": [
     "PL-301"
    ],
@@ -6097,7 +6099,7 @@
   },
   {
    "id": 718,
-   "name": "Pipa air kotor Ø 4\" kotor-U4",
+   "name": "Pipa air kotor Ø 4\" kotor-U3",
    "ded": [
     "PL-301"
    ],
@@ -6105,7 +6107,7 @@
   },
   {
    "id": 719,
-   "name": "Pipa air kotor Ø 4\" kotor-U5",
+   "name": "Pipa air kotor Ø 4\" kotor-U4",
    "ded": [
     "PL-301"
    ],
@@ -6113,7 +6115,7 @@
   },
   {
    "id": 720,
-   "name": "Pipa air kotor Ø 4\" kotor-U6",
+   "name": "Pipa air kotor Ø 4\" kotor-U5",
    "ded": [
     "PL-301"
    ],
@@ -6121,7 +6123,7 @@
   },
   {
    "id": 721,
-   "name": "Pipa air kotor Ø 4\" kotor-U7",
+   "name": "Pipa air kotor Ø 4\" kotor-U6",
    "ded": [
     "PL-301"
    ],
@@ -6129,7 +6131,7 @@
   },
   {
    "id": 722,
-   "name": "Pipa air kotor Ø 4\" kotor-U8",
+   "name": "Pipa air kotor Ø 4\" kotor-U7",
    "ded": [
     "PL-301"
    ],
@@ -6137,7 +6139,7 @@
   },
   {
    "id": 723,
-   "name": "Pipa air kotor Ø 4\" kotor-U9",
+   "name": "Pipa air kotor Ø 4\" kotor-U8",
    "ded": [
     "PL-301"
    ],
@@ -6145,14 +6147,38 @@
   },
   {
    "id": 724,
-   "name": "Pipa air bekas Ø 3\" bekas-01-U",
+   "name": "Pipa air kotor Ø 4\" kotor-U9",
    "ded": [
-    "PL-201"
+    "PL-301"
    ],
-   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
    "id": 725,
+   "name": "Pipa air kotor Ø 4\" kotor-U10",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 726,
+   "name": "Pipa air kotor Ø 4\" kotor-U11",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 727,
+   "name": "Pipa air bekas Ø 3\" bekas-01-U",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 728,
    "name": "Pipa air bekas Ø 3\" bekas-05-U",
    "ded": [
     "PL-201"
@@ -6160,850 +6186,20 @@
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   },
   {
-   "id": 726,
+   "id": 729,
    "name": "Pipa air bersih Ø 1/2\" bersih-23-U",
    "ded": [
     "PL-101"
    ],
    "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 727,
-   "name": "Pipa air bersih Ø 1/2\" bersih-24-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 728,
-   "name": "Lantai area kering dan shower (usulan)",
-   "ded": [
-    "AR-501",
-    "AR-903"
-   ],
-   "dasar": "usulan: granit 600 × 600 stone grey (F-06) di atas pelat lantai bertulang; area kering −0,10 miring 1% ke floor drain di pojok depan, shower −0,15 miring 1% ke saluran memanjang di dinding as E"
-  },
-  {
-   "id": 729,
-   "name": "Finishing dinding kamar mandi satu ruang (usulan)",
-   "ded": [
-    "AR-503",
-    "AR-903"
-   ],
-   "dasar": "usulan: semua dinding dalam satu bidang finishing seperti toilet utama R0: granit (WF-05) sampai 1.200 dari lantai −0,10 (+1,10) dan keramik precut putih (WF-06) sampai bawah kaca mati +2,70; lubang jendela J-3 dan pintu P-3 dari walk-in tetap"
   },
   {
    "id": 730,
-   "name": "Bekas lubang pintu P-3 ditutup bata (usulan)",
-   "ded": [
-    "AR-101",
-    "AR-601"
-   ],
-   "dasar": "usulan: lubang P-3 700 × 2.000 dari teras diisi bata di atas sloof as 4 yang menerus, diangkur ke dinding di sampingnya, diplester; muka luar dicat seperti dinding teras"
-  },
-  {
-   "id": 731,
-   "name": "Kloset duduk TO-01 di sudut depan (usulan)",
-   "ded": [
-    "AR-903",
-    "PL-101",
-    "PL-301"
-   ],
-   "dasar": "usulan: kloset TO-01 toilet utama R0 pindah ke sudut depan, sumbu as 4 + 525, menempel dinding as B menghadap utara, di bawah jendela J-3; jet washer ikut. Jauh dari pintu masuk dan pipa kotornya paling pendek ke septic tank"
-  },
-  {
-   "id": 732,
-   "name": "Wastafel 500 × 800 dengan kabinet gantung (usulan)",
-   "ded": [
-    "AR-903"
-   ],
-   "dasar": "usulan: kabinet gantung HPL motif kayu menempel dinding as B dekat pintu (as 4 + 975 s.d. as 5 − 75), meja granit 850 dari lantai, mangkuk keramik putih di atas meja, kran tinggi gun metal di meja"
-  },
-  {
-   "id": 733,
-   "name": "Cermin di atas wastafel (usulan)",
-   "ded": [
-    "AR-903"
-   ],
-   "dasar": "usulan: cermin 580 × 850 di dinding as B di atas meja wastafel, di tengah mangkuk; jendela J-3 di atas kloset tidak terhalang"
-  },
-  {
-   "id": 734,
-   "name": "Floor drain area kering 100 × 100 (usulan)",
-   "ded": [
-    "AR-903",
-    "PL-201"
-   ],
-   "dasar": "usulan: floor drain kecil di pojok depan area kering (as C + 150, as 4 + 225), di sudut kaca mati dan dinding depan, tidak di jalur jalan; lantai area kering miring 1% ke sini"
-  },
-  {
-   "id": 735,
-   "name": "Shower tiang SH-01 di dinding depan (usulan)",
-   "ded": [
-    "AR-903",
-    "PL-101"
-   ],
-   "dasar": "usulan: shower tiang SH-01 toilet utama R0 pindah ke dinding as 4 di as C + 900, mixer 1.050 di atas lantai −0,15, di bawah kaca mati J-9; air menyembur ke arah dinding belakang, kaca mati melindungi area kloset"
-  },
-  {
-   "id": 736,
-   "name": "Kran pendek shower untuk cuci kaki dan wudhu (usulan)",
-   "ded": [
-    "AR-903",
-    "PL-101"
-   ],
-   "dasar": "usulan: kran dinding FC-01 (seperti di toilet kantor) di dinding as 5 di dalam shower, as E − 440, 500 di atas lantai shower (+0,35), dekat ujung buang saluran memanjang; untuk cuci kaki dan wudhu, air dingin"
-  },
-  {
-   "id": 737,
-   "name": "Saluran memanjang 60 × 1.600 di dinding as E (usulan)",
-   "ded": [
-    "AR-903",
-    "PL-201"
-   ],
-   "dasar": "usulan: saluran stainless sepanjang dinding as E, as E − 165 s.d. as E − 105; lantai shower miring 1% ke saluran ini, menjauhi bukaan masuk; buangan di ujung dekat as 5"
-  },
-  {
-   "id": 738,
-   "name": "Kaca mati shower 950, tanpa pintu (usulan)",
-   "ded": [
-    "AR-903"
-   ],
-   "dasar": "usulan: kaca tempered 10 mm di as C + 300, dari dinding as 4 sepanjang 950 (as 4 + 75 s.d. as 4 + 1.025), tinggi 2.000 dari lantai shower (+1,85), profil U di dinding as 4, batang penguat stainless dari ujung atas kaca ke dinding as E; bukaan masuk 750 tanpa pintu di ujung belakang"
-  },
-  {
-   "id": 739,
-   "name": "Selongsong pipa di pondasi as 4 dan as B (usulan)",
-   "ded": [
-    "STR-003",
-    "STR-021",
-    "PL-201",
-    "PL-301"
-   ],
-   "dasar": "usulan: PVC satu ukuran di atas pipanya, dipasang saat pasangan batu kali, ±−0,65 di bawah sloof: (1) pipa kotor Ø4\" kotor-U1 di pondasi as 4, as B + 453; (2) air bekas Ø3\" bekas-U1 di pondasi as B, as 4 + 1.425. Pipa di 3D digambar di muka lantai karena kedalamannya belum ada di DED"
-  },
-  {
-   "id": 740,
-   "name": "Lantai toilet kantor dicerminkan (usulan)",
-   "ded": [
-    "AR-501",
-    "AR-907"
-   ],
-   "dasar": "usulan: granit 600 × 600 stone grey (F-06); area kering −0,15 di depan (as 10 + 75 s.d. as 10 + 925), area basah −0,20 di belakang dengan floor drain, seperti R0 tetapi dicerminkan"
-  },
-  {
-   "id": 741,
-   "name": "Floor drain area basah toilet kantor (usulan)",
-   "ded": [
-    "AR-907",
-    "PL-201"
-   ],
-   "dasar": "usulan: floor drain FD-01 di area basah, as K − 191, as 12 − 376, di bawah kran FC-01; lantai area basah miring 1% ke sini"
-  },
-  {
-   "id": 742,
-   "name": "Finishing dinding toilet kantor (usulan)",
-   "ded": [
-    "AR-907",
-    "AR-908"
-   ],
-   "dasar": "usulan: seperti toilet kantor R0, granit 600 × 600 stone grey sampai +0,75 dan aci sampai plafon, satu bidang di tiap dinding: lubang pintu baru di dinding as 10, bekas pintu di dinding as 12 tertutup dengan jendela jalusi; muka dinding as 12 di teras kantor diaci"
-  },
-  {
-   "id": 743,
-   "name": "Lubang pintu baru di dinding depan toilet kantor (usulan)",
-   "ded": [
-    "AR-101",
-    "AR-601",
-    "AR-907"
-   ],
-   "dasar": "usulan: lubang 700 × 2.000 di dinding as 10 (as I + 75 s.d. as I + 775) dari lantai selasar, balok latei di atasnya (di bawah dak toren); sisi lubang diplester, ambang granit dengan ambang aluminium 20"
-  },
-  {
-   "id": 744,
-   "name": "Pintu P-3 toilet kantor dari selasar (usulan)",
-   "ded": [
-    "AR-601",
-    "AR-604",
-    "AR-907"
-   ],
-   "dasar": "usulan: pintu P-3-02 R0 yang sama dipindah ke dinding as 10 menghadap selasar, dicerminkan supaya tetap membuka ke dalam toilet dengan engsel di sisi as I; ambang di level selasar"
-  },
-  {
-   "id": 745,
-   "name": "Bekas lubang pintu P-3 diisi bata dan jalusi (usulan)",
-   "ded": [
-    "AR-101",
-    "AR-601",
-    "AR-907"
-   ],
-   "dasar": "usulan: lubang P-3-02 di dinding as 12 diisi bata di atas sloof, diangkur ke kolom praktis dan dinding; di atasnya jendela jalusi kaca buram 600 × 400 (ambang +1,45, kepala +1,85) untuk udara dan cahaya; sisi toilet granit sampai +0,75 lalu aci, sisi teras diaci"
-  },
-  {
-   "id": 746,
-   "name": "Jendela jalusi kaca buram 600 × 400 toilet kantor (usulan)",
-   "ded": [
-    "AR-601",
-    "AR-907"
-   ],
-   "dasar": "usulan: kusen aluminium putih 600 × 400 di bekas lubang pintu, 5 bilah kaca buram yang bisa diatur miringnya; tidak menonjol ke teras kantor"
-  },
-  {
-   "id": 747,
-   "name": "Kloset duduk TO-01 toilet kantor di depan (usulan)",
-   "ded": [
-    "AR-907",
-    "PL-101",
-    "PL-301"
-   ],
-   "dasar": "usulan: kloset TO-01 R0 dicerminkan ke area kering depan, menempel dinding as K menghadap selatan, sumbu as 10 + 500; tertutup dinding 550 di samping pintu sehingga tidak terlihat langsung dari selasar; jet washer ikut"
-  },
-  {
-   "id": 748,
-   "name": "Kran dinding FC-01 di area basah toilet kantor (usulan)",
-   "ded": [
-    "AR-907",
-    "PL-101"
-   ],
-   "dasar": "usulan: kran dinding FC-01 R0 dicerminkan ke area basah belakang di dinding as K, +0,45, di atas floor drain; untuk cebok dan wudhu"
-  },
-  {
-   "id": 749,
-   "name": "Septic tank 3 ruang beton bertulang di belakang (variasi)",
-   "ded": [
-    "PL-301",
-    "PL-501"
-   ],
-   "dasar": "variasi: dalam 3.000 × 1.200, dinding 150 dan pelat dasar 200 beton f'c 20 D10-150 dua lapis, sekat 100 D8-150; R1 pengendapan 1.300, R2 pengendapan 700, R3 saringan naik 800; muka air −1,14, dasar dalam −2,44, galian −2,74; ±8,3 m dari sumur bor; dinding barat dihitung sebagai penahan tanah dekat pondasi tembok batas belakang (galian dengan turap); uji rendam 24 jam sebelum diurug"
-  },
-  {
-   "id": 750,
-   "name": "Pelat atas dan tutup septic tank dan sumur resapan (variasi)",
-   "ded": [
-    "PL-301",
-    "PL-501",
-    "PL-502"
-   ],
-   "dasar": "variasi: pelat atas tangki 150 D10-150 dua arah, puncak −0,25 (100 di atas muka taman −0,35, SNI 2398:2017), 3 lubang periksa R1 600 × 600, R2 500 × 500, R3 600 × 600 dengan tutup beton pracetak kedap karet; pelat tutup sumur resapan 150 dengan tutup beton Ø600"
-  },
-  {
-   "id": 751,
-   "name": "Muka air dan kerikil saringan septic tank (variasi)",
-   "ded": [
-    "PL-501"
-   ],
-   "dasar": "variasi: muka air −1,14 di ketiga ruang (tinggi air 1.300); R3 saringan naik: kerikil 40–60 setebal 200 menutup pipa pembagi, kerikil 20–30 setebal 750 sampai −1,49, air jernih di atasnya; disedot tiap 3 tahun"
-  },
-  {
-   "id": 752,
-   "name": "Pipa masuk, pindah, dan keluar septic tank (variasi)",
-   "ded": [
-    "PL-301",
-    "PL-501"
-   ],
-   "dasar": "variasi: PVC Ø4\"; masuk di dinding timur dasar −1,06 dengan T (kaki −1,39 s.d. −0,89); pindah R2 ke R3 mengambil air di −1,44, turun ke pipa pembagi berlubang di dasar R3 (sumbu −2,39); keluar dari R3 di dinding selatan dasar −1,14 dengan T (kaki −1,34 s.d. −0,94), lurus ke RS-V1 miring 2%"
-  },
-  {
-   "id": 753,
-   "name": "Pipa udara Ø2½\" septic tank di belakang (variasi)",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "variasi: PVC Ø2½\" dari ruang 1 di atas muka air (−0,65) menembus dinding timur tangki, di bawah taman ke dinding belakang laundry, naik di muka dinding menembus tritisan atap dengan flashing karet sampai 300 di atas atap; ujung T menghadap ke bawah dengan kasa nyamuk dan arang"
-  },
-  {
-   "id": 754,
-   "name": "Sumur resapan RS-V1 dan RS-V2, buis beton Ø80 (variasi)",
-   "ded": [
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "variasi: buis beton Ø80 cm (luar ±920), 6 cincin dari −0,40 s.d. −3,40, cincin 1–2 utuh, cincin 3–6 dilubangi Ø25 tiap 150; isi kerikil 30–80 sampai −1,50, selubung kerikil 20–40 setebal 150 dibungkus geotekstil, alas kerikil 150; digali di dalam cincin dekat pondasi tembok batas; RS-V1 menerima efluen (masuk −1,16) dan meluap ke RS-V2 (−1,26 ke −1,30); luas resap ±8,8 m² per sumur; 10,4–10,5 m dari sumur bor"
-  },
-  {
-   "id": 755,
-   "name": "Taman batu kali di bekas kolam ikan (usulan)",
-   "ded": [
-    "AR-101",
-    "AR-501",
-    "AR-802"
-   ],
-   "dasar": "usulan: batu kali Ø50–100 setebal 100 lepas di atas geotekstil 150 g/m², puncak −0,20 rata lajur koral dan carport; tanah dasar −0,30 dipadatkan, miring 1% menjauhi selasar dan sirip; tidak dicor supaya batu mudah diangkat dan dicuci; air hujan meresap ke tanah"
-  },
-  {
-   "id": 756,
-   "name": "Lubang tanam pohon dengan cincin batu kali (usulan)",
-   "ded": [
-    "AR-101"
-   ],
-   "dasar": "usulan: lubang tanam 1.200 × 1.200 dalam 1.000 dari −0,20 berisi tanah, kompos, dan pasir 2 : 1 : 1, kerikil drainase 100 di bawahnya; cincin batu kali besar Ø150–250 di keliling Ø1.400; di dalam cincin mulsa koral 20–30; pembatas akar HDPE 1 mm dalam 600 di sisi selasar dan sirip"
-  },
-  {
-   "id": 757,
-   "name": "Batu pijakan andesit bakar 500 × 350 (usulan)",
-   "ded": [
-    "AR-101",
-    "AR-501"
-   ],
-   "dasar": "usulan: andesit bakar 500 × 350 × 30 berpermukaan kasar (anti selip) di atas adukan dan alas beton 100, puncak −0,20 rata batu kali; tiga buah dari tepi selasar ke pohon, untuk menyiram, memangkas, dan membersihkan"
-  },
-  {
-   "id": 758,
-   "name": "Pohon ketapang kencana di tengah taman (usulan)",
-   "ded": [
-    "AR-101"
-   ],
-   "dasar": "usulan: ketapang kencana (Terminalia mantaly) tinggi tanam ±3 m, batang Ø8–10 cm, tajuk bertingkat dibentuk sampai Ø ±2,5 m dan dijaga ≥ 300 dari kaca kantor dan tepi atap; digambar sebagai bentuk dewasa ±4 m; pilihan lain kamboja atau pucuk merah bentuk pohon (pertanyaan)"
-  },
-  {
-   "id": 759,
-   "name": "Kaki dinding pendek di taman, diplester (usulan)",
-   "ded": [
-    "AR-101"
-   ],
-   "dasar": "usulan: dinding pendek R0 di ujung selasar (di atas sloof S-1, bawahnya −0,05) diteruskan sampai muka taman −0,20 dan diaci seperti dindingnya"
-  },
-  {
-   "id": 760,
-   "name": "Selasar kantor menerus sampai sirip, papan WPC (usulan)",
-   "ded": [
-    "AR-101",
-    "AR-501",
-    "AR-802"
-   ],
-   "dasar": "usulan: papan WPC F-08 bertekstur (alur melintang) puncak −0,05 di atas rangka WPC, rabat beton bertulang wiremesh M8 100 (puncak −0,12, dowel Ø10 tiap 300 ke pelat selasar R0), lantai kerja 50, pasir 50, urugan dipadatkan; di celah sirip rabat duduk di puncak dinding sirip; berhenti di muka luar sirip (as L + 124) dengan satu anak tangga 150 bernosing ke selasar utara −0,20; tepi ke taman diberi list aluminium penanda tepi"
-  },
-  {
-   "id": 761,
-   "name": "Kran taman di tiang pipa 600 (usulan)",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "usulan: kran taman ½\" di tiang pipa galvanis 600 di lajur koral, di pojok taman dekat selasar, dari pipa bersih-23 R0 (dulu ke kolam); untuk menyiram pohon dan membilas batu"
-  },
-  {
-   "id": 762,
-   "name": "Kloset CL-U1, AREA KERING USULAN",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Kloset, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset 200 mm di atas lantai di samping kloset, seperti CL-A3 R0; bukan dari DED)"
-  },
-  {
-   "id": 763,
-   "name": "Kloset CL-U2, AREA KERING USULAN",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "Kloset, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301); tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
-  },
-  {
-   "id": 764,
-   "name": "Jet washer JW-U1, AREA KERING USULAN",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Jet washer, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
-  },
-  {
-   "id": 765,
-   "name": "Kran KR-U1, AREA KERING USULAN",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Kran, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 550 mm (usulan: kran sudut di dalam kabinet wastafel)"
-  },
-  {
-   "id": 766,
-   "name": "Buangan wastafel BW-U1, AREA KERING USULAN",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "Buangan wastafel, air bekas; usulan Variasi, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai AREA KERING USULAN (lubang buang di lantai di dalam kabinet wastafel)"
-  },
-  {
-   "id": 767,
-   "name": "Shower SW-U1, SHOWER USULAN",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Shower, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi 1050 mm dari lantai SHOWER USULAN (sama dengan kran shower AR-903: 1.050 mm di atas lantai −0,15)"
-  },
-  {
-   "id": 768,
-   "name": "Floor drain FD-U1, SHOWER USULAN",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "Floor drain, air bekas; usulan Variasi, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai SHOWER USULAN (rata lantai shower)"
-  },
-  {
-   "id": 769,
-   "name": "Floor drain FD-U2, AREA KERING USULAN",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "Floor drain, air bekas; usulan Variasi, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai AREA KERING USULAN (rata lantai area kering)"
-  },
-  {
-   "id": 770,
-   "name": "Exhaust fan plafon EF-U1, SHOWER USULAN",
-   "ded": [
-    "EL-101"
-   ],
-   "dasar": "Exhaust fan plafon; usulan Variasi, belum di DED (lembar yang direvisi: EL-101); tinggi 3550 mm dari lantai SHOWER USULAN (plafon miring (plafon +3,40 di titik ini), dikurangi lantai −0,15)"
-  },
-  {
-   "id": 771,
-   "name": "Saklar ganda S2-U1, WALK-IN",
-   "ded": [
-    "EL-101"
-   ],
-   "dasar": "Saklar ganda; usulan Variasi, belum di DED (lembar yang direvisi: EL-101); tinggi 1500 mm dari lantai WALK-IN (legenda EL-101/201/202: +1500 mm)"
-  },
-  {
-   "id": 772,
-   "name": "Lampu downlight outbow DL-28-U, AREA KERING USULAN",
-   "ded": [
-    "EL-101"
-   ],
-   "dasar": "Lampu downlight outbow 12 W; usulan Variasi, belum di DED (lembar yang direvisi: EL-101); tinggi 3430 mm dari lantai AREA KERING USULAN (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,33 di titik ini, dikurangi lantai TOILET −0,10)"
-  },
-  {
-   "id": 773,
-   "name": "Lampu downlight outbow DL-29-U, SHOWER USULAN",
-   "ded": [
-    "EL-101"
-   ],
-   "dasar": "Lampu downlight outbow 12 W; usulan Variasi, belum di DED (lembar yang direvisi: EL-101); tinggi 3465 mm dari lantai SHOWER USULAN (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap timur 11°: plafon +3,32 di titik ini, dikurangi lantai shower usulan −0,15)"
-  },
-  {
-   "id": 774,
-   "name": "Kran KR-U3, SHOWER USULAN",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Kran, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (usulan: kran pendek 500 di atas lantai shower untuk cuci kaki dan wudhu)"
-  },
-  {
-   "id": 775,
-   "name": "Stop kontak tahan cuaca KKW-U1, AREA KERING USULAN",
-   "ded": [
-    "EL-201"
-   ],
-   "dasar": "Stop kontak tahan cuaca; usulan Variasi, belum di DED (lembar yang direvisi: EL-201); tinggi tidak tertulis di DED, 3D memakai usulan 1250 mm (usulan: 400 di atas meja wastafel)"
-  },
-  {
-   "id": 776,
-   "name": "Kloset CL-U3, TOILET KANTOR",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Kloset, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset 200 mm di atas lantai di samping kloset, seperti CL-A2 R0; bukan dari DED)"
-  },
-  {
-   "id": 777,
-   "name": "Kloset CL-U4, TOILET KANTOR",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "Kloset, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301); tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
-  },
-  {
-   "id": 778,
-   "name": "Jet washer JW-U2, TOILET KANTOR",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Jet washer, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
-  },
-  {
-   "id": 779,
-   "name": "Kran KR-U2, SHOWER TOILET KANTOR",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Kran, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 650 mm (tinggi kran FC-01 di model R0: +0,45)"
-  },
-  {
-   "id": 780,
-   "name": "Floor drain FD-U3, SHOWER TOILET KANTOR",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "Floor drain, air bekas; usulan Variasi, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai SHOWER TOILET KANTOR (rata lantai area basah)"
-  },
-  {
-   "id": 781,
-   "name": "Saklar tunggal S1-U1, TOILET KANTOR",
-   "ded": [
-    "EL-101"
-   ],
-   "dasar": "Saklar tunggal; usulan Variasi, belum di DED (lembar yang direvisi: EL-101); tinggi 1500 mm dari lantai TOILET KANTOR (legenda EL-101: single switch (+1500 mm))"
-  },
-  {
-   "id": 782,
-   "name": "Lampu downlight outbow DL-09-U, TOILET KANTOR",
-   "ded": [
-    "EL-101"
-   ],
-   "dasar": "Lampu downlight outbow 12 W; usulan Variasi, belum di DED (lembar yang direvisi: EL-101); tinggi 3356 mm dari lantai TOILET KANTOR (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap utara 15°: plafon +3,21 di titik ini, dikurangi lantai TOILET KANTOR −0,15)"
-  },
-  {
-   "id": 783,
-   "name": "Septic tank konvensional ST-V1, TAMAN",
-   "ded": [
-    "PL-301",
-    "PL-501"
-   ],
-   "dasar": "Septic tank konvensional 3 ruang, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301, PL-501); tinggi 100 mm dari lantai TAMAN (tutup lubang periksa 100 di atas muka taman (SNI 2398:2017))"
-  },
-  {
-   "id": 784,
-   "name": "Resapan RS-V1, TAMAN",
-   "ded": [
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "Resapan, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 100 mm dari lantai TAMAN (tutup 100 di atas muka taman)"
-  },
-  {
-   "id": 785,
-   "name": "Resapan RS-V2, TAMAN",
-   "ded": [
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "Resapan, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 100 mm dari lantai TAMAN (tutup 100 di atas muka taman)"
-  },
-  {
-   "id": 786,
-   "name": "Bak kontrol BK-K1, TAMAN",
-   "ded": [
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "Bak kontrol, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 50 di atas muka taman)"
-  },
-  {
-   "id": 787,
-   "name": "Bak kontrol BK-V1, TAMAN",
-   "ded": [
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "Bak kontrol, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 50 di atas muka taman)"
-  },
-  {
-   "id": 788,
-   "name": "Bak kontrol BK-B4-U, TAMAN",
-   "ded": [
-    "PL-201",
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "Bak kontrol, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-201, PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup bak rata muka tanah/lantai (PL-502 potongan A-A))"
-  },
-  {
-   "id": 789,
-   "name": "Bak kontrol BK-B3-U, TAMAN",
-   "ded": [
-    "PL-201",
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "Bak kontrol, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-201, PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup bak rata muka tanah/lantai (PL-502 potongan A-A))"
-  },
-  {
-   "id": 790,
-   "name": "Bak kontrol BK-V2, TAMAN",
-   "ded": [
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "Bak kontrol, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 50 di atas muka taman)"
-  },
-  {
-   "id": 791,
-   "name": "Bak kontrol BK-V3, TAMAN",
-   "ded": [
-    "PL-301",
-    "PL-502"
-   ],
-   "dasar": "Bak kontrol, air kotor; usulan Variasi, belum di DED (lembar yang direvisi: PL-301, PL-502); tinggi 0 mm dari lantai TAMAN (tutup beton 50 di atas muka taman)"
-  },
-  {
-   "id": 792,
-   "name": "Bak penangkap lemak GT-U1, DAPUR",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "Bak penangkap lemak, air bekas; usulan Variasi, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai DAPUR (di lantai di bawah bak cuci)"
-  },
-  {
-   "id": 793,
-   "name": "Bak penangkap lemak GT-U2, R. KELUARGA + MAKAN",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "Bak penangkap lemak, air bekas; usulan Variasi, belum di DED (lembar yang direvisi: PL-201); tinggi 0 mm dari lantai R. KELUARGA + MAKAN (di lantai di bawah bak cuci)"
-  },
-  {
-   "id": 794,
-   "name": "Kran KR-U4, TAMAN TENGAH",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "Kran, air bersih; usulan Variasi, belum di DED (lembar yang direvisi: PL-101); tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (usulan: kran taman di tiang pipa 600 di atas lajur koral)"
-  },
-  {
-   "id": 795,
-   "name": "Lampu sorot LED SP-08-U, TAMAN TENGAH",
-   "ded": [
-    "EL-101"
-   ],
-   "dasar": "Lampu sorot LED 6 W warna kuning hangat; usulan Variasi, belum di DED (lembar yang direvisi: EL-101); tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (usulan: lampu sorot di tanah di kaki pohon)"
-  },
-  {
-   "id": 796,
-   "name": "Pipa air bekas Ø 3\" bekas-U1",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 797,
-   "name": "Pipa air bekas Ø 3\" bekas-U2",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 798,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U1",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 799,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U2",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 800,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U3",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 801,
-   "name": "Pipa air bersih Ø 1/2\" bersih-U4",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 802,
-   "name": "Pipa air kotor Ø 4\" kotor-U2",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 803,
-   "name": "Pipa air bekas Ø 3\" bekas-U3",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 804,
-   "name": "Pipa air bersih Ø 1/2\" bersih-04-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 805,
-   "name": "Pipa air bersih Ø 1/2\" bersih-12-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 806,
-   "name": "Pipa air bersih Ø 1/2\" bersih-18-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 807,
-   "name": "Pipa air bersih Ø 1/2\" bersih-19-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 808,
-   "name": "Pipa air bersih Ø 1/2\" bersih-20-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 809,
-   "name": "Pipa air bersih Ø 1/2\" bersih-22-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 810,
-   "name": "Pipa air hujan Ø 3\" hujan-03-U",
-   "ded": [
-    "PL-401"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-401), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 811,
-   "name": "Pipa air kotor Ø 4\" kotor-U1",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 812,
-   "name": "Pipa air kotor Ø 4\" kotor-02-U",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 813,
-   "name": "Pipa air kotor Ø 4\" kotor-V1",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 814,
-   "name": "Pipa air kotor Ø 4\" kotor-V2",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 815,
-   "name": "Pipa air kotor Ø 4\" kotor-V3",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 816,
-   "name": "Pipa air kotor Ø 4\" kotor-V4",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 817,
-   "name": "Pipa air kotor Ø 4\" kotor-V5",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 818,
-   "name": "Pipa air kotor Ø 4\" kotor-V6",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 819,
-   "name": "Pipa air kotor Ø 4\" kotor-V7",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 820,
-   "name": "Pipa air kotor Ø 4\" kotor-V8",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 821,
-   "name": "Pipa air kotor Ø 4\" kotor-V9",
-   "ded": [
-    "PL-301"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-301), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 822,
-   "name": "Pipa air bekas Ø 3\" bekas-01-U",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 823,
-   "name": "Pipa air bekas Ø 3\" bekas-05-U",
-   "ded": [
-    "PL-201"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-201), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 824,
-   "name": "Pipa air bersih Ø 1/2\" bersih-23-U",
-   "ded": [
-    "PL-101"
-   ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
-  },
-  {
-   "id": 825,
    "name": "Pipa air bersih Ø 1/2\" bersih-24-U",
    "ded": [
     "PL-101"
    ],
-   "dasar": "jalur usulan Variasi, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+   "dasar": "jalur usulan Usulan, belum di DED (lembar yang direvisi: PL-101), digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
   }
  ],
  "materials": {
