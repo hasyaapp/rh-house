@@ -5847,7 +5847,7 @@
     "STR-015",
     "STR-023"
    ],
-   "dasar": "usulan: balok B-3 120 × 200 (STR-023) di as B di antara KP B/7 dan KP B/9, bawah +2,97, sampai plafon miring; kepala kusen pintu geser"
+   "dasar": "usulan: balok B-3 120 × 200 (STR-023) di as B di antara KP B/7 dan KP B/9, bawah +2,97, sekaligus kepala kusen pintu geser; diplester rata muka dinding as B kamar dan dapur (tebal jadi 150) dan ditutup sampai bawah atap dengan kemiringan puncak dinding itu, +3,17 di muka luar dan +3,26 di muka dalam"
   },
   {
    "id": 687,
@@ -5878,12 +5878,12 @@
   },
   {
    "id": 690,
-   "name": "Bekas kaca mati J-1 ditutup bata (usulan)",
+   "name": "Bekas J-1 ditutup bata, tiang sudut ditiadakan (usulan)",
    "ded": [
     "AR-601",
     "AR-608"
    ],
-   "dasar": "usulan: lubang J-1 2.850 × 400 di bawah balok B-2 diisi bata ½ batu di atas sloof S-1 as 7 yang sudah ada, diplester; sisi kamar dicat putih, sisi R. transit aci seperti dinding di atasnya"
+   "dasar": "usulan: lubang J-1 2.850 × 400 di bawah balok B-2 diisi bata ½ batu di atas sloof S-1 as 7 yang sudah ada; tiang sudut kaca mati 150 × 150 di sudut as B / as 7 ditiadakan, bata menerus sampai sudut dengan kolom praktis KP B/7 tetap di dalamnya; diplester rata muka dinding di atasnya, sisi kamar dicat putih, sisi R. transit dan muka luar aci"
   },
   {
    "id": 691,
