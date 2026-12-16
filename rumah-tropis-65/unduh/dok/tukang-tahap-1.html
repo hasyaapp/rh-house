@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Tukang tahap 1 versi full Rumah Tropis 65 (layout 10 × 15) · Rumah Tropis 65</title>
+<style>
+  body { margin: 0; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+         color: #1e1e1c; background: #f6f4ee; }
+  header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #d9d5ca; padding: 10px 16px;
+           display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; font-size: 14px; }
+  header a { color: #1e1e1c; }
+  main { max-width: 980px; margin: 0 auto; padding: 8px 16px 48px; background: #fff; }
+  table { border-collapse: collapse; display: block; overflow-x: auto; margin: 12px 0; font-size: 13.5px; }
+  th, td { border: 1px solid #d9d5ca; padding: 4px 8px; vertical-align: top; }
+  th { background: #f1eee6; }
+  code, pre { font: 13px/1.45 ui-monospace, Menlo, monospace; background: #f1eee6; }
+  pre { padding: 10px; overflow-x: auto; white-space: pre-wrap; }
+  img { max-width: 100%; }
+  h1 { font-size: 24px; } h2 { font-size: 19px; margin-top: 28px; } h3 { font-size: 16px; }
+</style>
+</head>
+<body>
+<header><a href="../../../?proyek=rumah-tropis-65">Penampil 3D Rumah Tropis 65</a><span>Dokumen: Tukang tahap 1 versi full Rumah Tropis 65 (layout 10 × 15)</span>
+<a href="tukang-tahap-1.md" download>Unduh Markdown</a></header>
+<main>
+<h1>Tukang tahap 1 versi full Rumah Tropis 65 (layout 10 × 15)</h1>
+<p>Dibuat oleh <code>viewer/tools/rumah-tropis/tukang.py</code> dari isi tahap 1 <a href="rab.html">rab.md</a> dan jadwal <a href="kurva-s.html">kurva-s.md</a>; bahan yang dibeli pemilik di <a href="belanja-tahap-1.html">belanja-tahap-1.md</a>. Versi full, prioritas pemilik sejak 15-12-2026. Versi hemat tetap disimpan: <a href="tukang-tahap-1-hemat.html">tukang-tahap-1-hemat.md</a>. Tindak lanjut rapat 13-12-2026: pemilik mencari tukang dan kenek di lokasi, lalu minta harga harian dan borongan jasa memakai daftar volume RAB.</p>
+<h2>Ringkasan</h2>
+<ul>
+<li>Regu: 2 tukang + 2 kenek, salah satu tukang menjadi kepala tukang (tambahan Rp 25.000 sehari). Upah RAB: tukang Rp 150.000, kenek Rp 120.000 sehari.</li>
+<li>Hari kerja regu ±85 hari: 117 hari tukang dan 171 hari kenek; upah tukang, kenek, dan kepala tukang Rp 40.092.644 (rab.md).</li>
+<li>Jadwal tahap 1 155 hari kerja (26 minggu). Regu bekerja 105 hari kerja di jadwal; di sela itu menunggu pekerjaan tukang lain (di bawah).</li>
+<li>Upah RAB dihitung dari hari tukang dan hari kenek yang benar-benar dipakai tiap pekerjaan, bukan dari regu penuh setiap hari. Bila 2 tukang + 2 kenek + kepala tukang dibayar penuh setiap hari kerja jadwal (105 hari × Rp 565.000), upahnya Rp 59.325.000, Rp 19.232.356 di atas RAB, menambah selisih di atas batas anggaran. Jadi bayar per hari hadir dan panggil orang sesuai kebutuhan tiap pekerjaan (tabel bagian 1): galian dan urugan cukup kenek, tukang datang untuk pondasi, beton, dan bata.</li>
+<li>Tukang khusus dan aplikator dipanggil per pekerjaan (bagian 3). Tukang listrik sebaiknya instalatir yang bisa mengurus SLO: tambah daya PLN memerlukan SLO dari lembaga inspeksi (listrik-dan-arde.md).</li>
+</ul>
+<p>Regu menunggu:</p>
+<ul>
+<li>hari kerja ke-36 s.d. 38 (minggu 6 s.d. 7), menunggu 2a pipa air bawah lantai dan ujinya</li>
+<li>hari kerja ke-44 (minggu 8), menunggu 2e anti rayap di bawah lantai</li>
+<li>hari kerja ke-85 s.d. 117 (minggu 15 s.d. 20), menunggu 6a pipa dan dus listrik, titik cadangan, arde</li>
+<li>hari kerja ke-133 s.d. 145 (minggu 23 s.d. 25), menunggu 8a plester muka luar dan KM belakang + 18 hari kerja</li>
+</ul>
+<h2>1. Jadwal regu dan orang yang dipanggil</h2>
+<p>Hari tukang dan hari kenek dari produktivitas RAB; rata-rata orang per hari = hari orang dibagi hari kerja pekerjaan itu, dibulatkan ke atas saat memanggil.</p>
+<table>
+<thead>
+<tr>
+<th>Pekerjaan</th>
+<th>Minggu</th>
+<th style="text-align:right">Hari kerja</th>
+<th style="text-align:right">Hari tukang</th>
+<th style="text-align:right">Hari kenek</th>
+<th style="text-align:right">Tukang/hari</th>
+<th style="text-align:right">Kenek/hari</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 Persiapan, ukur ulang, bouwplank, gudang kerja</td>
+<td>1</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">0,0</td>
+</tr>
+<tr>
+<td>1a Galian pondasi, pasir bawah pondasi</td>
+<td>2 s.d. 3</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">14,2</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">1,8</td>
+</tr>
+<tr>
+<td>1b Pondasi batu kali, pondasi tiang teras</td>
+<td>3 s.d. 5</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">11,4</td>
+<td style="text-align:right">22,8</td>
+<td style="text-align:right">0,9</td>
+<td style="text-align:right">1,8</td>
+</tr>
+<tr>
+<td>1c Sloof dan selongsong di pondasi</td>
+<td>5 s.d. 6</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">7,9</td>
+<td style="text-align:right">10,5</td>
+<td style="text-align:right">1,3</td>
+<td style="text-align:right">1,8</td>
+</tr>
+<tr>
+<td>1d Urugan tanah kembali</td>
+<td>6</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">3,1</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">1,5</td>
+</tr>
+<tr>
+<td>2d Urugan lantai dan pasir bawah rabat</td>
+<td>7 s.d. 8</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">8,8</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">1,8</td>
+</tr>
+<tr>
+<td>3 Rabat lantai</td>
+<td>8 s.d. 9</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">4,2</td>
+<td style="text-align:right">8,5</td>
+<td style="text-align:right">0,8</td>
+<td style="text-align:right">1,7</td>
+</tr>
+<tr>
+<td>4a Bata, roster, kolom praktis, latei, selongsong AC</td>
+<td>9 s.d. 13</td>
+<td style="text-align:right">29</td>
+<td style="text-align:right">49,6</td>
+<td style="text-align:right">55,9</td>
+<td style="text-align:right">1,7</td>
+<td style="text-align:right">1,9</td>
+</tr>
+<tr>
+<td>4b Ring balok dan selongsong listrik</td>
+<td>14</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">7,9</td>
+<td style="text-align:right">10,5</td>
+<td style="text-align:right">1,3</td>
+<td style="text-align:right">1,8</td>
+</tr>
+<tr>
+<td>8a Plester muka luar dan KM belakang</td>
+<td>20 s.d. 22</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">18,1</td>
+<td style="text-align:right">18,1</td>
+<td style="text-align:right">1,8</td>
+<td style="text-align:right">1,8</td>
+</tr>
+<tr>
+<td>8b KM belakang: kedap air, keramik; keramik lantai ruang cuci</td>
+<td>22</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">4,7</td>
+<td style="text-align:right">4,7</td>
+<td style="text-align:right">1,2</td>
+<td style="text-align:right">1,2</td>
+</tr>
+<tr>
+<td>9 Rabat teras dan anak tangga</td>
+<td>22</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">0,7</td>
+<td style="text-align:right">1,4</td>
+<td style="text-align:right">0,7</td>
+<td style="text-align:right">1,4</td>
+</tr>
+<tr>
+<td>8d Acian muka luar</td>
+<td>25 s.d. 26</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">12,1</td>
+<td style="text-align:right">12,1</td>
+<td style="text-align:right">1,7</td>
+<td style="text-align:right">1,7</td>
+</tr>
+<tr>
+<td>10c Pembersihan akhir, pindah masuk</td>
+<td>26</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">0,0</td>
+<td style="text-align:right">0,0</td>
+</tr>
+</tbody>
+</table>
+<p>Persiapan (bouwplank, gudang kerja) termasuk pos persiapan RAB, bukan upah regu. Pembersihan akhir tanpa hari orang di tabel: pos RAB Rp 1.500.000, dibayar ke regu sebagai upah (harian kenek atau borongan kecil).</p>
+<h2>2. Daftar volume pekerjaan regu (minta harga upah)</h2>
+<p>Volume dari pos tahap 1 versi full; hari tukang dan kenek per satuan dari produktivitas RAB (rab.py, regu 1 tukang + 1 kenek kecuali galian dan urugan). Upah setara = hari × upah harian RAB, tanpa kepala tukang. Pakai kolom Jumlah untuk membandingkan penawaran borongan upah (jasa saja, bahan dari pemilik) dengan cara harian.</p>
+<table>
+<thead>
+<tr>
+<th>No</th>
+<th>Pekerjaan</th>
+<th style="text-align:right">Volume</th>
+<th>Sat</th>
+<th style="text-align:right">Hari tukang/sat</th>
+<th style="text-align:right">Hari kenek/sat</th>
+<th style="text-align:right">Upah setara/sat</th>
+<th style="text-align:right">Jumlah</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Galian tanah pondasi</td>
+<td style="text-align:right">41,06</td>
+<td>m³</td>
+<td style="text-align:right">0,000</td>
+<td style="text-align:right">0,333</td>
+<td style="text-align:right">Rp 40.000</td>
+<td style="text-align:right">Rp 1.642.514</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pasir urug bawah pondasi dan bawah rabat t=5 cm</td>
+<td style="text-align:right">10,21</td>
+<td>m³</td>
+<td style="text-align:right">0,000</td>
+<td style="text-align:right">0,200</td>
+<td style="text-align:right">Rp 24.000</td>
+<td style="text-align:right">Rp 244.967</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pasangan pondasi batu kali 1:4</td>
+<td style="text-align:right">22,83</td>
+<td>m³</td>
+<td style="text-align:right">0,500</td>
+<td style="text-align:right">1,000</td>
+<td style="text-align:right">Rp 195.000</td>
+<td style="text-align:right">Rp 4.452.200</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Urugan tanah kembali</td>
+<td style="text-align:right">15,41</td>
+<td>m³</td>
+<td style="text-align:right">0,000</td>
+<td style="text-align:right">0,200</td>
+<td style="text-align:right">Rp 24.000</td>
+<td style="text-align:right">Rp 369.960</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Urugan tanah peninggian lantai, teras, selasar, dipadatkan</td>
+<td style="text-align:right">36,16</td>
+<td>m³</td>
+<td style="text-align:right">0,000</td>
+<td style="text-align:right">0,200</td>
+<td style="text-align:right">Rp 24.000</td>
+<td style="text-align:right">Rp 867.825</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Sloof 150×200 (4D10, Ø8-150) di bawah semua dinding</td>
+<td style="text-align:right">87,67</td>
+<td>m'</td>
+<td style="text-align:right">0,090</td>
+<td style="text-align:right">0,120</td>
+<td style="text-align:right">Rp 27.900</td>
+<td style="text-align:right">Rp 2.446.132</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Kolom praktis 150×150 (43 titik STR-102, di gunungan dan dinding halaman sumur sampai balok miring)</td>
+<td style="text-align:right">195,42</td>
+<td>m'</td>
+<td style="text-align:right">0,068</td>
+<td style="text-align:right">0,090</td>
+<td style="text-align:right">Rp 20.925</td>
+<td style="text-align:right">Rp 4.089.199</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Ring balok 150×200 di semua dinding</td>
+<td style="text-align:right">87,67</td>
+<td>m'</td>
+<td style="text-align:right">0,090</td>
+<td style="text-align:right">0,120</td>
+<td style="text-align:right">Rp 27.900</td>
+<td style="text-align:right">Rp 2.446.132</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Balok latei 110×150 di atas bukaan (110×100 di bawah roster pintu), balok miring dan balok atas dinding di atas ring balok, dan balok sabuk atap teras 150×150 (STR-102)</td>
+<td style="text-align:right">84,52</td>
+<td>m'</td>
+<td style="text-align:right">0,068</td>
+<td style="text-align:right">0,090</td>
+<td style="text-align:right">Rp 20.925</td>
+<td style="text-align:right">Rp 1.768.577</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Rabat beton t=7 cm bawah lantai, teras, selasar</td>
+<td style="text-align:right">147,82</td>
+<td>m²</td>
+<td style="text-align:right">0,033</td>
+<td style="text-align:right">0,067</td>
+<td style="text-align:right">Rp 13.000</td>
+<td style="text-align:right">Rp 1.921.628</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Pasangan bata merah ½ bata 1:4, dikurangi bukaan, kolom, balok</td>
+<td style="text-align:right">288,15</td>
+<td>m²</td>
+<td style="text-align:right">0,100</td>
+<td style="text-align:right">0,100</td>
+<td style="text-align:right">Rp 27.000</td>
+<td style="text-align:right">Rp 7.779.952</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Plester 1:4 + acian</td>
+<td style="text-align:right">241,26</td>
+<td>m²</td>
+<td style="text-align:right">0,125</td>
+<td style="text-align:right">0,125</td>
+<td style="text-align:right">Rp 33.750</td>
+<td style="text-align:right">Rp 8.142.540</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Roster beton: lubang angin, dinding teras</td>
+<td style="text-align:right">7,75</td>
+<td>m²</td>
+<td style="text-align:right">0,250</td>
+<td style="text-align:right">0,250</td>
+<td style="text-align:right">Rp 67.500</td>
+<td style="text-align:right">Rp 523.125</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Keramik 60×60 ruang cuci, sejak tahap 1 karena floor drain −0,01 (PL-105)</td>
+<td style="text-align:right">7,54</td>
+<td>m²</td>
+<td style="text-align:right">0,100</td>
+<td style="text-align:right">0,100</td>
+<td style="text-align:right">Rp 27.000</td>
+<td style="text-align:right">Rp 203.597</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Keramik kasar 30×30 lantai KM</td>
+<td style="text-align:right">4,92</td>
+<td>m²</td>
+<td style="text-align:right">0,167</td>
+<td style="text-align:right">0,167</td>
+<td style="text-align:right">Rp 45.000</td>
+<td style="text-align:right">Rp 221.456</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Keramik dinding KM s.d. +1,80</td>
+<td style="text-align:right">15,57</td>
+<td>m²</td>
+<td style="text-align:right">0,200</td>
+<td style="text-align:right">0,200</td>
+<td style="text-align:right">Rp 54.000</td>
+<td style="text-align:right">Rp 840.780</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Jumlah</strong></td>
+<td style="text-align:right"></td>
+<td></td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td style="text-align:right"><strong>Rp 37.960.583</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Ditambah kepala tukang Rp 2.132.061 (85 hari × Rp 25.000): upah regu Rp 40.092.644.</p>
+<h2>3. Tukang khusus dan aplikator</h2>
+<p>Dipanggil per pekerjaan. Harga RAB full = harga pasar terpasang (bahan dan jasa); bila pemilik membeli bahannya sendiri (belanja-tahap-1.md bagian 6 dan 7), minta harga jasa saja.</p>
+<table>
+<thead>
+<tr>
+<th>Pelaksana</th>
+<th>Pekerjaan</th>
+<th style="text-align:right">RAB full</th>
+<th>Calon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tukang pipa</td>
+<td>2a Pipa air bawah lantai dan ujinya (minggu 6 s.d. 7); 2b Pipa luar, lubang pembersih (minggu 7 s.d. 8); 6b Pipa air di dinding (minggu 19 s.d. 20); 8c Isi KM belakang (minggu 22); 10b Pompa, area cuci, bak lemak, uji air (minggu 23)</td>
+<td style="text-align:right">Rp 26.534.640</td>
+<td>belanja-tahap-1.md, kelompok pipa</td>
+</tr>
+<tr>
+<td>Tukang septic dan sumur</td>
+<td>2c Septic tank, bak pengendap, sumur resapan (minggu 6 s.d. 11)</td>
+<td style="text-align:right">Rp 41.800.000</td>
+<td>belanja-tahap-1.md, kelompok buis</td>
+</tr>
+<tr>
+<td>Aplikator anti rayap</td>
+<td>2e Anti rayap di bawah lantai (minggu 8)</td>
+<td style="text-align:right">Rp 4.459.612</td>
+<td>belanja-tahap-1.md, kelompok rayap</td>
+</tr>
+<tr>
+<td>Aplikator atap</td>
+<td>5 Rangka atap, Rufingku, wuwungan, lisplang, tiang teras (minggu 16 s.d. 19)</td>
+<td style="text-align:right">Rp 115.172.462</td>
+<td>belanja-tahap-1.md, kelompok atap</td>
+</tr>
+<tr>
+<td>Aplikator kusen</td>
+<td>7 Kusen aluminium, jendela, pintu luar (minggu 19 s.d. 20)</td>
+<td style="text-align:right">Rp 38.324.000</td>
+<td>belanja-tahap-1.md, kelompok aluminium</td>
+</tr>
+<tr>
+<td>Tukang listrik</td>
+<td>6a Pipa dan dus listrik, titik cadangan, arde (minggu 19 s.d. 20); 10a Kabel, saklar, stop kontak, lampu, panel, uji listrik (minggu 22 s.d. 23)</td>
+<td style="text-align:right">Rp 18.735.000</td>
+<td>belanja-tahap-1.md, kelompok listrik</td>
+</tr>
+<tr>
+<td>Aplikator gipsum</td>
+<td>7b Partisi gipsum ruang kerja dan dinding TV dengan dus listriknya (minggu 20)</td>
+<td style="text-align:right">Rp 5.166.525</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Minta harga jasa saja:</p>
+<ul>
+<li>Tukang pipa: pipa air bersih dan buangan di bawah lantai dan di dinding, uji tekanan dan uji alir, pasang isi KM belakang, area cuci, dan pengatur tekanan pompa (titik di PL-101 s.d. PL-106).</li>
+<li>Tukang listrik: titik lampu dan saklar 19 titik, titik stop kontak 25 titik, titik cadangan daya 1 titik, pipa cadangan dengan dus dan tali penarik 3 titik; panel dan arde, uji isolasi dan arde, lembar hasil uji (listrik-dan-arde.md).</li>
+</ul>
+<h2>4. Calon tukang di sekitar lahan</h2>
+<p>Dari Bing Maps, dicek 15-12-2026; jarak garis lurus dari titik lahan. Tukang dari kenalan dan tetangga lahan tetap pilihan pertama; daftar ini cadangan bila belum ketemu. Kontraktor yang sudah dihubungi Desember 2026 ada di docs/survei-kontraktor.md.</p>
+<h3>Tukang bangunan dan pemborong jasa</h3>
+<p>Untuk: regu bata, beton, plester, keramik.</p>
+<table>
+<thead>
+<tr>
+<th>Nama</th>
+<th>Alamat</th>
+<th style="text-align:right">Jarak</th>
+<th>Telepon / WA</th>
+<th>Sumber</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jasa Tukang Bangunan Partner Usaha</td>
+<td>Jl. Lintas Tengah Sumatera, Pemanggilan, Natar</td>
+<td style="text-align:right">3,6 km</td>
+<td>0813-1669-4761</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YNC4248422994CD4F7">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Kontraktor Bangun Renovasi Tukang Rumah</td>
+<td>Jl. Durian, Gedong Air</td>
+<td style="text-align:right">9,8 km</td>
+<td>0821-7568-7777</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YN15451E5D1D107198">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Tukang Bangunan Kang Yatno</td>
+<td>Pesawaran</td>
+<td style="text-align:right">10,2 km</td>
+<td>0852-1820-1238</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YN41628E4AC55D60BF">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Tukang bangunan berpengalaman</td>
+<td>Jl. Pulau Sebesi, Sukabumi Indah</td>
+<td style="text-align:right">15,1 km</td>
+<td>0813-7315-8088</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YN44F356E9F74DBC2E">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Pemborong jasa tukang bangunan</td>
+<td>Jl. Raya Pemda, Bulurejo</td>
+<td style="text-align:right">15,7 km</td>
+<td>0857-3887-7724</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YNBFCE497D49131471">Bing Maps</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>Tukang listrik dan instalatir</h3>
+<p>Untuk: pipa, kabel, panel, arde, uji; pilih yang bisa mengurus SLO.</p>
+<table>
+<thead>
+<tr>
+<th>Nama</th>
+<th>Alamat</th>
+<th style="text-align:right">Jarak</th>
+<th>Telepon / WA</th>
+<th>Sumber</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Instalatir Listrik</td>
+<td>Jl. Bhayangkara, Labuhan Dalam</td>
+<td style="text-align:right">8,3 km</td>
+<td>0822-4673-4532</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YND400244C9B8946A2">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Teknisi Instalasi Listrik</td>
+<td>Gg. Sendang, Jagabaya II</td>
+<td style="text-align:right">11,7 km</td>
+<td>0812-7307-9575</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YN377AC46EEFD8D676">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Jasa Perbaikan Instalasi Listrik Bandar Lampung</td>
+<td>Jl. Mawar III, Way Kandis</td>
+<td style="text-align:right">12,2 km</td>
+<td>0811-7911-971</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YN682D8B7C2B2FCC08">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Herman Tolok Instalatir Listrik</td>
+<td>Jl. Dusun 5, Fajar Baru</td>
+<td style="text-align:right">16,1 km</td>
+<td>0853-8033-3392</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YNF1CE8ABE17B8A7EB">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Instalatir Listrik PLN</td>
+<td>Pesawaran</td>
+<td style="text-align:right">21,9 km</td>
+<td>0821-9623-4320</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YNA7D461C242CD1526">Bing Maps</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>Sewa alat</h3>
+<p>Untuk: molen untuk beton sloof dan septic, perancah untuk ring balok.</p>
+<table>
+<thead>
+<tr>
+<th>Nama</th>
+<th>Alamat</th>
+<th style="text-align:right">Jarak</th>
+<th>Telepon / WA</th>
+<th>Sumber</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lampung Sewa (rental alat)</td>
+<td>Gg. Kelinci 40, Gedong Air</td>
+<td style="text-align:right">10,0 km</td>
+<td>0812-3009-5544</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YNBEAD6912FD38185">Bing Maps</a></td>
+<td>sewa molen dan alat</td>
+</tr>
+<tr>
+<td>Sewa Scaffolding Lampung</td>
+<td>Jl. Morotai Dalam I, Jagabaya III</td>
+<td style="text-align:right">13,0 km</td>
+<td>0811-793-825</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YNAE6FBCEB110D12C1">Bing Maps</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Bengkel Sewa Molen</td>
+<td>Jl. Yasir Hadi Broto, Sidodadi</td>
+<td style="text-align:right">14,5 km</td>
+<td>0812-7185-3996</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YNDE155B1C45F1E43B">Bing Maps</a></td>
+<td>sewa, servis, jual beli molen</td>
+</tr>
+<tr>
+<td>Erhassa Scaffolding 99</td>
+<td>Jl. Nangka 4, Harapan Jaya</td>
+<td style="text-align:right">14,5 km</td>
+<td>0811-726-393</td>
+<td><a href="https://www.bing.com/maps?ss=ypid.YNA45E48FE38BC5721">Bing Maps</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>5. Wawancara calon tukang</h2>
+<ul>
+<li>Pernah membangun rumah bata dengan kolom praktis, latei, dan ring balok; minta alamat satu rumah yang sudah jadi untuk dilihat.</li>
+<li>Bisa membaca gambar kerja: denah, gambar struktur STR, dan gambar pipa PL; mau mengikuti urutan pegangan-tahapan.md (selongsong sebelum cor, pipa difoto sebelum ditimbun, atap sebelum plester).</li>
+<li>Alat yang dibawa sendiri: waterpass, selang ukur, meteran, gerinda, bor, alat besi; molen dan perancah sewa atau milik tukang.</li>
+<li>Harian atau borongan jasa per satuan (tabel bagian 2), hari kerja seminggu, jam kerja, bayar tiap Sabtu sesuai hari hadir.</li>
+<li>Kepala tukang: siapa yang memimpin regu dan menghitung kebutuhan bahan seminggu ke depan.</li>
+<li>Menginap di lokasi atau pulang: perlu gudang kerja, air, dan listrik kerja (pos persiapan).</li>
+</ul>
+<h2>Contoh pesan WA ke tukang</h2>
+<pre><code class="language-text">Selamat pagi Pak. Saya Hasya, akan membangun rumah 1 lantai 10 × 15 m (luas lantai ±136 m²) di Desa Sukabanjar, Gedong Tataan
+(lokasi: https://maps.app.goo.gl/pVcdeGEDsgXqC1P4A). Bahan dari saya, gambar kerja sudah ada.
+Saya mencari regu 2 tukang + 2 kenek untuk ±4 bulan kerja dalam ±6 bulan jadwal (ada jeda menunggu tukang lain): pondasi batu kali, sloof, dinding bata dengan kolom praktis dan ring balok, rabat, plester dan acian muka luar, keramik KM.
+Mohon info harga harian tukang dan kenek, atau harga borongan jasa per m² / m³ (daftar volume saya kirim).
+Kapan Bapak bisa melihat lokasi? Terima kasih.
+</code></pre>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Arus kas tahap 1 versi full Rumah Tropis 65 (layout 10 × 15) · Rumah Tropis 65</title>
+<style>
+  body { margin: 0; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+         color: #1e1e1c; background: #f6f4ee; }
+  header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #d9d5ca; padding: 10px 16px;
+           display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; font-size: 14px; }
+  header a { color: #1e1e1c; }
+  main { max-width: 980px; margin: 0 auto; padding: 8px 16px 48px; background: #fff; }
+  table { border-collapse: collapse; display: block; overflow-x: auto; margin: 12px 0; font-size: 13.5px; }
+  th, td { border: 1px solid #d9d5ca; padding: 4px 8px; vertical-align: top; }
+  th { background: #f1eee6; }
+  code, pre { font: 13px/1.45 ui-monospace, Menlo, monospace; background: #f1eee6; }
+  pre { padding: 10px; overflow-x: auto; white-space: pre-wrap; }
+  img { max-width: 100%; }
+  h1 { font-size: 24px; } h2 { font-size: 19px; margin-top: 28px; } h3 { font-size: 16px; }
+</style>
+</head>
+<body>
+<header><a href="../../../?proyek=rumah-tropis-65">Penampil 3D Rumah Tropis 65</a><span>Dokumen: Arus kas tahap 1 versi full Rumah Tropis 65 (layout 10 × 15)</span>
+<a href="arus-kas-tahap-1.md" download>Unduh Markdown</a></header>
+<main>
+<h1>Arus kas tahap 1 versi full Rumah Tropis 65 (layout 10 × 15)</h1>
+<p>Dibuat oleh <code>viewer/tools/rumah-tropis/arus_kas.py</code> dari isi tahap 1 <a href="rab.html">rab.md</a>, jadwal <a href="kurva-s.html">kurva-s.md</a>, dan <a href="belanja-tahap-1.html">belanja-tahap-1.md</a>. Kurva S menghitung nilai pekerjaan yang selesai tiap minggu; dokumen ini menghitung uang yang keluar dari kantong pemilik tiap minggu. Versi full, prioritas pemilik sejak 15-12-2026. Versi hemat tetap disimpan: <a href="arus-kas-tahap-1-hemat.html">arus-kas-tahap-1-hemat.md</a>.</p>
+<h2>Ringkasan</h2>
+<ul>
+<li>Sisa tahap 1 yang perlu disiapkan Rp 392.780.488 = arus kas terjadwal Rp 357.073.171 + tak terduga 10% Rp 35.707.317 yang disimpan, tidak dijadwalkan.</li>
+<li>Minggu dengan uang keluar terbesar: minggu 13, Rp 68.653.975, termasuk bahan Rufingku untuk pekerjaan 5 Rp 57.146.100.</li>
+<li>Dana yang harus siap di awal tiap blok 4 minggu: minggu 1 s.d. 4: Rp 38.456.165; minggu 5 s.d. 8: Rp 37.481.340; minggu 9 s.d. 12: Rp 52.778.663; minggu 13 s.d. 16: Rp 119.406.801; minggu 17 s.d. 20: Rp 69.735.256; minggu 21 s.d. 24: Rp 33.458.458; minggu 25 s.d. 26: Rp 5.756.489.</li>
+<li>Minggu 1 s.d. 12 (pondasi sampai dinding): Rp 128.716.168. Minggu 13 s.d. 26 (pesan Rufingku, ring balok, kusen, atap, listrik, pipa, isi KM, acian, pembersihan akhir): Rp 228.357.003, 64% dari arus kas terjadwal dalam 14 minggu terakhir.</li>
+<li>Material milik (semen 200 sak, pasir, batu belah, split 12 m³, bata) sudah dibayar: nilainya Rp 55.887.105 mengurangi belanja bahan di minggu pemakaiannya.</li>
+<li>Versi full Rp 42.780.488 di atas batas Rp 350.000.000. Tanpa memakai tak terduga pun, arus kas terjadwal sudah Rp 7.073.171 di atas batas: uang keluar kumulatif melewati Rp 350.000.000 di minggu 24. Dana tambahan harus sudah ada sebelum minggu 24, atau pekerjaan sesudahnya ditunda.</li>
+<li>Belum ada di arus kas dan RAB full (perlu dana tambahan): ongkir Rufingku Rp 2.597.737 s.d. Rp 7.793.212 saat barang tiba (sebelum minggu 16); selisih anti rayap bergaransi sampai Rp 1.274.175 (belanja-tahap-1.md); upah lebih besar bila regu dibayar penuh setiap hari jadwal (tukang-tahap-1.md).</li>
+</ul>
+<h2>Cara menghitung</h2>
+<ul>
+<li>Pekerjaan regu: bahan = harga pasar pos dikurangi porsi upah (rab.py), dibeli seminggu sebelum dipakai dan dibagi rata ke hari kerjanya; persiapan, pondasi tiang teras, selongsong AC, dan lapisan kedap KM dibayar saat pekerjaannya mulai; pembersihan akhir dibayar sebagai upah. Upah tukang, kenek, dan kepala tukang dibayar tiap Sabtu menurut hari kerja minggu itu.</li>
+<li>Material milik dipakai lebih dulu sampai habis (urutan jadwal); nilainya (harga milik di rab.py) dikurangi dari bahan yang dibeli minggu itu, jadi minggu awal hampir tanpa belanja bahan. Bila nilainya lebih besar dari belanja minggu itu, sisanya mengurangi belanja minggu berikutnya.</li>
+<li>Pekerjaan borongan (bahan dan pasang satu penyedia) dibayar menurut tabel di bawah; termin ini anggapan, pakai termin yang disepakati di surat penawaran dan geser minggunya.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Pelaksana</th>
+<th>Cara bayar (anggapan)</th>
+<th>Pesan sebelum mulai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>aplikator anti rayap</td>
+<td>penuh saat selesai, bersama surat garansi</td>
+<td>2 minggu</td>
+</tr>
+<tr>
+<td>aplikator atap</td>
+<td>bahan Rufingku penuh saat pesan; sisanya 50% saat mulai, 50% saat selesai</td>
+<td>3 minggu</td>
+</tr>
+<tr>
+<td>aplikator gipsum</td>
+<td>50% saat mulai (bahan rangka dan papan), 50% saat selesai</td>
+<td>2 minggu</td>
+</tr>
+<tr>
+<td>aplikator kusen</td>
+<td>50% saat pesan sesudah ukur lubang, 50% saat selesai</td>
+<td>4 minggu</td>
+</tr>
+<tr>
+<td>tukang listrik</td>
+<td>50% saat mulai (bahan), 50% sesudah uji</td>
+<td>-</td>
+</tr>
+<tr>
+<td>tukang pipa</td>
+<td>50% saat mulai (bahan), 50% sesudah uji</td>
+<td>-</td>
+</tr>
+<tr>
+<td>tukang septic dan sumur</td>
+<td>50% saat pesan buis dan bak, 50% saat selesai</td>
+<td>2 minggu</td>
+</tr>
+</tbody>
+</table>
+<h2>Uang keluar per minggu</h2>
+<p>Kode pekerjaan sama dengan <a href="kurva-s.html">kurva-s.md</a>. Bahan = belanja bahan pekerjaan regu sebelum dikurangi milik; Milik = nilai material milik yang dipakai (sudah dibayar, pengurang).</p>
+<table>
+<thead>
+<tr>
+<th>Minggu</th>
+<th>Pekerjaan</th>
+<th style="text-align:right">Bahan</th>
+<th style="text-align:right">Milik</th>
+<th style="text-align:right">Upah regu</th>
+<th style="text-align:right">Borongan</th>
+<th style="text-align:right">Uang keluar</th>
+<th style="text-align:right">Kumulatif</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0</td>
+<td style="text-align:right">Rp 6.511.209</td>
+<td style="text-align:right">−Rp 518.149</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 5.993.061</strong></td>
+<td style="text-align:right">Rp 5.993.061</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1a</td>
+<td style="text-align:right">Rp 5.333.901</td>
+<td style="text-align:right">−Rp 5.333.901</td>
+<td style="text-align:right">Rp 1.409.246</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 1.409.246</strong></td>
+<td style="text-align:right">Rp 7.402.306</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1a, 1b</td>
+<td style="text-align:right">Rp 10.145.247</td>
+<td style="text-align:right">−Rp 7.885.605</td>
+<td style="text-align:right">Rp 1.927.471</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 4.187.113</strong></td>
+<td style="text-align:right">Rp 11.589.420</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1b</td>
+<td style="text-align:right">Rp 8.859.139</td>
+<td style="text-align:right">−Rp 5.078.977</td>
+<td style="text-align:right">Rp 2.186.583</td>
+<td style="text-align:right">Rp 20.900.000</td>
+<td style="text-align:right"><strong>Rp 26.866.745</strong></td>
+<td style="text-align:right">Rp 38.456.165</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1b, 1c</td>
+<td style="text-align:right">Rp 4.986.516</td>
+<td style="text-align:right">−Rp 1.164.940</td>
+<td style="text-align:right">Rp 2.382.114</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 6.203.689</strong></td>
+<td style="text-align:right">Rp 44.659.854</td>
+</tr>
+<tr>
+<td>6</td>
+<td>1c, 1d, 2a, 2c</td>
+<td style="text-align:right">Rp 5.355.311</td>
+<td style="text-align:right">−Rp 1.733.665</td>
+<td style="text-align:right">Rp 1.697.320</td>
+<td style="text-align:right">Rp 1.750.000</td>
+<td style="text-align:right"><strong>Rp 7.068.966</strong></td>
+<td style="text-align:right">Rp 51.728.820</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2a, 2c, 2b, 2d</td>
+<td style="text-align:right">Rp 7.454.868</td>
+<td style="text-align:right">−Rp 6.150.853</td>
+<td style="text-align:right">Rp 930.658</td>
+<td style="text-align:right">Rp 7.067.320</td>
+<td style="text-align:right"><strong>Rp 9.301.992</strong></td>
+<td style="text-align:right">Rp 61.030.812</td>
+</tr>
+<tr>
+<td>8</td>
+<td>2c, 2b, 2d, 2e, 3</td>
+<td style="text-align:right">Rp 9.607.840</td>
+<td style="text-align:right">−Rp 6.120.831</td>
+<td style="text-align:right">Rp 1.642.751</td>
+<td style="text-align:right">Rp 9.776.932</td>
+<td style="text-align:right"><strong>Rp 14.906.693</strong></td>
+<td style="text-align:right">Rp 75.937.505</td>
+</tr>
+<tr>
+<td>9</td>
+<td>2c, 3, 4a</td>
+<td style="text-align:right">Rp 9.934.596</td>
+<td style="text-align:right">−Rp 5.629.766</td>
+<td style="text-align:right">Rp 2.914.623</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 7.219.453</strong></td>
+<td style="text-align:right">Rp 83.156.958</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2c, 4a</td>
+<td style="text-align:right">Rp 9.694.596</td>
+<td style="text-align:right">−Rp 5.629.766</td>
+<td style="text-align:right">Rp 3.074.522</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 7.139.352</strong></td>
+<td style="text-align:right">Rp 90.296.309</td>
+</tr>
+<tr>
+<td>11</td>
+<td>2c, 4a</td>
+<td style="text-align:right">Rp 9.694.596</td>
+<td style="text-align:right">−Rp 4.181.251</td>
+<td style="text-align:right">Rp 3.074.522</td>
+<td style="text-align:right">Rp 20.900.000</td>
+<td style="text-align:right"><strong>Rp 29.487.867</strong></td>
+<td style="text-align:right">Rp 119.784.176</td>
+</tr>
+<tr>
+<td>12</td>
+<td>4a</td>
+<td style="text-align:right">Rp 9.694.596</td>
+<td style="text-align:right">−Rp 3.837.126</td>
+<td style="text-align:right">Rp 3.074.522</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 8.931.992</strong></td>
+<td style="text-align:right">Rp 128.716.168</td>
+</tr>
+<tr>
+<td>13</td>
+<td>4a</td>
+<td style="text-align:right">Rp 8.833.256</td>
+<td style="text-align:right">−Rp 399.903</td>
+<td style="text-align:right">Rp 3.074.522</td>
+<td style="text-align:right">Rp 57.146.100</td>
+<td style="text-align:right"><strong>Rp 68.653.975</strong></td>
+<td style="text-align:right">Rp 197.370.143</td>
+</tr>
+<tr>
+<td>14</td>
+<td>4b</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 2.577.645</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 2.577.645</strong></td>
+<td style="text-align:right">Rp 199.947.788</td>
+</tr>
+<tr>
+<td>15</td>
+<td>-</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 19.162.000</td>
+<td style="text-align:right"><strong>Rp 19.162.000</strong></td>
+<td style="text-align:right">Rp 219.109.788</td>
+</tr>
+<tr>
+<td>16</td>
+<td>5</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 29.013.181</td>
+<td style="text-align:right"><strong>Rp 29.013.181</strong></td>
+<td style="text-align:right">Rp 248.122.969</td>
+</tr>
+<tr>
+<td>17</td>
+<td>5</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 0</strong></td>
+<td style="text-align:right">Rp 248.122.969</td>
+</tr>
+<tr>
+<td>18</td>
+<td>5</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 0</strong></td>
+<td style="text-align:right">Rp 248.122.969</td>
+</tr>
+<tr>
+<td>19</td>
+<td>5, 6b, 7, 6a</td>
+<td style="text-align:right">Rp 1.628.508</td>
+<td style="text-align:right">−Rp 291.829</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 34.438.181</td>
+<td style="text-align:right"><strong>Rp 35.774.860</strong></td>
+<td style="text-align:right">Rp 283.897.829</td>
+</tr>
+<tr>
+<td>20</td>
+<td>6b, 7, 6a, 7b, 8a</td>
+<td style="text-align:right">Rp 3.257.016</td>
+<td style="text-align:right">−Rp 583.657</td>
+<td style="text-align:right">Rp 1.533.512</td>
+<td style="text-align:right">Rp 29.753.525</td>
+<td style="text-align:right"><strong>Rp 33.960.395</strong></td>
+<td style="text-align:right">Rp 317.858.225</td>
+</tr>
+<tr>
+<td>21</td>
+<td>8a</td>
+<td style="text-align:right">Rp 5.345.374</td>
+<td style="text-align:right">−Rp 698.379</td>
+<td style="text-align:right">Rp 3.067.023</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 7.714.019</strong></td>
+<td style="text-align:right">Rp 325.572.243</td>
+</tr>
+<tr>
+<td>22</td>
+<td>8a, 8b, 10a, 8c, 9</td>
+<td style="text-align:right">Rp 1.219.919</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 2.117.807</td>
+<td style="text-align:right">Rp 10.192.500</td>
+<td style="text-align:right"><strong>Rp 13.530.226</strong></td>
+<td style="text-align:right">Rp 339.102.469</td>
+</tr>
+<tr>
+<td>23</td>
+<td>10a, 10b</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 10.092.500</td>
+<td style="text-align:right"><strong>Rp 10.092.500</strong></td>
+<td style="text-align:right">Rp 349.194.969</td>
+</tr>
+<tr>
+<td>24</td>
+<td>-</td>
+<td style="text-align:right">Rp 2.584.933</td>
+<td style="text-align:right">−Rp 463.220</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 2.121.713</strong></td>
+<td style="text-align:right">Rp 351.316.682</td>
+</tr>
+<tr>
+<td>25</td>
+<td>8d</td>
+<td style="text-align:right">Rp 1.033.973</td>
+<td style="text-align:right">−Rp 185.288</td>
+<td style="text-align:right">Rp 2.434.145</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 3.282.831</strong></td>
+<td style="text-align:right">Rp 354.599.513</td>
+</tr>
+<tr>
+<td>26</td>
+<td>8d, 10c</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right">Rp 2.473.658</td>
+<td style="text-align:right">Rp 0</td>
+<td style="text-align:right"><strong>Rp 2.473.658</strong></td>
+<td style="text-align:right">Rp 357.073.171</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Jumlah</strong></td>
+<td style="text-align:right"><strong>Rp 121.175.392</strong></td>
+<td style="text-align:right"><strong>−Rp 55.887.105</strong></td>
+<td style="text-align:right"><strong>Rp 41.592.644</strong></td>
+<td style="text-align:right"><strong>Rp 250.192.240</strong></td>
+<td style="text-align:right"><strong>Rp 357.073.171</strong></td>
+<td style="text-align:right"></td>
+</tr>
+</tbody>
+</table>
+<h2>Pembayaran borongan</h2>
+<table>
+<thead>
+<tr>
+<th>Minggu</th>
+<th>Pembayaran</th>
+<th style="text-align:right">Jumlah</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>tukang septic dan sumur 2c pesan 50%</td>
+<td style="text-align:right">Rp 20.900.000</td>
+</tr>
+<tr>
+<td>6</td>
+<td>tukang pipa 2a mulai 50%</td>
+<td style="text-align:right">Rp 1.750.000</td>
+</tr>
+<tr>
+<td>7</td>
+<td>tukang pipa 2a selesai 50%</td>
+<td style="text-align:right">Rp 1.750.000</td>
+</tr>
+<tr>
+<td>7</td>
+<td>tukang pipa 2b mulai 50%</td>
+<td style="text-align:right">Rp 5.317.320</td>
+</tr>
+<tr>
+<td>8</td>
+<td>tukang pipa 2b selesai 50%</td>
+<td style="text-align:right">Rp 5.317.320</td>
+</tr>
+<tr>
+<td>8</td>
+<td>aplikator anti rayap 2e selesai 100%</td>
+<td style="text-align:right">Rp 4.459.612</td>
+</tr>
+<tr>
+<td>11</td>
+<td>tukang septic dan sumur 2c selesai 50%</td>
+<td style="text-align:right">Rp 20.900.000</td>
+</tr>
+<tr>
+<td>13</td>
+<td>bahan Rufingku untuk pekerjaan 5</td>
+<td style="text-align:right">Rp 57.146.100</td>
+</tr>
+<tr>
+<td>15</td>
+<td>aplikator kusen 7 pesan 50%</td>
+<td style="text-align:right">Rp 19.162.000</td>
+</tr>
+<tr>
+<td>16</td>
+<td>aplikator atap 5 mulai 50%</td>
+<td style="text-align:right">Rp 29.013.181</td>
+</tr>
+<tr>
+<td>19</td>
+<td>aplikator atap 5 selesai 50%</td>
+<td style="text-align:right">Rp 29.013.181</td>
+</tr>
+<tr>
+<td>19</td>
+<td>tukang pipa 6b mulai 50%</td>
+<td style="text-align:right">Rp 1.750.000</td>
+</tr>
+<tr>
+<td>19</td>
+<td>tukang listrik 6a mulai 50%</td>
+<td style="text-align:right">Rp 3.675.000</td>
+</tr>
+<tr>
+<td>20</td>
+<td>tukang pipa 6b selesai 50%</td>
+<td style="text-align:right">Rp 1.750.000</td>
+</tr>
+<tr>
+<td>20</td>
+<td>aplikator kusen 7 selesai 50%</td>
+<td style="text-align:right">Rp 19.162.000</td>
+</tr>
+<tr>
+<td>20</td>
+<td>tukang listrik 6a selesai 50%</td>
+<td style="text-align:right">Rp 3.675.000</td>
+</tr>
+<tr>
+<td>20</td>
+<td>aplikator gipsum 7b mulai 50%</td>
+<td style="text-align:right">Rp 2.583.262</td>
+</tr>
+<tr>
+<td>20</td>
+<td>aplikator gipsum 7b selesai 50%</td>
+<td style="text-align:right">Rp 2.583.262</td>
+</tr>
+<tr>
+<td>22</td>
+<td>tukang listrik 10a mulai 50%</td>
+<td style="text-align:right">Rp 5.692.500</td>
+</tr>
+<tr>
+<td>22</td>
+<td>tukang pipa 8c mulai 50%</td>
+<td style="text-align:right">Rp 2.250.000</td>
+</tr>
+<tr>
+<td>22</td>
+<td>tukang pipa 8c selesai 50%</td>
+<td style="text-align:right">Rp 2.250.000</td>
+</tr>
+<tr>
+<td>23</td>
+<td>tukang listrik 10a selesai 50%</td>
+<td style="text-align:right">Rp 5.692.500</td>
+</tr>
+<tr>
+<td>23</td>
+<td>tukang pipa 10b mulai 50%</td>
+<td style="text-align:right">Rp 2.200.000</td>
+</tr>
+<tr>
+<td>23</td>
+<td>tukang pipa 10b selesai 50%</td>
+<td style="text-align:right">Rp 2.200.000</td>
+</tr>
+</tbody>
+</table>
+<h2>Saran</h2>
+<ul>
+<li>Siapkan dana per blok 4 minggu di depan, bukan sekaligus. Dana untuk minggu 13 s.d. 16 (Rufingku, DP kusen, DP atap) harus sudah ada sebelum minggu 13: Rp 119.406.801.</li>
+<li>Catat setiap pembayaran (tanggal, toko atau tukang, barang, jumlah, nota) dan bandingkan dengan kolom Kumulatif tiap Sabtu; selisih besar berarti harga atau volume berubah, cek sebelum lanjut belanja.</li>
+<li>Tak terduga tidak dipakai untuk menambah pekerjaan; pakai hanya untuk ongkir, selisih harga, dan perbaikan yang tidak terduga.</li>
+</ul>
+
+</main>
+</body>
+</html>
